@@ -1,0 +1,132 @@
+{
+  "trials": [
+    {
+      "space": "encoder_minilm_original",
+      "label": "MiniLM \u00b7 Story profiles",
+      "dimensions": 384,
+      "book_only": 0.8025365927604553,
+      "pooled": 0.7930966764505173,
+      "balanced": 0.7749050725120946,
+      "screen_mae": 0.8294816402002748
+    },
+    {
+      "space": "encoder_minilm_summary",
+      "label": "MiniLM \u00b7 STE summaries",
+      "dimensions": 384,
+      "book_only": 0.7744917571889393,
+      "pooled": 0.800885546767086,
+      "balanced": 0.7850387994385435,
+      "screen_mae": 0.8301901842842826
+    },
+    {
+      "space": "encoder_minilm_reception",
+      "label": "MiniLM \u00b7 Summary + praise + criticism",
+      "dimensions": 384,
+      "book_only": 0.7751265525426314,
+      "pooled": 0.8102311592213397,
+      "balanced": 0.7677602452178969,
+      "screen_mae": 0.8125315001159165
+    },
+    {
+      "space": "encoder_bge_small_original",
+      "label": "BGE Small \u00b7 Story profiles",
+      "dimensions": 384,
+      "book_only": 0.7633395188215327,
+      "pooled": 0.7325282717264406,
+      "balanced": 0.7821687088827047,
+      "screen_mae": 0.8127073590567526
+    },
+    {
+      "space": "encoder_bge_small_summary",
+      "label": "BGE Small \u00b7 STE summaries",
+      "dimensions": 384,
+      "book_only": 0.7417015157049025,
+      "pooled": 0.7459805079318822,
+      "balanced": 0.7615741098757364,
+      "screen_mae": 0.8144096468841586
+    },
+    {
+      "space": "encoder_bge_small_reception",
+      "label": "BGE Small \u00b7 Summary + praise + criticism",
+      "dimensions": 384,
+      "book_only": 0.7164469461688837,
+      "pooled": 0.7164652127786802,
+      "balanced": 0.7245251727134293,
+      "screen_mae": 0.7738065922384775
+    },
+    {
+      "space": "encoder_bge_base_original",
+      "label": "BGE Base \u00b7 Story profiles",
+      "dimensions": 768,
+      "book_only": 0.7564124677100323,
+      "pooled": 0.8024723715722841,
+      "balanced": 0.7825613643088237,
+      "screen_mae": 0.8322319391993596
+    },
+    {
+      "space": "encoder_bge_base_summary",
+      "label": "BGE Base \u00b7 STE summaries",
+      "dimensions": 768,
+      "book_only": 0.7592507310137424,
+      "pooled": 0.821746299864313,
+      "balanced": 0.7655551273598836,
+      "screen_mae": 0.8446644468572262
+    },
+    {
+      "space": "encoder_bge_base_reception",
+      "label": "BGE Base \u00b7 Summary + praise + criticism",
+      "dimensions": 768,
+      "book_only": 0.7731172908901515,
+      "pooled": 0.7726307866565064,
+      "balanced": 0.7590947203186267,
+      "screen_mae": 0.8200074408124806
+    },
+    {
+      "space": "encoder_nomic_original",
+      "label": "Nomic \u00b7 Story profiles",
+      "dimensions": 768,
+      "book_only": 0.7331262731962611,
+      "pooled": 0.7454986804379029,
+      "balanced": 0.7283115140566063,
+      "screen_mae": 0.7711367350281192
+    },
+    {
+      "space": "encoder_nomic_summary",
+      "label": "Nomic \u00b7 STE summaries",
+      "dimensions": 768,
+      "book_only": 0.7289736455784193,
+      "pooled": 0.7168408499341358,
+      "balanced": 0.7426689236381545,
+      "screen_mae": 0.781836325475046
+    },
+    {
+      "space": "encoder_nomic_reception",
+      "label": "Nomic \u00b7 Summary + praise + criticism",
+      "dimensions": 768,
+      "book_only": 0.7378877367331554,
+      "pooled": 0.7657233517067943,
+      "balanced": 0.7405348534955967,
+      "screen_mae": 0.7964805289204977
+    }
+  ],
+  "selection": {
+    "criterion": "Lowest book-only leave-one-out MAE across the 12 encoder/input trials",
+    "selected": {
+      "space": "encoder_bge_small_reception",
+      "label": "BGE Small \u00b7 Summary + praise + criticism",
+      "dimensions": 384,
+      "book_only": 0.7164469461688837,
+      "pooled": 0.7164652127786802,
+      "balanced": 0.7245251727134293,
+      "screen_mae": 0.7738065922384775
+    },
+    "baseline_mae": 0.9075255102040815,
+    "book_count": 49
+  },
+  "coverage": {
+    "total": 414,
+    "praises": 413,
+    "criticisms": 393,
+    "sources": 413
+  }
+}

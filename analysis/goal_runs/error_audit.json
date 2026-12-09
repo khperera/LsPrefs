@@ -1,0 +1,86 @@
+{
+  "mae": 0.6428571428571429,
+  "bootstrap95": [
+    0.4744897959183674,
+    0.8367346938775511
+  ],
+  "paired_difference_from_bge_mean": -0.07358980331174088,
+  "paired_difference95": [
+    -0.17784539800324264,
+    0.03022589402849983
+  ],
+  "largest_errors": [
+    {
+      "title": "The Black Company",
+      "actual": 1.0,
+      "prediction": 4.0,
+      "absolute_error": 3.0
+    },
+    {
+      "title": "Sabriel",
+      "actual": 2.0,
+      "prediction": 4.0,
+      "absolute_error": 2.0
+    },
+    {
+      "title": "Project Hail Mary",
+      "actual": 5.0,
+      "prediction": 3.0,
+      "absolute_error": 2.0
+    },
+    {
+      "title": "Tender Is the Flesh",
+      "actual": 2.5,
+      "prediction": 4.5,
+      "absolute_error": 2.0
+    },
+    {
+      "title": "Part of Your World",
+      "actual": 2.5,
+      "prediction": 4.0,
+      "absolute_error": 1.5
+    },
+    {
+      "title": "Dark Matter",
+      "actual": 1.0,
+      "prediction": 2.5,
+      "absolute_error": 1.5
+    },
+    {
+      "title": "Half His Age",
+      "actual": 2.5,
+      "prediction": 4.0,
+      "absolute_error": 1.5
+    },
+    {
+      "title": "The Housemaid",
+      "actual": 4.0,
+      "prediction": 3.0,
+      "absolute_error": 1.0
+    },
+    {
+      "title": "Hyperion",
+      "actual": 3.0,
+      "prediction": 4.0,
+      "absolute_error": 1.0
+    },
+    {
+      "title": "Children of Time",
+      "actual": 2.0,
+      "prediction": 3.0,
+      "absolute_error": 1.0
+    },
+    {
+      "title": "The 7\u00bd Deaths of Evelyn Hardcastle",
+      "actual": 4.0,
+      "prediction": 3.0,
+      "absolute_error": 1.0
+    },
+    {
+      "title": "The Guest List",
+      "actual": 3.0,
+      "prediction": 4.0,
+      "absolute_error": 1.0
+    }
+  ]
+}

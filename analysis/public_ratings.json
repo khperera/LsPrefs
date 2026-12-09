@@ -1,0 +1,15 @@
+{
+  "checked_on": "2026-12-07",
+  "note": "Exploratory candidate pool; public ratings have been checked only for these nine titles. Unchecked does not mean poorly rated. Goodreads values fluctuate.",
+  "ratings": {
+    "Lamb": {"rating":4.22,"url":"https://www.goodreads.com/book/show/1292178.Lamb"},
+    "The One Hundred Years of Lenni and Margot": {"rating":4.28,"url":"https://www.goodreads.com/book/show/58394392-the-one-hundred-years-of-lenni-and-margot"},
+    "The Heart's Invisible Furies": {"rating":4.51,"url":"https://www.goodreads.com/book/show/33253215-the-heart-s-invisible-furies"},
+    "Jitterbug Perfume": {"rating":4.23,"url":"https://www.goodreads.com/sk/book/show/8682.Jitterbug_Perfume"},
+    "A Prayer for Owen Meany": {"rating":4.24,"url":"https://www.goodreads.com/shelf/show/john-irving"},
+    "Eleanor Oliphant Is Completely Fine": {"rating":4.22,"url":"https://www.goodreads.com/book/show/46263941.Eleanor_Oliphant_Is_Completely_Fine"},
+    "Piranesi": {"rating":4.19,"url":"https://www.goodreads.com/book/show/56268907"},
+    "James": {"rating":4.41,"url":"https://www.goodreads.com/book/show/211137748"},
+    "Beartown": {"rating":4.28,"url":"https://www.goodreads.com/book/show/35997474.Beartown"}
+  }
+}

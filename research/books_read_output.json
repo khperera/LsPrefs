@@ -1,0 +1,548 @@
+[
+  {
+    "id": 0,
+    "title": "The Sleepers",
+    "summary": "An artist invites acquaintances and strangers to sleep in her bed, observing and photographing them. An experimental documentary art project about intimacy, privacy, vulnerability, observation and the boundary between ordinary lives and artistic intervention. Fragmentary, intimate, unsettling and inquisitive rather than conventionally plotted.",
+    "praises": "The Museum of Modern Art describes the work as a key early artist's book in Calle's practice.",
+    "criticisms": "",
+    "sources": [
+      "https://production-gcp.moma.org/magazine/articles/1420",
+      "https://www.newyorker.com/books/under-review/sophie-calle-and-the-art-of-leaving-a-trace"
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Famesick",
+    "summary": "A candid personal memoir exploring fame, illness, relationships and the experience of living publicly. Intimate self examination, bodily vulnerability, identity and the pressures of celebrity drive the narrative. Confessional, reflective and darkly funny, centered on a complicated human voice rather than an invented speculative world.",
+    "praises": "Reviewers praise Dunham's incisive, candid account of fame and illness.",
+    "criticisms": "Some reviewers find the memoir scattershot and lacking in self-awareness.",
+    "sources": [
+      "https://www.publishersweekly.com/9780593129326",
+      "https://www.theguardian.com/books/2026/apr/27/famesick-by-lena-dunham-review-when-celebrity-causes-side-effects"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Daja's Book",
+    "summary": "A young metalworker develops her magical gifts while navigating exclusion from her former community and confronting a dangerous wildfire. Friendship, belonging, prejudice and practical cooperation shape this accessible coming of age fantasy. Young protagonists grow through their responsibilities, supported by a close found family and a vividly imagined magic system.",
+    "praises": "A Fantasy Literature reviewer praises the book's warmth.",
+    "criticisms": "",
+    "sources": [
+      "https://fantasyliterature.com/reviews/dajas-book/"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Annihilation",
+    "summary": "A biologist joins an expedition into an isolated region where unfamiliar ecological processes transform landscapes and people. Unreliable observation, bodily change and uncertainty undermine her understanding of reality. Atmospheric, unsettling and enigmatic, this science fiction horror narrative prioritizes mystery, estrangement and the limits of human knowledge.",
+    "praises": "Critics praise the novel's atmosphere and its compelling portrayal of the biologist.",
+    "criticisms": "Some reviewers find its plot abstract and its emotional impact limited.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/jeff-vandermeer/annihilation/",
+      "https://bookmarks.reviews/reviews/all/annihilation/"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "1984",
+    "summary": "A man living under a totalitarian surveillance state pursues forbidden love and private truth. Propaganda, manipulated language, political coercion and the destruction of independent thought shape his struggle. Bleak, controlled and oppressive, this dystopian novel uses individual suffering to examine power and the possibility of resistance.",
+    "praises": "Early critics called the novel a major work, and its political language remains widely discussed.",
+    "criticisms": "Some early criticism questioned the plausibility of the romance and the novel's bleakness.",
+    "sources": [
+      "https://www.washingtonpost.com/archive/lifestyle/1983/09/04/1984/dbe5e0d8-40df-4719-ab94-4f32428fb895/",
+      "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Yours Truly",
+    "summary": "Two doctors overcome a disastrous first impression through letters, friendship and an increasingly complicated romantic arrangement. Anxiety, family obligations, vulnerability and emotional trust shape their relationship. Warm, humorous and accessible contemporary romance with sympathetic characters, mutual care and a strong emphasis on healing and connection.",
+    "praises": "Publishers Weekly praises its prose and plotting; Kirkus highlights its humor and emotional challenges.",
+    "criticisms": "Kirkus notes that the romance includes substantial emotional difficulty.",
+    "sources": [
+      "https://www.hachettebookgroup.com/titles/abby-jimenez/yours-truly/9781538704417/",
+      "https://www.kirkusreviews.com/book-reviews/abby-jimenez/yours-truly-jimenez/"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Dark Matter",
+    "summary": "A physicist is abducted into an alternate version of his life and struggles to return to his family. Parallel universes and branching choices power an urgent chase through competing possibilities. Fast paced, high concept and suspenseful, combining scientific speculation with questions about identity, regret and romantic commitment.",
+    "praises": "Reviewers praise the book's relentless pace and inventive central twist.",
+    "criticisms": "Some critics find its science explanations overly technical.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/blake-crouch/dark-matter-crouch/",
+      "https://bookmarks.reviews/reviews/all/dark-matter/"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "First Lie Wins",
+    "summary": "A woman operating under a false identity carries out assignments for a mysterious employer while attempting to protect her concealed past. Deception, surveillance, manipulation and shifting loyalties drive a tightly plotted suspense story. A twist oriented crime thriller centered on identity and the difficulty of trusting appearances.",
+    "praises": "Kirkus praises the thriller's momentum and twists.",
+    "criticisms": "Some reviewers find the plot convoluted and say its twists can feel overworked.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/ashley-elston/first-lie-wins/",
+      "https://www.publishersweekly.com/9780593492918",
+      "https://thebibliophilicworld.wordpress.com/2024/11/07/first-lie-wins/"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Half His Age",
+    "summary": "A teenage girl's desire for an older man exposes uncomfortable questions about validation, power, sexuality and emotional immaturity. Contemporary coming of age fiction with a provocative focus on flawed choices and unequal relationships. Intimate and psychologically uneasy, examining vulnerability and self perception rather than presenting an idealized romance.",
+    "praises": "The New York Times Book Review praises its fearless treatment of disaffected girlhood.",
+    "criticisms": "A Book Marks excerpt says the novel’s insights may feel familiar to readers acquainted with age-gap fiction.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/half-his-age/",
+      "https://www.washingtonpost.com/books/2026/01/24/half-his-age-jennette-mccurdy-review/"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "In Five Years",
+    "summary": "A career focused woman briefly experiences an apparent glimpse of her life five years in the future, with an unexpected partner. Friendship, love, grief and the limits of planning reshape her interpretation of that experience. Accessible emotional contemporary fiction using a small speculative device to explore human relationships.",
+    "praises": "Reviewers praise its emotional exploration of friendship, love, and loss.",
+    "criticisms": "Publishers Weekly notes that the plot relies on well-worn tropes.",
+    "sources": [
+      "https://www.publishersweekly.com/9781982137441",
+      "https://www.rebeccaserle.com/in-five-years"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Part of Your World",
+    "summary": "A doctor from a prestigious family falls for a younger man rooted in a small town. Class expectations, family pressure and conflicting responsibilities complicate their attraction. Warm, funny contemporary romance centered on self determination, emotional support and the struggle to choose a life outside inherited expectations.",
+    "praises": "Kirkus and other reviewers praise Jimenez's mix of humor and emotional depth.",
+    "criticisms": "",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/abby-jimenez/part-of-your-world-jimenez/",
+      "https://www.hachettebookgroup.com/titles/abby-jimenez/part-of-your-world/9781538704370/"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Yesteryear",
+    "summary": "A woman whose public identity depends on an idealized traditional domestic life encounters a reality that challenges that carefully managed image. Speculative social satire exploring gender, authenticity, privilege and performed domesticity. Darkly comic and unsettling, using an unusual premise to expose contradictions between an attractive story and lived experience.",
+    "praises": "Kirkus calls the satire funny, topical, and intelligent.",
+    "criticisms": "Some reviewers question the novel's perspective on its religious themes.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/caro-claire-burke/yesteryear/",
+      "https://www.theguardian.com/books/2026/apr/16/yesteryear-by-caro-claire-burke-review-the-downfall-of-an-allamerican-tradwife"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "The Housemaid",
+    "summary": "A financially vulnerable woman takes a live in housekeeping job with a wealthy family whose polished household conceals dangerous secrets. Unequal power, manipulation, confinement and unreliable appearances drive the suspense. Accessible, fast paced domestic thriller with escalating reversals and a strong emphasis on plot twists.",
+    "praises": "Readers often praise the thriller's fast pace and surprising reversals.",
+    "criticisms": "Some reviewers criticize its prose as plain and its twists as heightened.",
+    "sources": [
+      "https://www.commonsensemedia.org/book-reviews/the-housemaid",
+      "https://revisitbooks.com/the-housemaid-review/"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Norwegian Wood",
+    "summary": "A young man remembers student life, romantic relationships and the lasting effects of loss. Emotional distance, depression, sexuality and loneliness shape his coming of age. Melancholic, intimate and reflective literary fiction, grounded in human relationships and memory rather than an elaborate speculative premise.",
+    "praises": "Kirkus praises Murakami's clear rendering of the protagonist's emotional and intellectual life.",
+    "criticisms": "A Berkeley Fiction Review critic finds the pacing tedious and the portrayals of women awkward.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/haruki-murakami/norwegian-wood/",
+      "https://berkeleyfictionreview.org/2024/10/17/love-loss-and-longing-in-haruki-murakamis-norwegian-wood/"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "The Silent Patient",
+    "summary": "A psychotherapist becomes determined to understand a painter who stopped speaking after killing her husband. Obsession, hidden motives and concealed histories unfold through an investigation into trauma and silence. A tightly engineered psychological mystery whose structure depends on unreliable interpretations and a major revelation.",
+    "praises": "Reviewers often praise the book's effective twist and page-turning suspense.",
+    "criticisms": "Kirkus criticizes the twist as contrived and predictable to savvy readers.",
+    "sources": [
+      "https://www.washingtonpost.com/entertainment/books/the-silent-patient-ends-with-a-major-twist-should-a-savvy-reader-have-seen-it-coming/2020/06/16/39299b10-afd3-11ea-8758-bfd1d045525a_story.html",
+      "https://www.kirkusreviews.com/book-reviews/alex-michaelides/the-silent-patient/"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Mailman",
+    "summary": "A personal account of delivering mail in Appalachia, using work and everyday encounters to reconsider purpose, community and belonging. Observant, humane nonfiction centered on ordinary people and the social texture of a place. Reflective and often humorous, connecting a change in occupation with a change in perspective.",
+    "praises": "Kirkus calls the memoir charming, and Booklist gives it a starred review.",
+    "criticisms": "The Washington Post describes the writing as boisterous and profane.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-starring-grant/mailman-2/",
+      "https://www.washingtonpost.com/books/2025/07/24/mailman-book-steven-grant-review/",
+      "https://www.simonandschuster.net/books/Mailman/Stephen-Starring-Grant/9781668018057"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "People We Meet on Vacation",
+    "summary": "Two very different friends reunite for a vacation after a rupture in their long running annual travel tradition. Shared memories, unspoken attraction and fears of change complicate their relationship. Humorous, accessible romantic fiction using travel and alternating time periods to explore friendship, home and emotional vulnerability.",
+    "praises": "Reviewers praise Henry's depiction of friendship, travel, and early-adult uncertainty.",
+    "criticisms": "Some critics see the friends-to-lovers plot as familiar.",
+    "sources": [
+      "https://www.washingtonpost.com/entertainment/books/people-we-meet-on-vacation/2021/05/11/0773422a-b274-11eb-ab43-bebddc5a0f65_story.html",
+      "https://bookmarks.reviews/reviews/all/people-we-meet-on-vacation/"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Just for the Summer",
+    "summary": "Two people with a peculiar history of helping former partners find lasting love agree to a temporary relationship. Family trauma, mental health and caregiving complicate a playful premise. Warm, emotional contemporary romance with humor, supportive relationships and a strong emphasis on healing and personal growth.",
+    "praises": "Publishers Weekly praises its empathy and believable emotional conflicts.",
+    "criticisms": "Kirkus finds the family drama leaves limited room for romance.",
+    "sources": [
+      "https://www.publishersweekly.com/9781538704431",
+      "https://www.kirkusreviews.com/book-reviews/abby-jimenez/just-for-the-summer-2/"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "The Mountain in the Sea",
+    "summary": "Researchers investigate potentially intelligent octopuses while human institutions compete to control new forms of intelligence and labor. Consciousness, communication, ecological exploitation and artificial intelligence are central. Reflective and concept driven science fiction with a suspense framework, examining the ethics of recognizing minds unlike our own.",
+    "praises": "Reviewers praise its thoughtful treatment of intelligence and nonhuman life.",
+    "criticisms": "Some criticism notes that philosophical discussion can outweigh external action.",
+    "sources": [
+      "https://sfrareview.org/2025/04/21/the-mountain-in-the-sea/",
+      "https://divemagazine.com/scuba-diving-news/review-the-mountain-in-the-sea-by-ray-nayler"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Recursion",
+    "summary": "A detective and a scientist confront technology that destabilizes memory and transforms reality. Repeated lives, cascading consequences and attempts to repair catastrophic changes drive the plot. High concept, fast paced science fiction suspense focused on grief, identity, scientific ambition and the emotional costs of altering the past.",
+    "praises": "Reviewers praise its complex structure, emotional stakes, and rapid pace.",
+    "criticisms": "",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/recursion/",
+      "https://www.kirkusreviews.com/book-reviews/blake-crouch/recursion/"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Death with Interruptions",
+    "summary": "People in one country abruptly stop dying, throwing institutions and private lives into confusion. Bureaucracy, religion, mortality and love are explored through an impossible premise and an ironic narrative voice. Philosophical, darkly humorous literary fiction that shifts from social satire toward an intimate examination of human connection.",
+    "praises": "Kirkus praises the novel's striking premise and expanding social possibilities.",
+    "criticisms": "The Spokesman-Review critic objects to the book’s chaotic syntax and sparse punctuation.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/jose-saramago/death-with-interruptions/",
+      "https://www.publishersweekly.com/9780151012749",
+      "https://www.spokesman.com/stories/2008/oct/26/death-takes-a-holiday/"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Dungeon Crawler Carl",
+    "summary": "An ordinary man and his companion cat must survive a lethal dungeon game staged as entertainment for an alien audience. Game mechanics, tactical improvisation, outrageous violence and institutional cruelty combine with friendship. Fast paced, irreverent science fantasy with absurd humor and an emotional core beneath the spectacle.",
+    "praises": "Readers praise its comic energy, inventive game world, and emotional character work.",
+    "criticisms": "A reviewer notes that its game-like structure can feel like watching someone else play.",
+    "sources": [
+      "https://www.wsj.com/arts-culture/books/dungeon-crawler-carl-matt-dinniman-33886312",
+      "https://www.goodreads.com/book/show/56791389-dungeon-crawler-carl",
+      "https://sfbook.com/dungeon-crawler-carl.htm"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "I'm Glad My Mom Died",
+    "summary": "A former child actor recounts parental control, abuse, disordered eating and the struggle to establish an independent identity. Blunt, intimate and darkly funny memoir about a complicated mother daughter relationship. Personal voice and emotional honesty expose the pressures of performance and the difficult work of recovery.",
+    "praises": "Reviewers praise McCurdy's blunt, darkly funny voice and emotional honesty.",
+    "criticisms": "An academic review says the memoir ends before readers see the healing process continue.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/im-glad-my-mom-died/",
+      "https://www.goodreads.com/en/book/show/59366244-i-m-glad-my-mom-died",
+      "https://journals.sagepub.com/doi/pdf/10.1177/0092055X231197890?download=true"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "The Wedding People",
+    "summary": "A distressed woman arrives at a luxury hotel and becomes unexpectedly entangled with a wedding party. Unlikely friendships, social performance, grief and second chances transform the encounter. Character centered contemporary fiction balancing dark humor, emotional vulnerability and observations about the gap between public celebrations and private unhappiness.",
+    "praises": "Reviewers praise its blend of absurd humor, tenderness, and nuanced characters.",
+    "criticisms": "Kirkus finds the shift from earnest drama to broad farce somewhat jarring.",
+    "sources": [
+      "https://www.google.com/books/edition/The_Wedding_People/2ZHXEAAAQBAJ",
+      "https://www.goodreads.com/book/show/237905787-wedding-people",
+      "https://www.kirkusreviews.com/book-reviews/alison-espach/the-wedding-people/"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Children of Time",
+    "summary": "Human survivors seeking a home encounter a world shaped by an experiment in accelerated evolution. Civilization, intelligence and cooperation develop across vast timescales and unfamiliar species. Ambitious, concept driven science fiction with extensive world building, biological speculation and a conflict between human assumptions and alternative forms of society.",
+    "praises": "The novel won the Arthur C. Clarke Award, and reviewers praise its imaginative scale.",
+    "criticisms": "",
+    "sources": [
+      "https://www.goodreads.com/book/show/245139445-children-of-time",
+      "https://theaugustreview.com/reviews/children-of-time"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Tris's Book",
+    "summary": "A young weather mage and her friends defend their community against an external threat while learning to control powerful gifts. Friendship, trust, cooperation and responsibility shape this accessible fantasy adventure. Character development and belonging are central within a found family of young people with complementary magical abilities.",
+    "praises": "Publishers Weekly describes the audiobook as exciting.",
+    "criticisms": "",
+    "sources": [
+      "https://www.publishersweekly.com/9781932076240"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Sabriel",
+    "summary": "A young woman crosses into a dangerous magical kingdom to find her missing father and confront the restless dead. Necromancy, inherited duty, ancient threats and a sharply defined supernatural world drive the adventure. Atmospheric coming of age fantasy combining a quest structure with encounters across the boundary between life and death.",
+    "praises": "Readers and critics praise its distinctive death-magic system and atmospheric world.",
+    "criticisms": "One reviewer argues that Nix does not develop the romantic relationship convincingly.",
+    "sources": [
+      "https://www.goodreads.com/book/show/535197.Sabriel",
+      "https://karynskidlitreviews.wordpress.com/2017/05/02/sabriel-1995-by-garth-nix/"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Parable of the Sower",
+    "summary": "A young woman flees social collapse and forms a community while developing a new belief system centered on change. Inequality, racial injustice, survival and collective responsibility shape her journey. Urgent, character centered speculative fiction grounded in material hardship and the practical and ethical work of building a future.",
+    "praises": "The novel is widely praised for its urgency and prescient social vision.",
+    "criticisms": "Kirkus's original review criticizes its thin plot and preachy passages.",
+    "sources": [
+      "https://www.newyorker.com/magazine/2021/03/15/how-octavia-butler-reimagines-sex-and-survival",
+      "https://www.kirkusreviews.com/book-reviews/octavia-e-butler/parable-of-the-sower/"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "All Systems Red",
+    "summary": "A security android secretly gains autonomy and would prefer watching entertainment to interacting with people, but must protect a scientific expedition. Dry humor, social discomfort, action and corporate exploitation shape the story. Accessible character centered science fiction about autonomy, trust and reluctant connection.",
+    "praises": "Reviewers praise Murderbot's dry voice, brisk action, and unusual character depth.",
+    "criticisms": "Metaphorosis Reviews considers the novella too brief.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/all-systems-red/",
+      "https://www.thatbookishlife.com/all-systems-red-review/",
+      "https://reviews.metaphorosis.com/review/all-systems-red-martha-wells/"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "None of This Is True",
+    "summary": "A podcaster forms a connection with a woman whose account of her family becomes increasingly disturbing. True crime storytelling, obsession, manipulation and competing narratives complicate the search for truth. Dark contemporary suspense focused on dangerous intimacy, unreliable testimony and the consequences of turning another person's life into content.",
+    "praises": "Readers praise the tense pacing and disturbing, unreliable characters.",
+    "criticisms": "Some reviewers dislike the ending or the use of true-crime themes.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/lisa-jewell/none-of-this-is-true/",
+      "https://www.goodreads.com/book/show/62334527-none-of-this-is-true"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Blindness",
+    "summary": "An unexplained epidemic of blindness exposes the fragility of social institutions and forces strangers into dependence on one another. Violence, dignity, power and solidarity are examined through a disturbing impossible premise. Philosophical literary fiction with an ironic narrative voice and a sustained interest in human behavior under extreme pressure.",
+    "praises": "Kirkus calls it a superb novel, and reviewers praise its moral force.",
+    "criticisms": "Its graphic cruelty and unconventional punctuation can be difficult for some readers.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/jose-saramago/blindness/",
+      "https://www.josesaramago.org/en/book/blindness-essay/"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Hyperion",
+    "summary": "Pilgrims traveling toward an enigmatic and dangerous destination tell stories that reveal different corners of a distant future civilization. Religion, time, artificial intelligence, violence and grief intersect across varied narrative forms. Ambitious science fiction combining elaborate world building, literary allusion and linked personal accounts.",
+    "praises": "The novel is celebrated for its linked stories, rich world, and literary ambition.",
+    "criticisms": "Some reviewers find the frame structure and abrupt ending unsatisfying.",
+    "sources": [
+      "https://www.goodreads.com/book/show/20918502-hyperion",
+      "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095939578",
+      "https://kara.reviews/hyperion/"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "The Black Company",
+    "summary": "A mercenary company serves powerful figures in a morally compromised magical war. Soldiers' loyalties, survival and pragmatic decisions matter more than heroic ideals. Gritty military fantasy with a compressed narrative voice, dark supernatural forces and considerable attention to campaigns, power struggles and the everyday life of professional fighters.",
+    "praises": "Grimdark Magazine calls it a classic and praises its originality, grit, and character work.",
+    "criticisms": "",
+    "sources": [
+      "https://www.grimdarkmagazine.com/review-the-black-company-by-glen-cook/"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Tomorrow, and Tomorrow, and Tomorrow",
+    "summary": "Friends collaborate on video games across decades, negotiating artistic ambition, disability, intimacy and estrangement. Creative work becomes a language for connection as well as a source of conflict. Emotional, character centered literary fiction about friendship, authorship, failure and the changing meanings of love.",
+    "praises": "Critics praise its expansive portrait of friendship and its imaginative games.",
+    "criticisms": "Some reviewers find the characters' professional success too easy and personal suffering too intense.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/tomorrow-and-tomorrow-and-tomorrow/",
+      "https://www.washingtonpost.com/books/2022/06/28/gabrielle-zevin-tomorrow-and-tomorrow-and-tomorrow-book-review/"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Project Hail Mary",
+    "summary": "A solitary astronaut uses scientific problem solving to investigate a threat to life on Earth, forming an unexpected friendship along the way. Experiments, ingenuity and cooperation drive an accessible survival adventure. Optimistic, humorous and emotionally engaging science fiction that explains technical ideas through immediate practical challenges.",
+    "praises": "Reviewers praise its ingenuity, humor, and engaging central friendship.",
+    "criticisms": "Some critics find the prose, jokes, or scientific problem-solving repetitive.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/project-hail-mary/",
+      "https://www.washingtonpost.com/entertainment/books/andy-weirs-project-hail-mary-is-a-bestseller-it-also-has-some-problems/2021/05/22/7ccd3578-b8bc-11eb-a5fe-bb49dc89a248_story.html"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Educated",
+    "summary": "A woman raised in an isolated survivalist family pursues formal education and confronts the costs of intellectual and personal independence. Family loyalty, abuse, memory and identity shape her account. Reflective, emotionally intense memoir about self transformation and the conflict between belonging and the right to define one's own experience.",
+    "praises": "The memoir received broad acclaim for its powerful story and clear, compelling prose.",
+    "criticisms": "Some reviewers say the final section lacks emotional distance.",
+    "sources": [
+      "https://www.newyorker.com/recommends/read/educated-by-tara-westover",
+      "https://bookmarks.reviews/reviews/all/educated/"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Scythe",
+    "summary": "In a society that has eliminated natural death, two teenagers train for the institution responsible for controlling population through deliberate killing. Ethics, power, corruption and mortality shape their choices. Accessible, plot driven speculative fiction with moral dilemmas, institutional conflict and developing relationships.",
+    "praises": "Kirkus praises its thoughtful questions and thrilling story.",
+    "criticisms": "Some reviewers find the world-building more compelling than the character development.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/neal-shusterman/scythe/",
+      "https://www.commonsensemedia.org/book-reviews/scythe"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "The 7½ Deaths of Evelyn Hardcastle",
+    "summary": "A man must solve a murder at an isolated country house while repeatedly experiencing the day through different people's bodies. Memory, identity and constrained knowledge create an intricate puzzle. Atmospheric, twist driven mystery combining a traditional ensemble investigation with time loops and an elaborate speculative mechanism.",
+    "praises": "Critics praise its imaginative structure and inventive manor-house mystery.",
+    "criticisms": "Some readers find the many identities and timeline hard to track.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/the-7-%C2%BD-deaths-of-evelyn-hardcastle/",
+      "https://mcpl.bibliocommons.com/v2/record/S89C827083/comments"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "'Salem's Lot",
+    "summary": "A writer returns to a small town where a spreading supernatural threat reveals private secrets and communal vulnerabilities. An ensemble of ordinary residents confronts fear, evil and the failure of familiar protections. Slowly developing horror with a strong sense of place, traditional monsters and escalating violence.",
+    "praises": "Kirkus praised the novel's small-town setting and vampire horror.",
+    "criticisms": "Its slow build and large cast may test readers' patience.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/salems-lot/"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "The Ballad of Songbirds and Snakes",
+    "summary": "An ambitious young man mentors a contestant in a lethal public competition and confronts choices about status, survival and control. Political spectacle, class inequality and moral compromise drive his development. Character focused dystopian fiction examining how personal ambition becomes entangled with authoritarian institutions.",
+    "praises": "Reviewers praise its ambitious political themes and detailed character study.",
+    "criticisms": "Critics are divided over making Snow the central viewpoint character.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/suzanne-collins/the-ballad-of-songbirds-and-snakes/",
+      "https://bookmarks.reviews/reviews/all/the-ballad-of-songbirds-and-snakes-a-hunger-games-novel/"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "The Guest List",
+    "summary": "Guests gather for a glamorous wedding on an isolated island, where concealed resentments and past connections lead to violence. Multiple perspectives gradually expose motives and secrets. Atmospheric contemporary murder mystery built around social tension, unreliable appearances and delayed revelations. The investigation moves through several narrators.",
+    "praises": "Reviewers praise its atmosphere, shifting viewpoints, and entertaining suspense.",
+    "criticisms": "Some readers find the multiple narrators slow or the characters unlikeable.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/the-guest-list/",
+      "https://www.publishersweekly.com/9780062868930"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Geek Love",
+    "summary": "An unconventional carnival family deliberately creates children with bodily differences, with devastating consequences for love, loyalty and power. Cult behavior, exploitation and the desire to be exceptional shape an intimate family narrative. Dark, grotesque and psychologically complex literary fiction with an extraordinary premise and fiercely human emotional stakes.",
+    "praises": "Critics praise its daring imagination and its unsettling, darkly compelling family story.",
+    "criticisms": "Some readers find its grotesque subject matter repellent and its prose uneven.",
+    "sources": [
+      "https://www.publishersweekly.com/9780394569024",
+      "https://www.washingtonpost.com/books/2022/11/11/katherine-dunn-toad/"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Carrie Soto Is Back",
+    "summary": "A retired tennis champion attempts a demanding comeback to defend her legacy. Ambition, aging, public judgment and her relationship with her father shape the pursuit. Accessible character centered fiction balancing competitive momentum with emotional vulnerability and the question of whether achievement can provide lasting self worth.",
+    "praises": "Reviewers praise its vivid tennis scenes and father-daughter relationship.",
+    "criticisms": "Some critics find the protagonist difficult to like.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/taylor-jenkins-reid/carrie-soto-is-back/",
+      "https://www.washingtonpost.com/books/2022/08/17/taylor-jenkins-reid-tennis/",
+      "https://bookmarks.reviews/reviews/all/carrie-soto-is-back/"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Sunrise on the Reaping",
+    "summary": "A young contestant is forced into a deadly state controlled competition where propaganda and spectacle shape what the public believes. Survival, love, coercion and resistance drive the narrative. Emotionally engaging dystopian fiction examining institutional violence, unequal power and the manipulation of collective memory.",
+    "praises": "Kirkus and other reviewers praise its suspense, personal insight, and world-building.",
+    "criticisms": "Some reviewers consider the return to Panem overly familiar or emotionally harsh.",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/suzanne-collins/sunrise-on-the-reaping-a-hunger-games-novel-the-hunger-games/",
+      "https://www.theguardian.com/books/2025/mar/18/sunrise-on-the-reaping-by-suzanne-collins-review-second-hunger-games-prequel-haymitch-abernathy"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "The Paris Apartment",
+    "summary": "A woman arrives at her brother's apartment building in Paris to find him missing and the neighbors unwilling to explain what happened. Class, hidden connections and conflicting perspectives complicate the investigation. Atmospheric contemporary suspense organized around secrets, suspicion and a progressively revealed criminal history.",
+    "praises": "Reviewers praise its fast pace, twisty plotting, and entertaining setting.",
+    "criticisms": "Some critics find the characters unconvincing and the plot less cohesive.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/the-paris-apartment/",
+      "https://ireadthereforeiblog.com/2026/01/04/the-paris-apartment-by-lucy-foley/"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Tender Is the Flesh",
+    "summary": "A society normalizes the industrial production of human meat, and a worker becomes personally entangled with its victims. Dehumanization, complicity and consumer institutions are examined through bodily violence and emotional detachment. Bleak allegorical horror with a shocking premise, clinical descriptions and sustained moral discomfort.",
+    "praises": "Reviewers praise its forceful dystopian critique and unsettling effect.",
+    "criticisms": "The graphic violence and clinical tone can overwhelm some readers.",
+    "sources": [
+      "https://www.theguardian.com/books/2020/feb/21/tender-is-the-flesh-agustina-bazterrica-review",
+      "https://bookmarks.reviews/reviews/all/tender-is-the-flesh/",
+      "https://www.kirkusreviews.com/book-reviews/agustina-bazterrica/tender-flesh/"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Lakewood",
+    "summary": "A young Black woman joins a secretive medical study to support her family and encounters increasingly disturbing forms of control. Economic precarity, racial exploitation, bodily autonomy and care shape the story. Surreal, unsettling literary fiction that ties a speculative institution to intimate family obligations and systemic injustice.",
+    "praises": "Reviewers praise its vivid writing and treatment of medical racism and exploitation.",
+    "criticisms": "Some critics say the second half does not fulfill the promise of the first.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/lakewood/",
+      "https://www.goodreads.com/en/book/show/51166519"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Animal Farm",
+    "summary": "Farm animals overthrow their human owner, only to see promises of equality corrupted by new leaders. Propaganda, power, class and the betrayal of collective ideals drive a clear allegorical narrative. Short, accessible and darkly satirical fiction using talking animals to examine political institutions and manipulation.",
+    "praises": "The novella is widely praised for its clarity, satire, and lasting political force.",
+    "criticisms": "Early reviewers criticized the fable as politically inaccurate and artistically mechanical.",
+    "sources": [
+      "https://www.theguardian.com/books/2026/jun/22/from-burma-to-big-brother-george-orwells-best-books-ranked",
+      "https://en.wikipedia.org/wiki/Animal_Farm",
+      "https://english.washington.edu/sites/english/files/documents/research/jaccard_-_critical_reception_of_animal_farm.pdf#page=5"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Sandry's Book",
+    "summary": "Four isolated young people with unusual magical abilities begin learning together under adult mentors. Friendship, trauma, practical skills and cooperation turn strangers into a found family. Accessible coming of age fantasy focused on belonging, mutual support and the development of complementary gifts.",
+    "praises": "Kirkus praises the magical world and well-realized young characters.",
+    "criticisms": "Publishers Weekly notes that the story has a shaky start.",
+    "sources": [
+      "https://www.tamora-pierce.net/books/sandrys-book/",
+      "https://www.publishersweekly.com/9780590553568"
+    ]
+  }
+]

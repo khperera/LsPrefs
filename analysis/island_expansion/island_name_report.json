@@ -1,0 +1,1485 @@
+{
+  "method": "Three rounds of exact-name embedding search in the same frozen Nomic space as the books. Each name is encoded with the same clustering prefix. Rank candidates by own-centroid cosine minus 0.2 times the strongest competing-centroid cosine, prioritizing names whose closest centroid is their own. Start with readable theme names, then revise the strongest candidates with geographic suffixes and member-derived words. Book positions, DBSCAN membership and ratings stay fixed.",
+  "results": [
+    {
+      "view": "semantic",
+      "id": 0,
+      "old": "Nightmare Atoll",
+      "name": "Supernatural Horror",
+      "cosine": 0.8652476072311401,
+      "previous_cosine": 0.7395948171615601,
+      "centroid_margin": 0.12211728096008301,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Supernatural Horror",
+          "cosine": 0.8652476072311401,
+          "margin": 0.12211728096008301,
+          "score": 0.7166215181350708
+        },
+        {
+          "round": 2,
+          "candidate_count": 470,
+          "best_name": "Supernatural Horror",
+          "cosine": 0.8652476072311401,
+          "margin": 0.12211728096008301,
+          "score": 0.7166215181350708
+        },
+        {
+          "round": 3,
+          "candidate_count": 494,
+          "best_name": "Supernatural Horror",
+          "cosine": 0.8652476072311401,
+          "margin": 0.12211728096008301,
+          "score": 0.7166215181350708
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 1,
+      "old": "Wonderwood Island",
+      "name": "Fantasy Adventures and Politics",
+      "cosine": 0.8709353804588318,
+      "previous_cosine": 0.7062896490097046,
+      "centroid_margin": 0.07550746202468872,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 5,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Magic, Dragons and Politics",
+          "cosine": 0.8359357118606567,
+          "margin": 0.08831411600112915,
+          "score": 0.6864113807678223
+        },
+        {
+          "round": 2,
+          "candidate_count": 478,
+          "best_name": "Fantasy Adventures and Politics",
+          "cosine": 0.8709353804588318,
+          "margin": 0.07550746202468872,
+          "score": 0.7118498086929321
+        },
+        {
+          "round": 3,
+          "candidate_count": 511,
+          "best_name": "Fantasy Adventures and Politics",
+          "cosine": 0.8709353804588318,
+          "margin": 0.07550746202468872,
+          "score": 0.7118498086929321
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 2,
+      "old": "Memoir Harbor",
+      "name": "Memoir",
+      "cosine": 0.9093811511993408,
+      "previous_cosine": 0.840660810470581,
+      "centroid_margin": 0.1167367696762085,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 5,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Memoir",
+          "cosine": 0.9093811511993408,
+          "margin": 0.1167367696762085,
+          "score": 0.7508522868156433
+        },
+        {
+          "round": 2,
+          "candidate_count": 457,
+          "best_name": "Memoir",
+          "cosine": 0.9093811511993408,
+          "margin": 0.1167367696762085,
+          "score": 0.7508522868156433
+        },
+        {
+          "round": 3,
+          "candidate_count": 471,
+          "best_name": "Memoir",
+          "cosine": 0.9093811511993408,
+          "margin": 0.1167367696762085,
+          "score": 0.7508522868156433
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 3,
+      "old": "Love Sick Island",
+      "name": "Romance",
+      "cosine": 0.8788255453109741,
+      "previous_cosine": 0.6595205068588257,
+      "centroid_margin": 0.12679946422576904,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Romance and Longing",
+          "cosine": 0.860237717628479,
+          "margin": 0.0816720724105835,
+          "score": 0.704524576663971
+        },
+        {
+          "round": 2,
+          "candidate_count": 475,
+          "best_name": "Romance",
+          "cosine": 0.8788255453109741,
+          "margin": 0.12679946422576904,
+          "score": 0.7284203171730042
+        },
+        {
+          "round": 3,
+          "candidate_count": 499,
+          "best_name": "Romance",
+          "cosine": 0.8788255453109741,
+          "margin": 0.12679946422576904,
+          "score": 0.7284203171730042
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 4,
+      "old": "Murder Mystery Isles",
+      "name": "Mystery and Investigation",
+      "cosine": 0.8745496273040771,
+      "previous_cosine": 0.8234337568283081,
+      "centroid_margin": 0.08571517467498779,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 440,
+          "best_name": "Mystery and Investigation",
+          "cosine": 0.8745496273040771,
+          "margin": 0.08571517467498779,
+          "score": 0.7167827486991882
+        },
+        {
+          "round": 2,
+          "candidate_count": 467,
+          "best_name": "Mystery and Investigation",
+          "cosine": 0.8745496273040771,
+          "margin": 0.08571517467498779,
+          "score": 0.7167827486991882
+        },
+        {
+          "round": 3,
+          "candidate_count": 501,
+          "best_name": "Mystery and Investigation",
+          "cosine": 0.8745496273040771,
+          "margin": 0.08571517467498779,
+          "score": 0.7167827486991882
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 5,
+      "old": "Discovery Reef",
+      "name": "History, Science and Ecology",
+      "cosine": 0.9062455892562866,
+      "previous_cosine": 0.7001993060112,
+      "centroid_margin": 0.09141278266906738,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "History, Science and Power",
+          "cosine": 0.8763898611068726,
+          "margin": 0.05671590566635132,
+          "score": 0.7124550342559814
+        },
+        {
+          "round": 2,
+          "candidate_count": 465,
+          "best_name": "Nonfiction History and Ecology",
+          "cosine": 0.8906964659690857,
+          "margin": 0.08357375860214233,
+          "score": 0.7292718887329102
+        },
+        {
+          "round": 3,
+          "candidate_count": 499,
+          "best_name": "History, Science and Ecology",
+          "cosine": 0.9062455892562866,
+          "margin": 0.09141278266906738,
+          "score": 0.7432790398597717
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 6,
+      "old": "Starbound Shores",
+      "name": "Science Fiction",
+      "cosine": 0.8842748403549194,
+      "previous_cosine": 0.7373971343040466,
+      "centroid_margin": 0.09115779399871826,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 3,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Science Fiction",
+          "cosine": 0.8842748403549194,
+          "margin": 0.09115779399871826,
+          "score": 0.7256514430046082
+        },
+        {
+          "round": 2,
+          "candidate_count": 459,
+          "best_name": "Science Fiction",
+          "cosine": 0.8842748403549194,
+          "margin": 0.09115779399871826,
+          "score": 0.7256514430046082
+        },
+        {
+          "round": 3,
+          "candidate_count": 483,
+          "best_name": "Science Fiction",
+          "cosine": 0.8842748403549194,
+          "margin": 0.09115779399871826,
+          "score": 0.7256514430046082
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 7,
+      "old": "Misfit Mainland",
+      "name": "Literary Family Sagas",
+      "cosine": 0.8615493178367615,
+      "previous_cosine": 0.6511704921722412,
+      "centroid_margin": 0.06585848331451416,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Literary Family Sagas",
+          "cosine": 0.8615493178367615,
+          "margin": 0.06585848331451416,
+          "score": 0.7024111747741699
+        },
+        {
+          "round": 2,
+          "candidate_count": 448,
+          "best_name": "Literary Family Sagas",
+          "cosine": 0.8615493178367615,
+          "margin": 0.06585848331451416,
+          "score": 0.7024111747741699
+        },
+        {
+          "round": 3,
+          "candidate_count": 449,
+          "best_name": "Literary Family Sagas",
+          "cosine": 0.8615493178367615,
+          "margin": 0.06585848331451416,
+          "score": 0.7024111747741699
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 8,
+      "old": "Blackmail Bay",
+      "name": "Noir Crime and Blackmail Harbor",
+      "cosine": 0.8461707830429077,
+      "previous_cosine": 0.7048876285552979,
+      "centroid_margin": 0.0750167965888977,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 5,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Noir Crime",
+          "cosine": 0.827694296836853,
+          "margin": 0.06861650943756104,
+          "score": 0.6758787631988525
+        },
+        {
+          "round": 2,
+          "candidate_count": 475,
+          "best_name": "Noir Crime and Detectives",
+          "cosine": 0.8517862558364868,
+          "margin": 0.04297918081283569,
+          "score": 0.6900248527526855
+        },
+        {
+          "round": 3,
+          "candidate_count": 506,
+          "best_name": "Noir Crime and Blackmail Harbor",
+          "cosine": 0.8461707830429077,
+          "margin": 0.0750167965888977,
+          "score": 0.6919399499893188
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 9,
+      "old": "Wonderwood Island",
+      "name": "Animated Adventures and Imagination",
+      "cosine": 0.8710764646530151,
+      "previous_cosine": 0.7535005211830139,
+      "centroid_margin": 0.08102381229400635,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Fantasy Adventures",
+          "cosine": 0.8460018634796143,
+          "margin": 0.08547472953796387,
+          "score": 0.6938964128494263
+        },
+        {
+          "round": 2,
+          "candidate_count": 483,
+          "best_name": "Animated Adventures and Imagination",
+          "cosine": 0.8710764646530151,
+          "margin": 0.08102381229400635,
+          "score": 0.7130659222602844
+        },
+        {
+          "round": 3,
+          "candidate_count": 509,
+          "best_name": "Animated Adventures and Imagination",
+          "cosine": 0.8710764646530151,
+          "margin": 0.08102381229400635,
+          "score": 0.7130659222602844
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 10,
+      "old": "Love Sick Island",
+      "name": "Romantic Comedy and Relationships Harbor",
+      "cosine": 0.8868098258972168,
+      "previous_cosine": 0.6810087561607361,
+      "centroid_margin": 0.0666426420211792,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Romantic Comedy",
+          "cosine": 0.8797340393066406,
+          "margin": 0.0782475471496582,
+          "score": 0.719436764717102
+        },
+        {
+          "round": 2,
+          "candidate_count": 453,
+          "best_name": "Romantic Comedy",
+          "cosine": 0.8797340393066406,
+          "margin": 0.0782475471496582,
+          "score": 0.719436764717102
+        },
+        {
+          "round": 3,
+          "candidate_count": 460,
+          "best_name": "Romantic Comedy and Relationships Harbor",
+          "cosine": 0.8868098258972168,
+          "margin": 0.0666426420211792,
+          "score": 0.7227764129638672
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 11,
+      "old": "Nightmare Atoll",
+      "name": "Science Fiction and Horror",
+      "cosine": 0.8652433753013611,
+      "previous_cosine": 0.7392900586128235,
+      "centroid_margin": 0.053716957569122314,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Supernatural Horror",
+          "cosine": 0.8500583171844482,
+          "margin": 0.052818238735198975,
+          "score": 0.6906102895736694
+        },
+        {
+          "round": 2,
+          "candidate_count": 479,
+          "best_name": "Science Fiction and Horror",
+          "cosine": 0.8652433753013611,
+          "margin": 0.053716957569122314,
+          "score": 0.7029380798339844
+        },
+        {
+          "round": 3,
+          "candidate_count": 508,
+          "best_name": "Science Fiction and Horror",
+          "cosine": 0.8652433753013611,
+          "margin": 0.053716957569122314,
+          "score": 0.7029380798339844
+        }
+      ]
+    },
+    {
+      "view": "semantic",
+      "id": 12,
+      "old": "Misfit Mainland",
+      "name": "Family Drama and Performance Shores",
+      "cosine": 0.8426268100738525,
+      "previous_cosine": 0.6947510242462158,
+      "centroid_margin": 0.027720332145690918,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 1,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Family Saga",
+          "cosine": 0.8127273321151733,
+          "margin": 0.021100640296936035,
+          "score": 0.6544020175933838
+        },
+        {
+          "round": 2,
+          "candidate_count": 480,
+          "best_name": "Family Drama and Performance Island",
+          "cosine": 0.8344621658325195,
+          "margin": 0.0277402400970459,
+          "score": 0.6731177568435669
+        },
+        {
+          "round": 3,
+          "candidate_count": 506,
+          "best_name": "Family Drama and Performance Shores",
+          "cosine": 0.8426268100738525,
+          "margin": 0.027720332145690918,
+          "score": 0.6796455383300781
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1000,
+      "old": "Fresh Start Cove",
+      "name": "Literary Lives and Vulnerability",
+      "cosine": 0.8785351514816284,
+      "previous_cosine": 0.6521649360656738,
+      "centroid_margin": 0.0385739803314209,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Literary Lives and Memory",
+          "cosine": 0.8571845889091492,
+          "margin": 0.0033957958221435547,
+          "score": 0.6864268183708191
+        },
+        {
+          "round": 2,
+          "candidate_count": 462,
+          "best_name": "Literary Lives and Vulnerability",
+          "cosine": 0.8785351514816284,
+          "margin": 0.0385739803314209,
+          "score": 0.7105429172515869
+        },
+        {
+          "round": 3,
+          "candidate_count": 485,
+          "best_name": "Literary Lives and Vulnerability",
+          "cosine": 0.8785351514816284,
+          "margin": 0.0385739803314209,
+          "score": 0.7105429172515869
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1001,
+      "old": "True Story Coast",
+      "name": "Nonfiction History and Research",
+      "cosine": 0.8737329840660095,
+      "previous_cosine": 0.7207083702087402,
+      "centroid_margin": 0.053196847438812256,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Nonfiction History",
+          "cosine": 0.8598630428314209,
+          "margin": 0.04724019765853882,
+          "score": 0.6973384618759155
+        },
+        {
+          "round": 2,
+          "candidate_count": 476,
+          "best_name": "Nonfiction History and Research",
+          "cosine": 0.8737329840660095,
+          "margin": 0.053196847438812256,
+          "score": 0.7096257209777832
+        },
+        {
+          "round": 3,
+          "candidate_count": 515,
+          "best_name": "Nonfiction History and Research",
+          "cosine": 0.8737329840660095,
+          "margin": 0.053196847438812256,
+          "score": 0.7096257209777832
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1002,
+      "old": "Wonderwood Island",
+      "name": "Fantasy Adventures and Magic",
+      "cosine": 0.8842874765396118,
+      "previous_cosine": 0.7181148529052734,
+      "centroid_margin": 0.10163623094558716,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Magic and Adventure",
+          "cosine": 0.8521066904067993,
+          "margin": 0.08360064029693604,
+          "score": 0.6984055042266846
+        },
+        {
+          "round": 2,
+          "candidate_count": 479,
+          "best_name": "Fantasy Adventures and Magic",
+          "cosine": 0.8842874765396118,
+          "margin": 0.10163623094558716,
+          "score": 0.7277572154998779
+        },
+        {
+          "round": 3,
+          "candidate_count": 502,
+          "best_name": "Fantasy Adventures and Magic",
+          "cosine": 0.8842874765396118,
+          "margin": 0.10163623094558716,
+          "score": 0.7277572154998779
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1003,
+      "old": "Starbound Shores",
+      "name": "Science Fiction and Society",
+      "cosine": 0.8901985883712769,
+      "previous_cosine": 0.7171211242675781,
+      "centroid_margin": 0.06929194927215576,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Science Fiction",
+          "cosine": 0.881773829460144,
+          "margin": 0.055822551250457764,
+          "score": 0.7165835499763489
+        },
+        {
+          "round": 2,
+          "candidate_count": 455,
+          "best_name": "Science Fiction and Society",
+          "cosine": 0.8901985883712769,
+          "margin": 0.06929194927215576,
+          "score": 0.7260172367095947
+        },
+        {
+          "round": 3,
+          "candidate_count": 484,
+          "best_name": "Science Fiction and Society",
+          "cosine": 0.8901985883712769,
+          "margin": 0.06929194927215576,
+          "score": 0.7260172367095947
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1004,
+      "old": "Love Sick Island",
+      "name": "Romance",
+      "cosine": 0.8765535354614258,
+      "previous_cosine": 0.6603823900222778,
+      "centroid_margin": 0.1209343671798706,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Romance and Longing",
+          "cosine": 0.8606126308441162,
+          "margin": 0.07857352495193481,
+          "score": 0.704204797744751
+        },
+        {
+          "round": 2,
+          "candidate_count": 475,
+          "best_name": "Romance",
+          "cosine": 0.8765535354614258,
+          "margin": 0.1209343671798706,
+          "score": 0.7254297137260437
+        },
+        {
+          "round": 3,
+          "candidate_count": 499,
+          "best_name": "Romance",
+          "cosine": 0.8765535354614258,
+          "margin": 0.1209343671798706,
+          "score": 0.7254297137260437
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1005,
+      "old": "Murder Mystery Isles",
+      "name": "Murder Mystery and Investigation",
+      "cosine": 0.8864864110946655,
+      "previous_cosine": 0.8206920027732849,
+      "centroid_margin": 0.08359003067016602,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 440,
+          "best_name": "Mystery and Investigation",
+          "cosine": 0.8713024258613586,
+          "margin": 0.09824162721633911,
+          "score": 0.7166902422904968
+        },
+        {
+          "round": 2,
+          "candidate_count": 471,
+          "best_name": "Murder Mystery and Investigation",
+          "cosine": 0.8864864110946655,
+          "margin": 0.08359003067016602,
+          "score": 0.7259071469306946
+        },
+        {
+          "round": 3,
+          "candidate_count": 502,
+          "best_name": "Murder Mystery and Investigation",
+          "cosine": 0.8864864110946655,
+          "margin": 0.08359003067016602,
+          "score": 0.7259071469306946
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1006,
+      "old": "Memory Highlands",
+      "name": "Literary Family Sagas Harbor",
+      "cosine": 0.8534342050552368,
+      "previous_cosine": 0.7480420470237732,
+      "centroid_margin": 0.014235854148864746,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 5,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Literary Lives and Memory Shores",
+          "cosine": 0.8545250296592712,
+          "margin": 0.003973543643951416,
+          "score": 0.6844147443771362
+        },
+        {
+          "round": 2,
+          "candidate_count": 456,
+          "best_name": "Literary Family Sagas Harbor",
+          "cosine": 0.8534342050552368,
+          "margin": 0.014235854148864746,
+          "score": 0.6855945587158203
+        },
+        {
+          "round": 3,
+          "candidate_count": 456,
+          "best_name": "Literary Family Sagas Harbor",
+          "cosine": 0.8534342050552368,
+          "margin": 0.014235854148864746,
+          "score": 0.6855945587158203
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1007,
+      "old": "Blackmail Bay",
+      "name": "Noir Crime and Betrayals",
+      "cosine": 0.8583936095237732,
+      "previous_cosine": 0.7021732926368713,
+      "centroid_margin": 0.027373850345611572,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Noir Crime",
+          "cosine": 0.826399564743042,
+          "margin": 0.01888728141784668,
+          "score": 0.664897084236145
+        },
+        {
+          "round": 2,
+          "candidate_count": 465,
+          "best_name": "Noir Crime and Betrayals",
+          "cosine": 0.8583936095237732,
+          "margin": 0.027373850345611572,
+          "score": 0.692189633846283
+        },
+        {
+          "round": 3,
+          "candidate_count": 490,
+          "best_name": "Noir Crime and Betrayals",
+          "cosine": 0.8583936095237732,
+          "margin": 0.027373850345611572,
+          "score": 0.692189633846283
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1008,
+      "old": "Spyglass Strait",
+      "name": "Espionage Thrillers and Intelligence",
+      "cosine": 0.8753186464309692,
+      "previous_cosine": 0.7485824823379517,
+      "centroid_margin": 0.06979942321777344,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 4,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Espionage Thrillers",
+          "cosine": 0.861667275428772,
+          "margin": 0.06849312782287598,
+          "score": 0.7030324339866638
+        },
+        {
+          "round": 2,
+          "candidate_count": 453,
+          "best_name": "Espionage Thrillers and Intelligence",
+          "cosine": 0.8753186464309692,
+          "margin": 0.06979942321777344,
+          "score": 0.7142148017883301
+        },
+        {
+          "round": 3,
+          "candidate_count": 461,
+          "best_name": "Espionage Thrillers and Intelligence",
+          "cosine": 0.8753186464309692,
+          "margin": 0.06979942321777344,
+          "score": 0.7142148017883301
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1009,
+      "old": "Crosscurrents",
+      "name": "Science Fiction and Dungeon Game",
+      "cosine": 0.8412349224090576,
+      "previous_cosine": 0.6298543214797974,
+      "centroid_margin": 0.016946375370025635,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 2,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Science Fantasy Adventures",
+          "cosine": 0.8224831819534302,
+          "margin": -0.01767909526824951,
+          "score": 0.6544507145881653
+        },
+        {
+          "round": 2,
+          "candidate_count": 454,
+          "best_name": "Science Fiction and Dungeon Game",
+          "cosine": 0.8412349224090576,
+          "margin": 0.016946375370025635,
+          "score": 0.6763771772384644
+        },
+        {
+          "round": 3,
+          "candidate_count": 468,
+          "best_name": "Science Fiction and Dungeon Game",
+          "cosine": 0.8412349224090576,
+          "margin": 0.016946375370025635,
+          "score": 0.6763771772384644
+        }
+      ]
+    },
+    {
+      "view": "gentle",
+      "id": 1010,
+      "old": "Nightmare Atoll",
+      "name": "Horror",
+      "cosine": 0.8501125574111938,
+      "previous_cosine": 0.7486308217048645,
+      "centroid_margin": 0.10463356971740723,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 3,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Horror and Folklore",
+          "cosine": 0.8421081304550171,
+          "margin": 0.04635119438171387,
+          "score": 0.6829567551612854
+        },
+        {
+          "round": 2,
+          "candidate_count": 476,
+          "best_name": "Horror",
+          "cosine": 0.8501125574111938,
+          "margin": 0.10463356971740723,
+          "score": 0.7010167837142944
+        },
+        {
+          "round": 3,
+          "candidate_count": 504,
+          "best_name": "Horror",
+          "cosine": 0.8501125574111938,
+          "margin": 0.10463356971740723,
+          "score": 0.7010167837142944
+        }
+      ]
+    },
+    {
+      "view": "tight",
+      "id": 1100,
+      "old": "Misfit Mainland",
+      "name": "Literary Lives and Memory",
+      "cosine": 0.8657023906707764,
+      "previous_cosine": 0.66745924949646,
+      "centroid_margin": 0.018425822257995605,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Literary Lives and Memory",
+          "cosine": 0.8657023906707764,
+          "margin": 0.018425822257995605,
+          "score": 0.6962471008300781
+        },
+        {
+          "round": 2,
+          "candidate_count": 448,
+          "best_name": "Literary Lives and Memory",
+          "cosine": 0.8657023906707764,
+          "margin": 0.018425822257995605,
+          "score": 0.6962471008300781
+        },
+        {
+          "round": 3,
+          "candidate_count": 450,
+          "best_name": "Literary Lives and Memory",
+          "cosine": 0.8657023906707764,
+          "margin": 0.018425822257995605,
+          "score": 0.6962471008300781
+        }
+      ]
+    },
+    {
+      "view": "tight",
+      "id": 1101,
+      "old": "Memoir Harbor",
+      "name": "Memoir",
+      "cosine": 0.9113667011260986,
+      "previous_cosine": 0.8391037583351135,
+      "centroid_margin": 0.11149317026138306,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Memoir",
+          "cosine": 0.9113667011260986,
+          "margin": 0.11149317026138306,
+          "score": 0.7513920068740845
+        },
+        {
+          "round": 2,
+          "candidate_count": 457,
+          "best_name": "Memoir",
+          "cosine": 0.9113667011260986,
+          "margin": 0.11149317026138306,
+          "score": 0.7513920068740845
+        },
+        {
+          "round": 3,
+          "candidate_count": 471,
+          "best_name": "Memoir",
+          "cosine": 0.9113667011260986,
+          "margin": 0.11149317026138306,
+          "score": 0.7513920068740845
+        }
+      ]
+    },
+    {
+      "view": "tight",
+      "id": 1102,
+      "old": "Wonderwood Island",
+      "name": "Fantasy Adventures and Magic",
+      "cosine": 0.885418176651001,
+      "previous_cosine": 0.7196804285049438,
+      "centroid_margin": 0.09111738204956055,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Magic and Adventure",
+          "cosine": 0.8531328439712524,
+          "margin": 0.07391095161437988,
+          "score": 0.697288453578949
+        },
+        {
+          "round": 2,
+          "candidate_count": 479,
+          "best_name": "Fantasy Adventures and Magic",
+          "cosine": 0.885418176651001,
+          "margin": 0.09111738204956055,
+          "score": 0.7265580296516418
+        },
+        {
+          "round": 3,
+          "candidate_count": 502,
+          "best_name": "Fantasy Adventures and Magic",
+          "cosine": 0.885418176651001,
+          "margin": 0.09111738204956055,
+          "score": 0.7265580296516418
+        }
+      ]
+    },
+    {
+      "view": "tight",
+      "id": 1103,
+      "old": "Nightmare Atoll",
+      "name": "Supernatural Horror",
+      "cosine": 0.8685986995697021,
+      "previous_cosine": 0.7490959763526917,
+      "centroid_margin": 0.10407412052154541,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Supernatural Horror",
+          "cosine": 0.8685986995697021,
+          "margin": 0.10407412052154541,
+          "score": 0.7156937718391418
+        },
+        {
+          "round": 2,
+          "candidate_count": 470,
+          "best_name": "Supernatural Horror",
+          "cosine": 0.8685986995697021,
+          "margin": 0.10407412052154541,
+          "score": 0.7156937718391418
+        },
+        {
+          "round": 3,
+          "candidate_count": 494,
+          "best_name": "Supernatural Horror",
+          "cosine": 0.8685986995697021,
+          "margin": 0.10407412052154541,
+          "score": 0.7156937718391418
+        }
+      ]
+    },
+    {
+      "view": "tight",
+      "id": 1104,
+      "old": "Starbound Shores",
+      "name": "Science Fiction and Society",
+      "cosine": 0.8899160623550415,
+      "previous_cosine": 0.7187662124633789,
+      "centroid_margin": 0.0668262243270874,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Science Fiction",
+          "cosine": 0.8812323808670044,
+          "margin": 0.06581765413284302,
+          "score": 0.7181494235992432
+        },
+        {
+          "round": 2,
+          "candidate_count": 455,
+          "best_name": "Science Fiction and Society",
+          "cosine": 0.8899160623550415,
+          "margin": 0.0668262243270874,
+          "score": 0.7252981066703796
+        },
+        {
+          "round": 3,
+          "candidate_count": 484,
+          "best_name": "Science Fiction and Society",
+          "cosine": 0.8899160623550415,
+          "margin": 0.0668262243270874,
+          "score": 0.7252981066703796
+        }
+      ]
+    },
+    {
+      "view": "tight",
+      "id": 1105,
+      "old": "Love Sick Island",
+      "name": "Romance and Relationships",
+      "cosine": 0.8762879967689514,
+      "previous_cosine": 0.6603823900222778,
+      "centroid_margin": 0.11573928594589233,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Romance and Longing",
+          "cosine": 0.8606126308441162,
+          "margin": 0.07730448246002197,
+          "score": 0.7039510011672974
+        },
+        {
+          "round": 2,
+          "candidate_count": 475,
+          "best_name": "Romance",
+          "cosine": 0.8765535354614258,
+          "margin": 0.11404198408126831,
+          "score": 0.7240512371063232
+        },
+        {
+          "round": 3,
+          "candidate_count": 499,
+          "best_name": "Romance and Relationships",
+          "cosine": 0.8762879967689514,
+          "margin": 0.11573928594589233,
+          "score": 0.7241782546043396
+        }
+      ]
+    },
+    {
+      "view": "tight",
+      "id": 1106,
+      "old": "Murder Mystery Isles",
+      "name": "Murder Mystery and Investigation",
+      "cosine": 0.8731634616851807,
+      "previous_cosine": 0.8133288621902466,
+      "centroid_margin": 0.12468451261520386,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 440,
+          "best_name": "Murder and Mystery",
+          "cosine": 0.8672065734863281,
+          "margin": 0.09828126430511475,
+          "score": 0.7134215235710144
+        },
+        {
+          "round": 2,
+          "candidate_count": 487,
+          "best_name": "Murder Mystery and Investigation",
+          "cosine": 0.8731634616851807,
+          "margin": 0.12468451261520386,
+          "score": 0.7234676480293274
+        },
+        {
+          "round": 3,
+          "candidate_count": 515,
+          "best_name": "Murder Mystery and Investigation",
+          "cosine": 0.8731634616851807,
+          "margin": 0.12468451261520386,
+          "score": 0.7234676480293274
+        }
+      ]
+    },
+    {
+      "view": "tight",
+      "id": 1107,
+      "old": "Discovery Reef",
+      "name": "Nonfiction History and Research",
+      "cosine": 0.8764647245407104,
+      "previous_cosine": 0.7039681673049927,
+      "centroid_margin": 0.06123042106628418,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "History, Science and Power",
+          "cosine": 0.8642685413360596,
+          "margin": 0.047318100929260254,
+          "score": 0.7008784413337708
+        },
+        {
+          "round": 2,
+          "candidate_count": 469,
+          "best_name": "Nonfiction History and Research",
+          "cosine": 0.8764647245407104,
+          "margin": 0.06123042106628418,
+          "score": 0.7134178876876831
+        },
+        {
+          "round": 3,
+          "candidate_count": 498,
+          "best_name": "Nonfiction History and Research",
+          "cosine": 0.8764647245407104,
+          "margin": 0.06123042106628418,
+          "score": 0.7134178876876831
+        }
+      ]
+    },
+    {
+      "view": "bold",
+      "id": 1200,
+      "old": "Misfit Mainland",
+      "name": "Literary Lives and Memory",
+      "cosine": 0.8659725785255432,
+      "previous_cosine": 0.6646590232849121,
+      "centroid_margin": 0.01869601011276245,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Literary Lives and Memory",
+          "cosine": 0.8659725785255432,
+          "margin": 0.01869601011276245,
+          "score": 0.6965172290802002
+        },
+        {
+          "round": 2,
+          "candidate_count": 448,
+          "best_name": "Literary Lives and Memory",
+          "cosine": 0.8659725785255432,
+          "margin": 0.01869601011276245,
+          "score": 0.6965172290802002
+        },
+        {
+          "round": 3,
+          "candidate_count": 450,
+          "best_name": "Literary Lives and Memory",
+          "cosine": 0.8659725785255432,
+          "margin": 0.01869601011276245,
+          "score": 0.6965172290802002
+        }
+      ]
+    },
+    {
+      "view": "bold",
+      "id": 1201,
+      "old": "Memoir Harbor",
+      "name": "Memoir",
+      "cosine": 0.9113667011260986,
+      "previous_cosine": 0.8391037583351135,
+      "centroid_margin": 0.10910773277282715,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Memoir",
+          "cosine": 0.9113667011260986,
+          "margin": 0.10910773277282715,
+          "score": 0.7509149312973022
+        },
+        {
+          "round": 2,
+          "candidate_count": 457,
+          "best_name": "Memoir",
+          "cosine": 0.9113667011260986,
+          "margin": 0.10910773277282715,
+          "score": 0.7509149312973022
+        },
+        {
+          "round": 3,
+          "candidate_count": 471,
+          "best_name": "Memoir",
+          "cosine": 0.9113667011260986,
+          "margin": 0.10910773277282715,
+          "score": 0.7509149312973022
+        }
+      ]
+    },
+    {
+      "view": "bold",
+      "id": 1202,
+      "old": "Wonderwood Island",
+      "name": "Fantasy Adventures and Magic",
+      "cosine": 0.8846104741096497,
+      "previous_cosine": 0.7214534282684326,
+      "centroid_margin": 0.10341894626617432,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Fantasy Adventures",
+          "cosine": 0.8507649898529053,
+          "margin": 0.08663225173950195,
+          "score": 0.6979384422302246
+        },
+        {
+          "round": 2,
+          "candidate_count": 484,
+          "best_name": "Fantasy Adventures and Magic",
+          "cosine": 0.8846104741096497,
+          "margin": 0.10341894626617432,
+          "score": 0.7283721566200256
+        },
+        {
+          "round": 3,
+          "candidate_count": 504,
+          "best_name": "Fantasy Adventures and Magic",
+          "cosine": 0.8846104741096497,
+          "margin": 0.10341894626617432,
+          "score": 0.7283721566200256
+        }
+      ]
+    },
+    {
+      "view": "bold",
+      "id": 1203,
+      "old": "Starbound Shores",
+      "name": "Science Fiction and Society",
+      "cosine": 0.8897688388824463,
+      "previous_cosine": 0.716920018196106,
+      "centroid_margin": 0.07314068078994751,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Science Fiction",
+          "cosine": 0.8814841508865356,
+          "margin": 0.07218962907791138,
+          "score": 0.7196252346038818
+        },
+        {
+          "round": 2,
+          "candidate_count": 455,
+          "best_name": "Science Fiction and Society",
+          "cosine": 0.8897688388824463,
+          "margin": 0.07314068078994751,
+          "score": 0.7264431715011597
+        },
+        {
+          "round": 3,
+          "candidate_count": 484,
+          "best_name": "Science Fiction and Society",
+          "cosine": 0.8897688388824463,
+          "margin": 0.07314068078994751,
+          "score": 0.7264431715011597
+        }
+      ]
+    },
+    {
+      "view": "bold",
+      "id": 1204,
+      "old": "Love Sick Island",
+      "name": "Romance",
+      "cosine": 0.8765535354614258,
+      "previous_cosine": 0.6603823900222778,
+      "centroid_margin": 0.11717069149017334,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Romance and Longing",
+          "cosine": 0.8606126308441162,
+          "margin": 0.08041685819625854,
+          "score": 0.7045734524726868
+        },
+        {
+          "round": 2,
+          "candidate_count": 475,
+          "best_name": "Romance",
+          "cosine": 0.8765535354614258,
+          "margin": 0.11717069149017334,
+          "score": 0.7246769666671753
+        },
+        {
+          "round": 3,
+          "candidate_count": 499,
+          "best_name": "Romance",
+          "cosine": 0.8765535354614258,
+          "margin": 0.11717069149017334,
+          "score": 0.7246769666671753
+        }
+      ]
+    },
+    {
+      "view": "bold",
+      "id": 1205,
+      "old": "Murder Mystery Isles",
+      "name": "Murder Mystery and Investigation",
+      "cosine": 0.8758264780044556,
+      "previous_cosine": 0.8135038018226624,
+      "centroid_margin": 0.1313403844833374,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 440,
+          "best_name": "Murder and Mystery",
+          "cosine": 0.8696818351745605,
+          "margin": 0.10075652599334717,
+          "score": 0.7158967852592468
+        },
+        {
+          "round": 2,
+          "candidate_count": 479,
+          "best_name": "Murder Mystery and Investigation",
+          "cosine": 0.8758264780044556,
+          "margin": 0.1313403844833374,
+          "score": 0.726929247379303
+        },
+        {
+          "round": 3,
+          "candidate_count": 507,
+          "best_name": "Murder Mystery and Investigation",
+          "cosine": 0.8758264780044556,
+          "margin": 0.1313403844833374,
+          "score": 0.726929247379303
+        }
+      ]
+    },
+    {
+      "view": "bold",
+      "id": 1206,
+      "old": "Nightmare Atoll",
+      "name": "Supernatural Horror",
+      "cosine": 0.8663529753684998,
+      "previous_cosine": 0.746406614780426,
+      "centroid_margin": 0.10003596544265747,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "Supernatural Horror",
+          "cosine": 0.8663529753684998,
+          "margin": 0.10003596544265747,
+          "score": 0.7130895853042603
+        },
+        {
+          "round": 2,
+          "candidate_count": 470,
+          "best_name": "Supernatural Horror",
+          "cosine": 0.8663529753684998,
+          "margin": 0.10003596544265747,
+          "score": 0.7130895853042603
+        },
+        {
+          "round": 3,
+          "candidate_count": 494,
+          "best_name": "Supernatural Horror",
+          "cosine": 0.8663529753684998,
+          "margin": 0.10003596544265747,
+          "score": 0.7130895853042603
+        }
+      ]
+    },
+    {
+      "view": "bold",
+      "id": 1207,
+      "old": "Discovery Reef",
+      "name": "Nonfiction History and Research",
+      "cosine": 0.8764647245407104,
+      "previous_cosine": 0.7039681673049927,
+      "centroid_margin": 0.06050080060958862,
+      "own_centroid_rank": 1,
+      "nearest_books_in_island": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "candidate_count": 441,
+          "best_name": "History, Science and Power",
+          "cosine": 0.8642685413360596,
+          "margin": 0.04780477285385132,
+          "score": 0.700975775718689
+        },
+        {
+          "round": 2,
+          "candidate_count": 469,
+          "best_name": "Nonfiction History and Research",
+          "cosine": 0.8764647245407104,
+          "margin": 0.06050080060958862,
+          "score": 0.7132719159126282
+        },
+        {
+          "round": 3,
+          "candidate_count": 498,
+          "best_name": "Nonfiction History and Research",
+          "cosine": 0.8764647245407104,
+          "margin": 0.06050080060958862,
+          "score": 0.7132719159126282
+        }
+      ]
+    }
+  ]
+}

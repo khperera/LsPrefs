@@ -1,0 +1,11 @@
+{
+  "config_index": 664,
+  "config": {
+    "family": "knn",
+    "space": "nomic_original",
+    "k": 9,
+    "temp": 0.5,
+    "agg": "median"
+  },
+  "training_inner_mae": 0.5867346938775511
+}

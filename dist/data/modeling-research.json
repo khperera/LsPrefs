@@ -1,0 +1,58 @@
+{
+  "target_mae": 0.25,
+  "nested_head_mae": 0.6428571428571429,
+  "families": [
+    {
+      "name": "author_blend",
+      "mae": 0.791039503197571
+    },
+    {
+      "name": "constant",
+      "mae": 0.8214285714285714
+    },
+    {
+      "name": "knn",
+      "mae": 0.6428571428571429
+    },
+    {
+      "name": "ridge",
+      "mae": 0.8109310327636711
+    },
+    {
+      "name": "svr",
+      "mae": 0.8643422248318239
+    },
+    {
+      "name": "transfer",
+      "mae": 0.7343955884046818
+    }
+  ],
+  "configuration_count": 968,
+  "rated_books": 49,
+  "within_quarter_star": 16,
+  "strong_encoders": [
+    {
+      "model": "Qwen/Qwen3-Embedding-0.6B-Q",
+      "format": "summary",
+      "mae": 0.8195076475850747
+    },
+    {
+      "model": "Qwen/Qwen3-Embedding-0.6B-Q",
+      "format": "reception",
+      "mae": 0.8067476291605353
+    },
+    {
+      "model": "snowflake/snowflake-arctic-embed-m",
+      "format": "summary",
+      "mae": 0.757544848271622
+    },
+    {
+      "model": "snowflake/snowflake-arctic-embed-m",
+      "format": "reception",
+      "mae": 0.7752384033996389
+    }
+  ],
+  "strong_nested": 0.7060289422832965,
+  "aspects": 0.9083131113260373,
+  "screen_regression_transfer": 0.7459644434897726
+}

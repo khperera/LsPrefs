@@ -1,0 +1,7 @@
+{
+  "All Systems Red": {
+    "personal_rating": 3.0,
+    "source": "User supplied the score in this conversation on December 7, 2026; the original screenshot score was cropped.",
+    "applied_to": ["book_profiles.tsv", "all_book_map_data.json", "all_books.csv", "supervised_map_data.json", "validation outputs"]
+  }
+}

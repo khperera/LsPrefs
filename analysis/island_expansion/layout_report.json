@@ -1,0 +1,65 @@
+[
+  {
+    "pool": "original",
+    "layout": "gentle",
+    "original74_neighbor_recall": 0.5432432432432434,
+    "original74_trustworthiness": 0.8859131859131859,
+    "trustworthiness": 0.9314818781085648
+  },
+  {
+    "pool": "original",
+    "layout": "tight",
+    "original74_neighbor_recall": 0.5540540540540541,
+    "original74_trustworthiness": 0.9045454545454545,
+    "trustworthiness": 0.9396944384950382
+  },
+  {
+    "pool": "original",
+    "layout": "bold",
+    "original74_neighbor_recall": 0.5459459459459459,
+    "original74_trustworthiness": 0.9065110565110566,
+    "trustworthiness": 0.9429642321696294
+  },
+  {
+    "pool": "plus50",
+    "layout": "gentle",
+    "original74_neighbor_recall": 0.5648648648648649,
+    "original74_trustworthiness": 0.8997133497133497,
+    "trustworthiness": 0.9360556563823351
+  },
+  {
+    "pool": "plus50",
+    "layout": "tight",
+    "original74_neighbor_recall": 0.5378378378378378,
+    "original74_trustworthiness": 0.8935298935298935,
+    "trustworthiness": 0.9462596415607986
+  },
+  {
+    "pool": "plus50",
+    "layout": "bold",
+    "original74_neighbor_recall": 0.5432432432432432,
+    "original74_trustworthiness": 0.8883292383292383,
+    "trustworthiness": 0.9527053085299455
+  },
+  {
+    "pool": "plus250",
+    "layout": "gentle",
+    "original74_neighbor_recall": 0.5486486486486487,
+    "original74_trustworthiness": 0.8831285831285831,
+    "trustworthiness": 0.9431457537466941
+  },
+  {
+    "pool": "plus250",
+    "layout": "tight",
+    "original74_neighbor_recall": 0.5432432432432432,
+    "original74_trustworthiness": 0.8914823914823915,
+    "trustworthiness": 0.9571090765501028
+  },
+  {
+    "pool": "plus250",
+    "layout": "bold",
+    "original74_neighbor_recall": 0.5324324324324324,
+    "original74_trustworthiness": 0.8966011466011465,
+    "trustworthiness": 0.9625734645900675
+  }
+]

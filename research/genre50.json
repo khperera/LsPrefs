@@ -1,0 +1,552 @@
+[
+  {
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "genre": "Science fiction",
+    "summary": "Genly Ai, an envoy from the Ekumen, travels to the frozen planet Gethen to persuade its nations to join an interstellar alliance. His mission becomes a test of trust as political rivalry and his assumptions about gender shape his relationship with Estraven.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.ursulakleguin.com/left-hand-darkness"
+    ]
+  },
+  {
+    "title": "A Canticle for Leibowitz",
+    "author": "Walter M. Miller Jr.",
+    "genre": "Post-apocalyptic science fiction",
+    "summary": "After nuclear war destroys civilization, a Catholic order preserves fragments of knowledge across centuries. The novel follows monks devoted to the memory of Isaac Leibowitz as society rebuilds, rediscovers technology, and confronts the possibility of repeating its catastrophe.",
+    "praises": "Often praised for its dark humor, religious themes, and enduring warning about nuclear destruction.",
+    "criticisms": "Some readers find its pacing slow or uneven.",
+    "sources": [
+      "https://www.newyorker.com/books/page-turner/science-fiction-classic-still-smolders"
+    ]
+  },
+  {
+    "title": "The Dispossessed",
+    "author": "Ursula K. Le Guin",
+    "genre": "Science fiction",
+    "summary": "Physicist Shevek leaves the anarchist moon Anarres for its wealthy, hierarchical sister planet Urras, hoping to share a theory that could transform interstellar communication. Moving between the worlds and across time, his journey examines freedom, solidarity, property, and compromise.",
+    "praises": "Kirkus praised the novel as compelling.",
+    "criticisms": "",
+    "sources": [
+      "https://www.ursulakleguin.com/dispossessed"
+    ]
+  },
+  {
+    "title": "The Long Way to a Small, Angry Planet",
+    "author": "Becky Chambers",
+    "genre": "Science fiction",
+    "summary": "Rosemary Harper joins the crew of the Wayfarer, a small ship that tunnels wormholes across the galaxy. On a long assignment, the crew's varied species and personalities form a makeshift family while they negotiate cultural differences, danger, and questions of belonging.",
+    "praises": "Reviews celebrate its distinctive, diverse cast and warm character focus.",
+    "criticisms": "",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/the-long-way-to-a-small-angry-planet/"
+    ]
+  },
+  {
+    "title": "The Three-Body Problem",
+    "author": "Liu Cixin",
+    "genre": "Science fiction",
+    "summary": "In the aftermath of China's Cultural Revolution, astrophysicist Ye Wenjie makes a fateful contact with an alien civilization. Decades later, a nanomaterials researcher investigates scientists' apparent suicides and discovers a virtual reality game tied to an approaching extraterrestrial threat.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://us.macmillan.com/books/9781427251992/thethreebodyproblem/"
+    ]
+  },
+  {
+    "title": "The Fifth Season",
+    "author": "N. K. Jemisin",
+    "genre": "Fantasy",
+    "summary": "On a continent repeatedly shattered by catastrophic climate events, people capable of controlling seismic forces are feared and oppressed. Essun searches for her missing daughter after a world-ending rupture, while intersecting narratives reveal the history of the land and the source of its disasters.",
+    "praises": "The Guardian called the trilogy award-winning and praised its ambition.",
+    "criticisms": "",
+    "sources": [
+      "https://www.theguardian.com/books/2022/jul/20/top-10-21st-century-fantasy-novels-brian-attebery"
+    ]
+  },
+  {
+    "title": "Jonathan Strange & Mr Norrell",
+    "author": "Susanna Clarke",
+    "genre": "Historical fantasy",
+    "summary": "In an alternate nineteenth-century England, practical magic has faded into scholarship until reclusive Mr Norrell demonstrates real power. His ambitious pupil Jonathan Strange becomes his rival as their revival of English magic draws them into a dangerous bargain with a mysterious gentleman.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.bloomsbury.com/us/jonathan-strange--mr-norrell-9781526681553/"
+    ]
+  },
+  {
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "genre": "Epic fantasy",
+    "summary": "In a remote inn, a seemingly ordinary innkeeper reveals himself as Kvothe, a famed musician, magician, and adventurer. Over three days he recounts his orphaned childhood, education at the University, and search for the truth behind the enigmatic Chandrian.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://astrapublishinghouse.com/product/the-name-of-the-wind-9780756404079/"
+    ]
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "genre": "Fantasy",
+    "summary": "Bilbo Baggins, a comfort-loving hobbit, is recruited by wizard Gandalf to join thirteen dwarves reclaiming their mountain home and treasure from the dragon Smaug. Their journey through wild lands tests Bilbo's courage and resourcefulness, and brings him into possession of a mysterious ring.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.harperreach.com/products/the-hobbit-j-r-r-tolkien-9780261103344/"
+    ]
+  },
+  {
+    "title": "The Last Unicorn",
+    "author": "Peter S. Beagle",
+    "genre": "Fantasy",
+    "summary": "A unicorn learns she may be the last of her kind and leaves her forest to find what happened to the others. With a magician and a determined young woman, she follows the trail of King Haggard and the monstrous Red Bull, confronting mortality and loss.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.foliosociety.com/usa/the-last-unicorn"
+    ]
+  },
+  {
+    "title": "The Vanishing Half",
+    "author": "Brit Bennett",
+    "genre": "Literary fiction",
+    "summary": "Twin sisters Desiree and Stella grow up in a small Southern Black community. One returns home with her daughter; the other passes as white. Their daughters later cross paths. The novel explores how race, family, and identity shape the lives people inherit.",
+    "praises": "Reviews praise its nuanced, beautifully imagined treatment of identity and family.",
+    "criticisms": "Some reviews note that dramatic coincidences can make the plot feel scripted.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/the-vanishing-half/"
+    ]
+  },
+  {
+    "title": "The Rachel Incident",
+    "author": "Caroline O'Donoghue",
+    "genre": "Contemporary fiction",
+    "summary": "In 2010s Cork, student Rachel falls for her married literature professor while working at a bookshop. She asks her close friend James to help arrange a meeting. The events test their friendship and follow them into adulthood.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/714294/the-rachel-incident-by-caroline-odonoghue/9780593469446/"
+    ]
+  },
+  {
+    "title": "The Namesake",
+    "author": "Jhumpa Lahiri",
+    "genre": "Literary fiction",
+    "summary": "Born to Bengali immigrants in the United States, Gogol Ganguli grows up negotiating the name and cultural inheritance his parents chose for him. Across two generations, the novel follows family, love, and belonging between American life and the parents' memories of India.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://books.google.com/books/about/The_Namesake.html?id=ce__uQEACAAJ"
+    ]
+  },
+  {
+    "title": "The Dutch House",
+    "author": "Ann Patchett",
+    "genre": "Literary fiction",
+    "summary": "Danny and Maeve Conroy are expelled from their childhood mansion by their stepmother after their father's death. Recounted by Danny over five decades, their story follows the siblings' enduring bond, resentments, and repeated returns to the house that defined their fortunes.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://books.google.com/books/about/The_Dutch_House.html?id=P6xIzQEACAAJ"
+    ]
+  },
+  {
+    "title": "Yellowface",
+    "author": "R. F. Kuang",
+    "genre": "Literary satire",
+    "summary": "Writer June Hayward sees her more successful friend Athena Liu die. June takes Athena’s unpublished manuscript and publishes it as her own. The book becomes a hit, but June fears exposure as scrutiny grows around race, authorship, and publishing.",
+    "praises": "Some reviewers call it a blisteringly good satire of publishing privilege.",
+    "criticisms": "Other reviewers find its satire too obvious or insufficiently sharp.",
+    "sources": [
+      "https://bookmarks.reviews/reviews/all/yellowface/"
+    ]
+  },
+  {
+    "title": "Seven Days in June",
+    "author": "Tia Williams",
+    "genre": "Contemporary romance",
+    "summary": "Successful romance novelist Eva Mercy reunites at a literary event with Shane Hall, the elusive author she loved as a teenager. Their public reunion revives a weeklong connection from their past, while both navigate parenthood, creative work, and unresolved pain.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.hachettebookgroup.com/titles/tia-williams-2/seven-days-in-june/9781538719107/"
+    ]
+  },
+  {
+    "title": "The Kiss Quotient",
+    "author": "Helen Hoang",
+    "genre": "Contemporary romance",
+    "summary": "Stella Lane, an accomplished economist on the autism spectrum, hires escort Michael Phan to help her gain experience with dating and intimacy. Their structured arrangement develops into a relationship that challenges her assumptions about love and his obligations to his family.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/566902/the-kiss-quotient-by-helen-hoang/9780451490803/"
+    ]
+  },
+  {
+    "title": "The Lady’s Guide to Celestial Mechanics",
+    "author": "Olivia Waite",
+    "genre": "Historical romance",
+    "summary": "In Regency England, astronomer Lucy Muchelney seeks to translate a French astronomy text after her lover marries a man. She persuades wealthy widow Catherine St Day to fund the work; their collaboration grows into romance as Lucy confronts exclusion from scientific life.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://books.apple.com/us/book/the-ladys-guide-to-celestial-mechanics/id1437789145?ign-mpt=uo%3D4"
+    ]
+  },
+  {
+    "title": "Red, White & Royal Blue",
+    "author": "Casey McQuiston",
+    "genre": "Romantic comedy",
+    "summary": "After an international incident forces a public truce, Alex Claremont-Diaz, son of the U.S. president, and Britain's Prince Henry begin a secret correspondence. Their rivalry becomes love, complicating family expectations, political campaigns, and both men's public identities.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://us.macmillan.com/books/9781250316783/redwhiteroyalblue/"
+    ]
+  },
+  {
+    "title": "The Very Secret Society of Irregular Witches",
+    "author": "Sangu Mandanna",
+    "genre": "Fantasy romance",
+    "summary": "An isolated witch Mika Moon has spent her life hiding her magic, until an unusual job brings her to a remote English house. There she teaches three young witches while living with their guardians, including a prickly librarian, and discovers the possibility of found family.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/696866/the-very-secret-society-of-irregular-witches-by-sangu-mandanna/9780593439357/"
+    ]
+  },
+  {
+    "title": "The Murder of Roger Ackroyd",
+    "author": "Agatha Christie",
+    "genre": "Mystery",
+    "summary": "When wealthy Roger Ackroyd is found murdered in his study, village physician Dr. Sheppard assists Hercule Poirot, who has retired nearby. Poirot investigates a household of suspects, uncovering secrets tied to blackmail, inheritance, and a recent death.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/690363/the-murder-of-roger-ackroyd-by-agatha-christie/"
+    ]
+  },
+  {
+    "title": "The Long Goodbye",
+    "author": "Raymond Chandler",
+    "genre": "Crime fiction",
+    "summary": "Private detective Philip Marlowe befriends Terry Lennox, a troubled man whose wealthy wife is murdered. When Lennox disappears, Marlowe refuses to accept the official account and follows a trail through Hollywood, high society, and a famous writer's circle.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://books.google.com/books/about/The_Long_Goodbye.html?id=AmiNEAAAQBAJ"
+    ]
+  },
+  {
+    "title": "The No. 1 Ladies’ Detective Agency",
+    "author": "Alexander McCall Smith",
+    "genre": "Cozy mystery",
+    "summary": "Precious Ramotswe opens Botswana's first woman-run detective agency using an inheritance from her father. She solves cases involving missing people, fraud, and family troubles with practical insight, while building a life and business in Gaborone.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://alexandermccallsmith.com/book/the-no-1-ladies-detective-agency"
+    ]
+  },
+  {
+    "title": "The Devotion of Suspect X",
+    "author": "Keigo Higashino",
+    "genre": "Crime fiction",
+    "summary": "After Yasuko kills an abusive former partner in self-defense, her neighbor, mathematics teacher Ishigami, devises a plan to shield her from police. Detective Kusanagi and physicist Yukawa investigate, turning the case into a contest of logic, loyalty, and sacrifice.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://us.macmillan.com/books/9781429992312/thedevotionofsuspectx/"
+    ]
+  },
+  {
+    "title": "The Daughter of Time",
+    "author": "Josephine Tey",
+    "genre": "Historical mystery",
+    "summary": "Confined to hospital, Inspector Alan Grant investigates a portrait of Richard III and questions the traditional story that the king murdered his nephews. With help from a young researcher, he treats history as a detective case and weighs evidence against inherited legend.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://us.macmillan.com/books/9781529090352/thedaughteroftime/"
+    ]
+  },
+  {
+    "title": "The Spy Who Came in from the Cold",
+    "author": "John le Carré",
+    "genre": "Spy fiction",
+    "summary": "Alec Leamas, a weary British intelligence officer, returns from Berlin after his network collapses. MI6 sends him on one final deception across the Iron Curtain. Shifting loyalties and a relationship with a British communist make him question espionage’s ethics.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://johnlecarre.com/books/the-spy-who-came-in-from-the-cold"
+    ]
+  },
+  {
+    "title": "The Talented Mr. Ripley",
+    "author": "Patricia Highsmith",
+    "genre": "Psychological thriller",
+    "summary": "Tom Ripley, a financially precarious young man, is sent to Italy to persuade wealthy Dickie Greenleaf to return home. Tom becomes fascinated by Dickie's privileged life and increasingly willing to assume another identity to keep it for himself.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/79866/the-talented-mr-ripley-ripley-under-ground-ripleys-game-by-patricia-highsmith-introduction-by-grey-gowrie/"
+    ]
+  },
+  {
+    "title": "Presumed Innocent",
+    "author": "Scott Turow",
+    "genre": "Legal thriller",
+    "summary": "Prosecutor Rusty Sabich is assigned to investigate the murder of colleague Carolyn Polhemus, with whom he had an affair. As evidence points toward him, he faces trial in the office where he works and confronts the hidden motives of those around him.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.hachettebookgroup.com/titles/scott-turow/presumed-innocent/9781538757048/"
+    ]
+  },
+  {
+    "title": "The Day of the Jackal",
+    "author": "Frederick Forsyth",
+    "genre": "Thriller",
+    "summary": "A professional assassin known only as the Jackal is hired to kill French president Charles de Gaulle. French police and intelligence race to identify and stop him, while the novel tracks the meticulous preparation of both hunter and target.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/312289/the-day-of-the-jackal-by-frederick-forsyth/"
+    ]
+  },
+  {
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "genre": "Psychological thriller",
+    "summary": "On the morning of his fifth wedding anniversary, Nick Dunne reports his wife Amy missing. Their outwardly troubled marriage becomes a media spectacle as clues and alternating accounts reveal a manipulative struggle over truth, performance, and control.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://books.google.com/books/about/Gone_Girl.html?id=FQJVvgEACAAJ"
+    ]
+  },
+  {
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "genre": "Gothic fiction",
+    "summary": "Victor Frankenstein, a young scientist, assembles a living being from dead matter and recoils from his creation. The abandoned creature seeks companionship and understanding, but rejection and revenge draw creator and creation into a tragic pursuit across Europe and the Arctic.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://us.macmillan.com/books/9781035034840/frankenstein/"
+    ]
+  },
+  {
+    "title": "The Haunting of Hill House",
+    "author": "Shirley Jackson",
+    "genre": "Gothic horror",
+    "summary": "Dr. Montague invites three people to stay at Hill House, a mansion reputed to be haunted, to investigate its strange phenomena. Eleanor, lonely and psychologically vulnerable, forms an intense bond with the house as its disturbances grow more personal.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/321924/the-haunting-of-hill-house-by-shirley-jackson-introduction-by-laura-miller/9780143039983/"
+    ]
+  },
+  {
+    "title": "The Exorcist",
+    "author": "William Peter Blatty",
+    "genre": "Horror",
+    "summary": "When young Regan begins exhibiting alarming physical and behavioral changes, her mother seeks medical explanations before turning to the Catholic Church. Two priests undertake an exorcism, while the novel examines faith, doubt, and the limits of science amid supernatural terror.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://books.google.com/books/about/The_Exorcist.html?id=V2ufuQAACAAJ"
+    ]
+  },
+  {
+    "title": "Mexican Gothic",
+    "author": "Silvia Moreno-Garcia",
+    "genre": "Gothic horror",
+    "summary": "In 1950s Mexico, socialite Noemí Taboada travels to a decaying English-style mansion after receiving a disturbing letter from her cousin. The house's controlling family, strange dreams, and fungal secrets draw Noemí into a struggle for her cousin's survival.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/577068/mexican-gothic-by-silvia-moreno-garcia/"
+    ]
+  },
+  {
+    "title": "The Only Good Indians",
+    "author": "Stephen Graham Jones",
+    "genre": "Horror",
+    "summary": "Four Blackfeet men are haunted by a violent incident from a hunting trip that violated tribal rules. A supernatural force pursues them and their families, linking horror to community, cultural memory, and the consequences of decisions made years earlier.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.simonandschuster.com/books/The-Only-Good-Indians/Stephen-Graham-Jones/The-Only-Good-Indians/9781982136468"
+    ]
+  },
+  {
+    "title": "Pachinko",
+    "author": "Min Jin Lee",
+    "genre": "Historical fiction",
+    "summary": "A young Korean woman becomes pregnant by a wealthy married man. She accepts a marriage proposal from a gentle minister and moves with him to Japan. Her descendants face discrimination, poverty, ambition, and questions of identity in the Korean diaspora.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.hachettebookgroup.com/titles/min-jin-lee/pachinko/9781455563937/"
+    ]
+  },
+  {
+    "title": "Wolf Hall",
+    "author": "Hilary Mantel",
+    "genre": "Historical fiction",
+    "summary": "Thomas Cromwell rises from a violent childhood to become a trusted adviser to Henry VIII during the political upheaval of the English Reformation. Through Cromwell's perspective, court intrigue, legal maneuvering, and the king's pursuit of an annulment reshape England.",
+    "praises": "The Guardian praised Mantel’s talent and the novel’s historical storytelling.",
+    "criticisms": "",
+    "sources": [
+      "https://www.theguardian.com/books/2009/may/02/wolf-hall-hilary-mantel"
+    ]
+  },
+  {
+    "title": "Homegoing",
+    "author": "Yaa Gyasi",
+    "genre": "Historical fiction",
+    "summary": "Two half-sisters born in eighteenth-century Ghana take different paths, one remaining in Africa and the other sold into slavery in America. Their descendants' stories trace generations through colonialism, slavery, migration, and the enduring effects of family separation.",
+    "praises": "The Guardian praised its material and historical scope.",
+    "criticisms": "The Guardian reviewer found its later chapters overloaded and less urgent.",
+    "sources": [
+      "https://www.theguardian.com/books/2017/jan/13/homegoing-by-yaa-gyasi-review"
+    ]
+  },
+  {
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "genre": "Historical fiction",
+    "summary": "Narrated by Death, the novel follows Liesel Meminger, a foster child in Nazi Germany who finds refuge in books and words. With her foster family, she hides a Jewish man in their basement and witnesses the costs of compassion during wartime.",
+    "praises": "",
+    "criticisms": "The Guardian reviewer found its story powerful but its style mannered.",
+    "sources": [
+      "https://www.theguardian.com/books/2007/jan/20/featuresreviews.guardianreview28"
+    ]
+  },
+  {
+    "title": "The Night Watchman",
+    "author": "Louise Erdrich",
+    "genre": "Historical fiction",
+    "summary": "Based on Erdrich’s grandfather, the novel follows Chippewa council leader Thomas Wazhashk, who works nights at a factory while resisting a federal termination bill. Patrice Paranteau also works at the factory and searches for her missing sister, Vera. Boxer Wood Mountain becomes part of Patrice’s story.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.pulitzer.org/winners/louise-erdrich"
+    ]
+  },
+  {
+    "title": "Crying in H Mart",
+    "author": "Michelle Zauner",
+    "genre": "Memoir",
+    "summary": "Musician Michelle Zauner reflects on growing up Korean American and her close, difficult relationship with her mother. After her mother’s cancer diagnosis and death, food and cooking help Zauner preserve cultural memory and reconnect with family.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/612676/crying-in-h-mart-by-michelle-zauner/9780525657750/"
+    ]
+  },
+  {
+    "title": "Born a Crime",
+    "author": "Trevor Noah",
+    "genre": "Memoir",
+    "summary": "Trevor Noah recounts his childhood in apartheid and post-apartheid South Africa, where his birth to a Black mother and white father was itself illegal. He describes family life, school, poverty, and his mother's determination to protect and guide him.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/537515/born-a-crime-by-trevor-noah/9780399588198/"
+    ]
+  },
+  {
+    "title": "Know My Name",
+    "author": "Chanel Miller",
+    "genre": "Memoir",
+    "summary": "Chanel Miller recounts a sexual assault she experienced as a university graduate, the criminal case that followed, and the scrutiny of her identity. She explores recovery, family, and reclaiming her name after the case identified her as Emily Doe.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/553663/know-my-name-by-chanel-miller/9780735223721/"
+    ]
+  },
+  {
+    "title": "The Return: Fathers, Sons, and the Land in Between",
+    "author": "Hisham Matar",
+    "genre": "Memoir",
+    "summary": "After decades in exile, Hisham Matar returns to Libya after Muammar Gaddafi’s fall. He searches for news of his father, a dissident who disappeared in prison. The journey explores family, memory, political violence, and home.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/226848/the-return-pulitzer-prize-winner-by-hisham-matar/"
+    ]
+  },
+  {
+    "title": "The Year of Magical Thinking",
+    "author": "Joan Didion",
+    "genre": "Memoir",
+    "summary": "Joan Didion examines the year after her husband John Gregory Dunne dies suddenly, while their daughter lies critically ill. She describes grief's disorienting routines and memories, and the mind's attempts to bargain with loss and restore the life that has ended.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/40771/the-year-of-magical-thinking-by-joan-didion/9781400078431/"
+    ]
+  },
+  {
+    "title": "The Sixth Extinction",
+    "author": "Elizabeth Kolbert",
+    "genre": "Popular science",
+    "summary": "Elizabeth Kolbert investigates the current mass extinction through field reporting and scientific history. She visits reefs, rainforests, laboratories, and fossil sites. The book examines human-driven habitat loss, climate change, and species decline alongside Earth’s five earlier mass extinctions.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://us.macmillan.com/books/9780805099799/thesixthextinction/"
+    ]
+  },
+  {
+    "title": "The Emperor of All Maladies",
+    "author": "Siddhartha Mukherjee",
+    "genre": "Medical history",
+    "summary": "Oncologist Siddhartha Mukherjee tells the history of cancer, from ancient descriptions to modern molecular research and treatment. Combining patient stories, scientific discoveries, and public campaigns, he traces medicine's changing understanding of the disease and its continuing search for a cure.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.simonandschuster.com/books/The-Emperor-of-All-Maladies/Siddhartha-Mukherjee/9781668047033"
+    ]
+  },
+  {
+    "title": "The Warmth of Other Suns",
+    "author": "Isabel Wilkerson",
+    "genre": "Social history",
+    "summary": "Isabel Wilkerson chronicles the Great Migration through the lives of three people who left the American South for northern and western cities. Their stories illuminate the larger movement of millions of Black Americans fleeing Jim Crow and seeking opportunity from 1915 to 1970.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/190696/the-warmth-of-other-suns-by-isabel-wilkerson/9780679763888/"
+    ]
+  },
+  {
+    "title": "1491",
+    "author": "Charles C. Mann",
+    "genre": "Popular history",
+    "summary": "Charles C. Mann surveys archaeological, ecological, and historical research about the Americas before Columbus. He challenges older accounts of sparsely populated, undeveloped continents, describing complex societies, large populations, and human-shaped landscapes while considering the devastating effects of European arrival.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/107178/1491-second-edition-by-charles-c-mann/9781400032051/"
+    ]
+  },
+  {
+    "title": "The Wager",
+    "author": "David Grann",
+    "genre": "Narrative nonfiction",
+    "summary": "In 1740, a British warship wrecks off Patagonia after a disastrous naval expedition. When survivors return to England in rival groups, their competing accounts lead to a court-martial and questions about mutiny, authority, and survival at sea.",
+    "praises": "",
+    "criticisms": "",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/208563/the-wager-by-david-grann/9780385534277/"
+    ]
+  }
+]
