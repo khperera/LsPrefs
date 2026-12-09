@@ -18,3 +18,25 @@
 .bm-heat-scale{background:linear-gradient(90deg,#2855e8 0%,#8aa5ff 35%,#fff 55.6%,#ff9b86 72%,#ef4934 100%)!important}
 
 .island-name-fit{margin:.75rem 0;color:#405373;font-size:.875rem}.island-name-fit summary{cursor:pointer;font-weight:650;color:#324a79}.island-name-fit p{font-size:.875rem;line-height:1.6;margin:.6rem 0}
+
+/* Compact atlas introduction, numbered map legend and expandable island cards. */
+main>.stats{margin-top:28px;margin-bottom:36px}
+.island-map-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;margin:16px 0}
+.island-map-legend[hidden]{display:none}
+.island-legend-item{display:flex;align-items:center;gap:8px;border:1px solid transparent;border-radius:9px;padding:7px;background:transparent;color:var(--foreground);font:inherit;font-size:14px;line-height:1.4;text-align:left;cursor:pointer}
+.island-legend-item .island-number{margin:0;flex-shrink:0}
+.island-legend-item:hover,.island-legend-item[aria-pressed="true"]{background:#f1f5ff;border-color:#d6dff4}
+.island-marker{cursor:pointer}.island-marker:focus circle,.island-marker:hover circle{stroke-width:4px}
+.island-marker text{font-size:14px!important}
+.island-grid{align-items:start}
+.island-card{padding:0;overflow:hidden}
+.island-overview{position:relative;padding:20px 42px 18px 20px;list-style:none;cursor:pointer}
+.island-overview::-webkit-details-marker{display:none}
+.island-overview::after{content:'⌄';position:absolute;right:18px;top:20px;font-size:22px;line-height:1;color:#61708b}
+.island-card[open]>.island-overview::after{transform:rotate(180deg)}
+.island-overview h4{font-size:18px;line-height:1.4;margin:0 0 14px}
+.island-overview .island-word-heading{display:block;font-size:14px}
+.island-overview .island-word-group{margin-bottom:0}
+.island-card-body{padding:0 20px 20px;border-top:1px solid #e3e8f2}
+.island-card-body .island-count{margin-top:16px}
+@media(max-width:550px){.island-map-legend{grid-template-columns:1fr}.island-card{padding:0}main>.stats{margin-top:20px;margin-bottom:28px}}
