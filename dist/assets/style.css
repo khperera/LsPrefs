@@ -40,3 +40,4 @@ main>.stats{margin-top:28px;margin-bottom:36px}
 .island-card-body{padding:0 20px 20px;border-top:1px solid #e3e8f2}
 .island-card-body .island-count{margin-top:16px}
 @media(max-width:550px){.island-map-legend{grid-template-columns:1fr}.island-card{padding:0}main>.stats{margin-top:20px;margin-bottom:28px}}
+.bm-plot .island-name-popup text,.bm-plot .island-name-popup tspan{font-size:16px;font-weight:650}

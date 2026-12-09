@@ -144,15 +144,25 @@
    overlay.on('pointermove',e=>{const b=nearest(e),[mx,my]=d3.pointer(e,svg.node()),h=heatAt((mx-left)/(right-left),(my-top)/(bottom-top));if(!b&&(!heatEnabled||h.weight<.6)){tip.hidden=true;return}tip.textContent=(b?b.title+' · '+(b.rating==null?b.status:b.rating+'/5')+(tourMode?' · '+(islandGroup(b)?.name||'Outside DBSCAN groups'):''):'')+(heatEnabled&&h.weight>=.6?(b?' | ':'')+'Local average '+h.mean.toFixed(2)+'/5 · '+h.near+' rated titles nearby':'');const rr=root.getBoundingClientRect();tip.style.left=Math.max(0,Math.min(e.clientX-rr.left+10,width-270))+'px';tip.style.top=(e.clientY-rr.top+15)+'px';tip.hidden=false}).on('pointerleave',()=>tip.hidden=true).on('click',e=>{const b=nearest(e),[mx,my]=d3.pointer(e,svg.node()),h=heatAt((mx-left)/(right-left),(my-top)/(bottom-top));el('bm-area-rating').textContent=heatEnabled?(h.weight>=.6?'Selected area: local average '+h.mean.toFixed(2)+'/5 · '+h.near+' rated titles nearby':'Selected area: insufficient nearby ratings'):'';if(b)inspect(b.id);tip.hidden=true});
    const mapLegend=el('island-map-legend');mapLegend.replaceChildren();mapLegend.hidden=!labelSpecs.length;
    if(labelSpecs.length){
-    const placed=[],pointPositions=interactiveBooks.map(b=>[x(coord(b)[0]),y(coord(b)[1])]),markers=svg.append('g').attr('class','island-markers');
+    const placed=[],pointPositions=interactiveBooks.map(b=>[x(coord(b)[0]),y(coord(b)[1])]),markers=svg.append('g').attr('class','island-markers');let namePopup=null;
     for(const {g,anchor,number} of labelSpecs){
      let best=anchor,bestScore=Infinity;
      for(let dy=-48;dy<=48;dy+=12)for(let dx=-48;dx<=48;dx+=12){const px=anchor[0]+dx,py=anchor[1]+dy;if(px<left+16||px>right-16||py<top+16||py>bottom-16)continue;let score=dx*dx+dy*dy;for(const p of pointPositions)if(Math.hypot(px-p[0],py-p[1])<26)score+=12000;for(const p of placed)if(Math.hypot(px-p[0],py-p[1])<38)score+=24000;if(score<bestScore){bestScore=score;best=[px,py]}}
      placed.push(best);
      const highlight=()=>{activeIsland=activeIsland===g.id?null:g.id;draw()};
-     const marker=markers.append('g').attr('class','island-marker').attr('data-island',g.id).attr('role','button').attr('tabindex',0).attr('aria-label','Island '+number+': '+g.name).attr('aria-pressed',String(activeIsland===g.id)).attr('transform',`translate(${best[0]},${best[1]})`).on('click',highlight).on('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();highlight()}});
+     const marker=markers.append('g').attr('class','island-marker').attr('data-island',g.id).attr('role','button').attr('tabindex',0).attr('aria-label','Island '+number+': '+g.name).attr('aria-pressed',String(activeIsland===g.id)).attr('aria-expanded',String(activeIsland===g.id)).attr('transform',`translate(${best[0]},${best[1]})`).on('click',highlight).on('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();highlight();svg.selectAll('.island-marker').filter(function(){return this.getAttribute('data-island')===String(g.id)}).node()?.focus()}else if(e.key==='Escape'){activeIsland=null;draw()}});
      marker.append('title').text(number+'. '+g.name);marker.append('circle').attr('r',14).attr('fill','white').attr('stroke',g.color).attr('stroke-width',activeIsland===g.id?3:2);marker.append('text').attr('y',5).attr('text-anchor','middle').attr('fill',g.color).attr('font-size',14).attr('font-weight',750).text(number);
+     if(activeIsland===g.id)namePopup={g,position:best};
      const item=document.createElement('button');item.className='island-legend-item';item.style.setProperty('--island-color',g.color);item.setAttribute('aria-pressed',String(activeIsland===g.id));const badge=document.createElement('span');badge.className='island-number';badge.textContent=number;item.append(badge,document.createTextNode(g.name));item.onclick=highlight;mapLegend.append(item);
+    }
+    if(namePopup){
+     const {g,position}=namePopup,maxWidth=Math.min(280,right-left-12),lines=[];let line='';
+     for(const word of g.name.split(' ')){if(line&&(line+' '+word).length*8>maxWidth-24){lines.push(line);line=word}else line+=(line?' ':'')+word}if(line)lines.push(line);
+     const w=Math.min(maxWidth,Math.max(...lines.map(s=>s.length))*8+24),h=lines.length*22+16,px=Math.max(left+6,Math.min(right-w-6,position[0]-w/2)),py=position[1]-h-22>=top?position[1]-h-22:position[1]+22;
+     const popup=svg.append('g').attr('class','island-name-popup').attr('pointer-events','none');
+     popup.append('path').attr('d',`M${position[0]},${position[1]}L${Math.max(px+12,Math.min(px+w-12,position[0]))},${py>position[1]?py:py+h}`).attr('stroke',g.color).attr('stroke-width',2);
+     popup.append('rect').attr('x',px).attr('y',py).attr('width',w).attr('height',h).attr('rx',10).attr('fill','white').attr('stroke',g.color).attr('stroke-width',2);
+     const text=popup.append('text').attr('fill','#172344').attr('font-size',16).attr('font-weight',650);lines.forEach((s,i)=>text.append('tspan').attr('x',px+12).attr('y',py+25+i*22).text(s));
     }
    }
    el('island-controls').hidden=projection!=='islands';el('bm-space').disabled=projection==='islands';el('bm-clear-island').hidden=activeIsland===null;const visibleGroups=new Set(visible.map(b=>islandGroup(b)?.id).filter(v=>v!=null));el('bm-scope-note').textContent=tourMode?'250 discovery books'+(el('bm-owned').checked?' + 74 of L’s books':'')+' · '+visibleGroups.size+' DBSCAN islands':'Your rated books and wishlist';renderIslandGuide();const vm=payload.view_metrics[space];
