@@ -4,6 +4,10 @@ Leandra’s books, screen stories, and next reads.
 
 A bright, buildless website with a semantic atlas, local rating heatmap, searchable collection, and 300 book candidates.
 
+Live website: https://khperera.github.io/LsPrefs/
+
+GitHub Pages automatically publishes `dist/` when changes are pushed to `main`.
+
 ## Run
 
 Serve `dist/` with any static web server. There is no build step. D3 is included locally.
@@ -18,7 +22,7 @@ The heat layer uses Gaussian weighted ratings. Optional outlier filtering affect
 
 ## Privacy
 
-This project contains personal taste data. The repository is intended to be private. The owner has made the hosted website public. The source screenshots shown on the page are cropped to book and film listings.
+This project contains personal taste data. The owner has made the repository and hosted website public. The source screenshots shown on the page are cropped to book and film listings.
 
 ## Encoder comparison
 
