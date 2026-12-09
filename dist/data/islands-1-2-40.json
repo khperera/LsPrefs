@@ -1,0 +1,4353 @@
+{
+  "method": {
+    "encoder": "nomic-ai/nomic-embed-text-v1.5-Q",
+    "dimensions": 768,
+    "prefix": "clustering: ",
+    "input_template": "genre + . + neutral story summary; no title, author, target island, review praise or rating",
+    "encoder_min_compatibility_cosine": 0.9999998807907104,
+    "placement": "UMAP out-of-sample transform anchored to exact published plus250/tight coordinates; no layout refit on new books",
+    "membership": "Nearest original DBSCAN core point within original eps; otherwise unassigned. No forced target memberships.",
+    "semantic_membership": "Largest cosine to normalized mean of each original island in 768-dimensional Nomic space",
+    "prediction": "Existing 9-neighbor, temperature 0.5, weighted median on the same 49 personal book ratings",
+    "heat": "Existing 6% book-only kernel, original island gating and outlier filter; evaluated at 769 x 446 plot size",
+    "baseline_sha256": "6d92409b401c34fce912d4436d91ad8f6538d34a1291d5d8d7a3772cc81f498e",
+    "original_vectors_sha256": "f0dc93a0a79243c068b47c0eda12f8b7b1d6d902860f0a717922ea43524d0882",
+    "old_points_fixed": true,
+    "ratings_used_for_embedding_or_placement": false,
+    "selected_before_embedding": true
+  },
+  "summary": {
+    "1": {
+      "selected": 20,
+      "map_target_hits": 20,
+      "semantic_target_hits": 19,
+      "map_counts": {
+        "None": 0,
+        "1": 20,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    "2": {
+      "selected": 20,
+      "map_target_hits": 18,
+      "semantic_target_hits": 20,
+      "map_counts": {
+        "None": 0,
+        "1": 2,
+        "2": 18,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    }
+  },
+  "groups": [
+    {
+      "number": 1,
+      "name": "Literary Lives and Memory",
+      "color": "#a86885",
+      "member_ids": [
+        0,
+        8,
+        11,
+        13,
+        20,
+        21,
+        23,
+        33,
+        41,
+        46,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        56,
+        57,
+        60,
+        61,
+        62,
+        63,
+        64,
+        66,
+        67,
+        72,
+        73,
+        424,
+        426,
+        427,
+        428,
+        444,
+        449,
+        451,
+        452,
+        453,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        520,
+        539,
+        541,
+        546,
+        547,
+        614
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Memoir",
+      "color": "#b38b31",
+      "member_ids": [
+        1,
+        15,
+        22,
+        35,
+        55,
+        454,
+        455,
+        456,
+        457,
+        458,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        649,
+        663
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Fantasy Adventures and Magic",
+      "color": "#8166b4",
+      "member_ids": [
+        2,
+        25,
+        26,
+        32,
+        48,
+        65,
+        419,
+        420,
+        421,
+        422,
+        423,
+        433,
+        450,
+        534,
+        535,
+        536,
+        537,
+        538,
+        542,
+        543,
+        544,
+        545,
+        548,
+        549,
+        550,
+        551
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Supernatural Horror",
+      "color": "#3a8c85",
+      "member_ids": [
+        3,
+        38,
+        445,
+        446,
+        447,
+        448,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558,
+        559,
+        560,
+        561,
+        562,
+        563
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Science Fiction and Society",
+      "color": "#587cc2",
+      "member_ids": [
+        4,
+        18,
+        24,
+        27,
+        28,
+        30,
+        31,
+        34,
+        36,
+        39,
+        43,
+        45,
+        59,
+        70,
+        71,
+        414,
+        415,
+        416,
+        417,
+        418,
+        478,
+        514,
+        515,
+        517,
+        519,
+        521,
+        522,
+        523,
+        524,
+        525,
+        527,
+        529,
+        530,
+        531,
+        532,
+        533,
+        540
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Romance and Relationships",
+      "color": "#c66891",
+      "member_ids": [
+        5,
+        9,
+        10,
+        16,
+        17,
+        425,
+        429,
+        430,
+        431,
+        432,
+        595,
+        596,
+        597,
+        598,
+        599,
+        600,
+        601,
+        602,
+        603,
+        604,
+        605,
+        606,
+        607,
+        608,
+        609,
+        610,
+        611,
+        612
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Murder Mystery and Investigation",
+      "color": "#477da4",
+      "member_ids": [
+        7,
+        12,
+        14,
+        29,
+        37,
+        40,
+        44,
+        58,
+        68,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        516,
+        526,
+        552,
+        564,
+        565,
+        566,
+        567,
+        568,
+        569,
+        570,
+        571,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578,
+        579,
+        580,
+        581,
+        582,
+        583,
+        584,
+        585,
+        586,
+        587,
+        588,
+        589,
+        590,
+        591,
+        592,
+        593,
+        594,
+        635
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Nonfiction History and Research",
+      "color": "#758843",
+      "member_ids": [
+        69,
+        459,
+        460,
+        461,
+        462,
+        463,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        613,
+        615,
+        616,
+        617,
+        618,
+        619,
+        620,
+        621,
+        622,
+        623,
+        624,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        636,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "The Friend",
+      "author": "Sigrid Nunez",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "A writer inherits a large dog after a close friend dies. Caring for the grieving animal disrupts her solitary life and prompts reflections on friendship, loss, writing, and the limits of understanding another being.",
+      "sources": [
+        "https://www.penguinrandomhouse.com/books/558005/the-friend-national-book-award-winner-by-sigrid-nunez/"
+      ],
+      "code": "L1",
+      "coord": [
+        5.556509971618652,
+        1.188979983329773
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.8796089887619019,
+        0.8143180012702942,
+        0.8062130212783813,
+        0.7874339818954468,
+        0.8061749935150146,
+        0.8090749979019165,
+        0.7977520227432251,
+        0.780767023563385
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.202838525817534,
+        "support": 3.8475151600589483,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 93,
+          "title": "Lily and the Octopus",
+          "author": "Steven Rowley",
+          "rating": null,
+          "cosine": 0.895604
+        },
+        {
+          "id": 123,
+          "title": "We All Want Impossible Things",
+          "author": "Catherine Newman",
+          "rating": null,
+          "cosine": 0.871581
+        },
+        {
+          "id": 88,
+          "title": "A Man Called Ove",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.869062
+        },
+        {
+          "id": 476,
+          "title": "The Gathering",
+          "author": "Anne Enright",
+          "rating": null,
+          "cosine": 0.860382
+        },
+        {
+          "id": 89,
+          "title": "My Grandmother Asked Me to Tell You She's Sorry",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.853808
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.827843
+        },
+        {
+          "title": "The Wedding People",
+          "rating": 4.5,
+          "cosine": 0.801068
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.799985
+        },
+        {
+          "title": "People We Meet on Vacation",
+          "rating": 3.5,
+          "cosine": 0.782378
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.781895
+        }
+      ]
+    },
+    {
+      "title": "Dept. of Speculation",
+      "author": "Jenny Offill",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "A woman considers her marriage, motherhood, and ambitions as a writer through brief fragments. Domestic routines and an affair unsettle her sense of identity. Quotations, scientific facts, and memories become ways to examine trust and intimacy.",
+      "sources": [
+        "https://www.penguinrandomhouse.com/books/228424/dept-of-speculation-by-jenny-offill/"
+      ],
+      "code": "L2",
+      "coord": [
+        5.728710174560547,
+        0.9997199773788452
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.9049550294876099,
+        0.8517959713935852,
+        0.8121349811553955,
+        0.7765480279922485,
+        0.8360300064086914,
+        0.8577820062637329,
+        0.8148019909858704,
+        0.8123480081558228
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.122294938555063,
+        "support": 3.073580701576473,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 50,
+          "title": "The Correspondent",
+          "author": "Virginia Evans",
+          "rating": null,
+          "cosine": 0.889131
+        },
+        {
+          "id": 470,
+          "title": "The Blind Assassin",
+          "author": "Margaret Atwood",
+          "rating": null,
+          "cosine": 0.881853
+        },
+        {
+          "id": 53,
+          "title": "The Life Cycle of the Common Octopus",
+          "author": "Emma Knight",
+          "rating": null,
+          "cosine": 0.881537
+        },
+        {
+          "id": 82,
+          "title": "Perfect Little World",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.870875
+        },
+        {
+          "id": 56,
+          "title": "The Bean Trees",
+          "author": "Barbara Kingsolver",
+          "rating": null,
+          "cosine": 0.87042
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "In Five Years",
+          "rating": 4.0,
+          "cosine": 0.867688
+        },
+        {
+          "title": "Yesteryear",
+          "rating": 4.75,
+          "cosine": 0.8452
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.837373
+        },
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.831496
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.828847
+        }
+      ]
+    },
+    {
+      "title": "Outline",
+      "author": "Rachel Cusk",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "An English novelist travels to Athens to teach a writing course after her marriage ends. Conversations with fellow travelers, students, and acquaintances reveal their relationships and disappointments while indirectly tracing the listening narrator's changing life.",
+      "sources": [
+        "https://static.macmillan.com/static/picador/outline/",
+        "https://en.wikipedia.org/wiki/Outline_(novel)"
+      ],
+      "code": "L3",
+      "coord": [
+        6.288640022277832,
+        1.1860699653625488
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.9016969799995422,
+        0.829410970211029,
+        0.8456010222434998,
+        0.811253011226654,
+        0.8604949712753296,
+        0.8579570055007935,
+        0.837119996547699,
+        0.8218200206756592
+      ],
+      "prediction": 4.0,
+      "heat": {
+        "average": 4.364987583048858,
+        "support": 1.8349811494438601,
+        "nearby_ratings": 0,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 90,
+          "title": "Britt-Marie Was Here",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.858571
+        },
+        {
+          "id": 66,
+          "title": "Rules of Civility",
+          "author": "Amor Towles",
+          "rating": null,
+          "cosine": 0.85199
+        },
+        {
+          "id": 475,
+          "title": "The Inheritance of Loss",
+          "author": "Kiran Desai",
+          "rating": null,
+          "cosine": 0.851178
+        },
+        {
+          "id": 466,
+          "title": "The Remains of the Day",
+          "author": "Kazuo Ishiguro",
+          "rating": null,
+          "cosine": 0.843803
+        },
+        {
+          "id": 53,
+          "title": "The Life Cycle of the Common Octopus",
+          "author": "Emma Knight",
+          "rating": null,
+          "cosine": 0.843439
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.822848
+        },
+        {
+          "title": "People We Meet on Vacation",
+          "rating": 3.5,
+          "cosine": 0.821825
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.82133
+        },
+        {
+          "title": "Hyperion",
+          "rating": 3.0,
+          "cosine": 0.81681
+        },
+        {
+          "title": "In Five Years",
+          "rating": 4.0,
+          "cosine": 0.813845
+        }
+      ]
+    },
+    {
+      "title": "The Door",
+      "author": "Magda Szabó",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "A Hungarian writer hires an older housekeeper whose fierce independence and guarded private life challenge her. Over many years their dependence deepens. Care, class, pride, secrecy, and a damaging betrayal complicate the narrator's account of their relationship.",
+      "sources": [
+        "https://www.nyrb.com/products/the-door"
+      ],
+      "code": "L4",
+      "coord": [
+        6.649640083312988,
+        1.5099300146102905
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.8891339898109436,
+        0.8328859806060791,
+        0.8302860260009766,
+        0.8067569732666016,
+        0.8175039887428284,
+        0.8437820076942444,
+        0.8351060152053833,
+        0.8083879947662354
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.637635229669762,
+        "support": 1.206588693535057,
+        "nearby_ratings": 0,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 467,
+          "title": "The English Patient",
+          "author": "Michael Ondaatje",
+          "rating": null,
+          "cosine": 0.86057
+        },
+        {
+          "id": 475,
+          "title": "The Inheritance of Loss",
+          "author": "Kiran Desai",
+          "rating": null,
+          "cosine": 0.848471
+        },
+        {
+          "id": 466,
+          "title": "The Remains of the Day",
+          "author": "Kazuo Ishiguro",
+          "rating": null,
+          "cosine": 0.838753
+        },
+        {
+          "id": 452,
+          "title": "The Book Thief",
+          "author": "Markus Zusak",
+          "rating": null,
+          "cosine": 0.838083
+        },
+        {
+          "id": 79,
+          "title": "Nothing to See Here",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.837202
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "People We Meet on Vacation",
+          "rating": 3.5,
+          "cosine": 0.791447
+        },
+        {
+          "title": "The Housemaid",
+          "rating": 4.0,
+          "cosine": 0.787668
+        },
+        {
+          "title": "The Wedding People",
+          "rating": 4.5,
+          "cosine": 0.787003
+        },
+        {
+          "title": "Geek Love",
+          "rating": 5.0,
+          "cosine": 0.785457
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.779739
+        }
+      ]
+    },
+    {
+      "title": "The Summer Book",
+      "author": "Tove Jansson",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "A young girl and her aging grandmother spend a summer on a small Finnish island. Their arguments, explorations, and conversations move between nature, fear, faith, and death. The girl's absent mother and the grandmother's frailty quietly shape their companionship.",
+      "sources": [
+        "https://www.nyrb.com/products/the-summer-book"
+      ],
+      "code": "L5",
+      "coord": [
+        5.908219814300537,
+        1.922950029373169
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.8995019793510437,
+        0.8214010000228882,
+        0.8480960130691528,
+        0.8484920263290405,
+        0.8443359732627869,
+        0.8314800262451172,
+        0.8096640110015869,
+        0.7971580028533936
+      ],
+      "prediction": 4.0,
+      "heat": {
+        "average": 4.70257800868163,
+        "support": 3.6851652489186417,
+        "nearby_ratings": 1,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 56,
+          "title": "The Bean Trees",
+          "author": "Barbara Kingsolver",
+          "rating": null,
+          "cosine": 0.866019
+        },
+        {
+          "id": 89,
+          "title": "My Grandmother Asked Me to Tell You She's Sorry",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.85994
+        },
+        {
+          "id": 82,
+          "title": "Perfect Little World",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.855498
+        },
+        {
+          "id": 83,
+          "title": "Run for the Hills",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.854293
+        },
+        {
+          "id": 470,
+          "title": "The Blind Assassin",
+          "author": "Margaret Atwood",
+          "rating": null,
+          "cosine": 0.849883
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.818557
+        },
+        {
+          "title": "People We Meet on Vacation",
+          "rating": 3.5,
+          "cosine": 0.816862
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.814299
+        },
+        {
+          "title": "Tris's Book",
+          "rating": 4.0,
+          "cosine": 0.812749
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.810271
+        }
+      ]
+    },
+    {
+      "title": "The Book of Goose",
+      "author": "Yiyun Li",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "Two girls in postwar rural France invent stories together. When one becomes a celebrated young author, literary fame carries her away from their private world. Recalling their friendship years later, she examines authorship, manipulation, dependence, and loss.",
+      "sources": [
+        "https://us.macmillan.com/books/9780374606343/thebookofgoose/"
+      ],
+      "code": "L6",
+      "coord": [
+        4.93543004989624,
+        1.36135995388031
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.9217299818992615,
+        0.8438140153884888,
+        0.845890998840332,
+        0.8285130262374878,
+        0.8509899973869324,
+        0.8535490036010742,
+        0.8309980034828186,
+        0.8216869831085205
+      ],
+      "prediction": 4.0,
+      "heat": {
+        "average": 4.197605240605551,
+        "support": 3.995577625080551,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 81,
+          "title": "Now Is Not the Time to Panic",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.884597
+        },
+        {
+          "id": 33,
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "author": "Gabrielle Zevin",
+          "rating": 5.0,
+          "cosine": 0.878769
+        },
+        {
+          "id": 63,
+          "title": "My Friends",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.874604
+        },
+        {
+          "id": 53,
+          "title": "The Life Cycle of the Common Octopus",
+          "author": "Emma Knight",
+          "rating": null,
+          "cosine": 0.874039
+        },
+        {
+          "id": 82,
+          "title": "Perfect Little World",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.87343
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.878769
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.84018
+        },
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.838789
+        },
+        {
+          "title": "People We Meet on Vacation",
+          "rating": 3.5,
+          "cosine": 0.830291
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.829775
+        }
+      ]
+    },
+    {
+      "title": "Where Reasons End",
+      "author": "Yiyun Li",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "After her teenage son's suicide, a mother imagines continuing conversations with him outside ordinary time. They question language, memory, and each other's thoughts. Their dialogue explores the intimacy of parenthood and the impossibility of explaining a child's death.",
+      "sources": [
+        "https://www.penguinrandomhouse.com/books/594959/where-reasons-end-by-yiyun-li/"
+      ],
+      "code": "L7",
+      "coord": [
+        6.066589832305908,
+        1.59893000125885
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.8861799836158752,
+        0.8364289999008179,
+        0.7973660230636597,
+        0.8162239789962769,
+        0.8198999762535095,
+        0.8278200030326843,
+        0.8295249938964844,
+        0.7803549766540527
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.578198023669028,
+        "support": 2.9234677068434887,
+        "nearby_ratings": 2,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 476,
+          "title": "The Gathering",
+          "author": "Anne Enright",
+          "rating": null,
+          "cosine": 0.882025
+        },
+        {
+          "id": 82,
+          "title": "Perfect Little World",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.869999
+        },
+        {
+          "id": 83,
+          "title": "Run for the Hills",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.857873
+        },
+        {
+          "id": 481,
+          "title": "The Road",
+          "author": "Cormac McCarthy",
+          "rating": null,
+          "cosine": 0.854443
+        },
+        {
+          "id": 79,
+          "title": "Nothing to See Here",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.853625
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.822496
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.822227
+        },
+        {
+          "title": "In Five Years",
+          "rating": 4.0,
+          "cosine": 0.819968
+        },
+        {
+          "title": "The Silent Patient",
+          "rating": 2.5,
+          "cosine": 0.814815
+        },
+        {
+          "title": "Half His Age",
+          "rating": 2.5,
+          "cosine": 0.809587
+        }
+      ]
+    },
+    {
+      "title": "Breasts and Eggs",
+      "author": "Mieko Kawakami",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "Women from a working-class Japanese family confront their bodies, money, and expectations of motherhood. A sister considers cosmetic surgery while her daughter withdraws from speech. Years later a writer weighs having a child outside a conventional partnership.",
+      "sources": [
+        "https://www.panmacmillan.com/authors/mieko-kawakami/breasts-and-eggs/9781509898220"
+      ],
+      "code": "L8",
+      "coord": [
+        5.3490800857543945,
+        2.1198599338531494
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.8627049922943115,
+        0.8092700242996216,
+        0.7909020185470581,
+        0.76214200258255,
+        0.8014320135116577,
+        0.8136609792709351,
+        0.7658789753913879,
+        0.7806739807128906
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.711773804032481,
+        "support": 4.881964982535534,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 449,
+          "title": "Pachinko",
+          "author": "Min Jin Lee",
+          "rating": null,
+          "cosine": 0.87452
+        },
+        {
+          "id": 79,
+          "title": "Nothing to See Here",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.856845
+        },
+        {
+          "id": 56,
+          "title": "The Bean Trees",
+          "author": "Barbara Kingsolver",
+          "rating": null,
+          "cosine": 0.849973
+        },
+        {
+          "id": 82,
+          "title": "Perfect Little World",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.846914
+        },
+        {
+          "id": 470,
+          "title": "The Blind Assassin",
+          "author": "Margaret Atwood",
+          "rating": null,
+          "cosine": 0.824645
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.816523
+        },
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.805515
+        },
+        {
+          "title": "Geek Love",
+          "rating": 5.0,
+          "cosine": 0.800509
+        },
+        {
+          "title": "In Five Years",
+          "rating": 4.0,
+          "cosine": 0.791439
+        },
+        {
+          "title": "Yesteryear",
+          "rating": 4.75,
+          "cosine": 0.784561
+        }
+      ]
+    },
+    {
+      "title": "Strange Weather in Tokyo",
+      "author": "Hiromi Kawakami",
+      "target": 1,
+      "genre": "Literary fiction; romance",
+      "summary": "A solitary woman reconnects with her former schoolteacher in a Tokyo bar. Shared meals, seasonal outings, and hesitant conversations gradually become an unconventional romance. Their differences in age and temperament expose loneliness, vulnerability, and the difficulty of companionship.",
+      "sources": [
+        "https://www.penguinrandomhouse.com/books/675373/strange-weather-in-tokyo-by-hiromi-kawakami/"
+      ],
+      "code": "L9",
+      "coord": [
+        4.855470180511475,
+        0.8102200031280518
+      ],
+      "map_island": 1,
+      "semantic_island": 6,
+      "cosines": [
+        0.8757699728012085,
+        0.8117910027503967,
+        0.8161789774894714,
+        0.7952280044555664,
+        0.8203020095825195,
+        0.8829039931297302,
+        0.8047329783439636,
+        0.7741940021514893
+      ],
+      "prediction": 4.0,
+      "heat": {
+        "average": 3.859849502090093,
+        "support": 3.0570142380059555,
+        "nearby_ratings": 3,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 16,
+          "title": "People We Meet on Vacation",
+          "author": "Emily Henry",
+          "rating": 3.5,
+          "cosine": 0.872152
+        },
+        {
+          "id": 90,
+          "title": "Britt-Marie Was Here",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.869265
+        },
+        {
+          "id": 87,
+          "title": "Eleanor Oliphant Is Completely Fine",
+          "author": "Gail Honeyman",
+          "rating": null,
+          "cosine": 0.85794
+        },
+        {
+          "id": 53,
+          "title": "The Life Cycle of the Common Octopus",
+          "author": "Emma Knight",
+          "rating": null,
+          "cosine": 0.85789
+        },
+        {
+          "id": 425,
+          "title": "The Rachel Incident",
+          "author": "Caroline O'Donoghue",
+          "rating": null,
+          "cosine": 0.843339
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "People We Meet on Vacation",
+          "rating": 3.5,
+          "cosine": 0.872152
+        },
+        {
+          "title": "In Five Years",
+          "rating": 4.0,
+          "cosine": 0.840564
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.829819
+        },
+        {
+          "title": "The Wedding People",
+          "rating": 4.5,
+          "cosine": 0.829646
+        },
+        {
+          "title": "Just for the Summer",
+          "rating": 4.5,
+          "cosine": 0.820134
+        }
+      ]
+    },
+    {
+      "title": "Small Things Like These",
+      "author": "Claire Keegan",
+      "target": 1,
+      "genre": "Literary fiction; historical fiction",
+      "summary": "A coal merchant in an Irish town prepares deliveries before Christmas in 1985. What he discovers at a convent forces him to consider his own upbringing and the community's silence. Family security conflicts with the demands of conscience and compassion.",
+      "sources": [
+        "https://groveatlantic.com/book/small-things-like-these/"
+      ],
+      "code": "L10",
+      "coord": [
+        6.773660182952881,
+        1.764490008354187
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.9010429978370667,
+        0.8176180124282837,
+        0.8626930117607117,
+        0.8368070125579834,
+        0.8481580018997192,
+        0.8389719724655151,
+        0.8368589878082275,
+        0.8316980004310608
+      ],
+      "prediction": 4.25,
+      "heat": {
+        "average": 4.747593734100971,
+        "support": 1.0826461992372265,
+        "nearby_ratings": 0,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 466,
+          "title": "The Remains of the Day",
+          "author": "Kazuo Ishiguro",
+          "rating": null,
+          "cosine": 0.866879
+        },
+        {
+          "id": 475,
+          "title": "The Inheritance of Loss",
+          "author": "Kiran Desai",
+          "rating": null,
+          "cosine": 0.864725
+        },
+        {
+          "id": 101,
+          "title": "Deacon King Kong",
+          "author": "James McBride",
+          "rating": null,
+          "cosine": 0.855131
+        },
+        {
+          "id": 76,
+          "title": "The Heart's Invisible Furies",
+          "author": "John Boyne",
+          "rating": null,
+          "cosine": 0.852756
+        },
+        {
+          "id": 469,
+          "title": "The Luminaries",
+          "author": "Eleanor Catton",
+          "rating": null,
+          "cosine": 0.848388
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.805938
+        },
+        {
+          "title": "Daja's Book",
+          "rating": 4.25,
+          "cosine": 0.803787
+        },
+        {
+          "title": "The Wedding People",
+          "rating": 4.5,
+          "cosine": 0.798717
+        },
+        {
+          "title": "Tris's Book",
+          "rating": 4.0,
+          "cosine": 0.796946
+        },
+        {
+          "title": "Geek Love",
+          "rating": 5.0,
+          "cosine": 0.793586
+        }
+      ]
+    },
+    {
+      "title": "Foster",
+      "author": "Claire Keegan",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "A young Irish girl is sent to stay with relatives while her mother prepares for another child. Their patient care introduces her to an unfamiliar tenderness. Gradually she senses a concealed family loss and the painful contrast with her own home.",
+      "sources": [
+        "https://groveatlantic.com/book/foster/"
+      ],
+      "code": "L11",
+      "coord": [
+        6.398139953613281,
+        1.4732600450515747
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.8924790024757385,
+        0.8212630152702332,
+        0.8295680284500122,
+        0.8261860013008118,
+        0.8117330074310303,
+        0.8508920073509216,
+        0.8187699913978577,
+        0.7678970098495483
+      ],
+      "prediction": 4.0,
+      "heat": {
+        "average": 4.565873729194246,
+        "support": 1.8289974849997146,
+        "nearby_ratings": 0,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 56,
+          "title": "The Bean Trees",
+          "author": "Barbara Kingsolver",
+          "rating": null,
+          "cosine": 0.879134
+        },
+        {
+          "id": 476,
+          "title": "The Gathering",
+          "author": "Anne Enright",
+          "rating": null,
+          "cosine": 0.873075
+        },
+        {
+          "id": 467,
+          "title": "The English Patient",
+          "author": "Michael Ondaatje",
+          "rating": null,
+          "cosine": 0.8646
+        },
+        {
+          "id": 82,
+          "title": "Perfect Little World",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.86372
+        },
+        {
+          "id": 83,
+          "title": "Run for the Hills",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.860276
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.830662
+        },
+        {
+          "title": "The Wedding People",
+          "rating": 4.5,
+          "cosine": 0.817818
+        },
+        {
+          "title": "Geek Love",
+          "rating": 5.0,
+          "cosine": 0.81052
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.806335
+        },
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.802316
+        }
+      ]
+    },
+    {
+      "title": "The History of Love",
+      "author": "Nicole Krauss",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "An elderly Jewish immigrant recalls a lost love and a manuscript he believed vanished. A teenage girl, named after a character in that book, searches for its connections to her grieving family. Their interwoven stories explore survival, authorship, memory, and connection.",
+      "sources": [
+        "https://www.nicolekrauss.com/books/the-history-of-love/"
+      ],
+      "code": "L12",
+      "coord": [
+        6.518909931182861,
+        1.6335599422454834
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.9404199719429016,
+        0.871392011642456,
+        0.8605759739875793,
+        0.8601459860801697,
+        0.8741009831428528,
+        0.857079029083252,
+        0.8599969744682312,
+        0.8457120060920715
+      ],
+      "prediction": 4.0,
+      "heat": {
+        "average": 4.668584086173248,
+        "support": 1.6196882471359588,
+        "nearby_ratings": 1,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 452,
+          "title": "The Book Thief",
+          "author": "Markus Zusak",
+          "rating": null,
+          "cosine": 0.89258
+        },
+        {
+          "id": 476,
+          "title": "The Gathering",
+          "author": "Anne Enright",
+          "rating": null,
+          "cosine": 0.889429
+        },
+        {
+          "id": 96,
+          "title": "Sing, Unburied, Sing",
+          "author": "Jesmyn Ward",
+          "rating": null,
+          "cosine": 0.883105
+        },
+        {
+          "id": 470,
+          "title": "The Blind Assassin",
+          "author": "Margaret Atwood",
+          "rating": null,
+          "cosine": 0.881764
+        },
+        {
+          "id": 83,
+          "title": "Run for the Hills",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.880885
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.857491
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.847386
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.845481
+        },
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.838323
+        },
+        {
+          "title": "Death with Interruptions",
+          "rating": 4.0,
+          "cosine": 0.829171
+        }
+      ]
+    },
+    {
+      "title": "The Great Believers",
+      "author": "Rebecca Makkai",
+      "target": 1,
+      "genre": "Literary fiction; historical fiction",
+      "summary": "During Chicago's AIDS crisis, an art gallery worker watches his circle of friends face illness and loss. Decades later, a woman connected to that community searches for her estranged daughter in Paris. Friendship, caregiving, and survival reverberate across generations.",
+      "sources": [
+        "https://rebeccamakkai.com/work/the-great-believers/"
+      ],
+      "code": "L13",
+      "coord": [
+        5.87693977355957,
+        1.2841500043869019
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.919638991355896,
+        0.8635339736938477,
+        0.8316090106964111,
+        0.847681999206543,
+        0.873304009437561,
+        0.8512240052223206,
+        0.8467519879341125,
+        0.8515369892120361
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.336226099928886,
+        "support": 3.1819514866095173,
+        "nearby_ratings": 2,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 63,
+          "title": "My Friends",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.873385
+        },
+        {
+          "id": 66,
+          "title": "Rules of Civility",
+          "author": "Amor Towles",
+          "rating": null,
+          "cosine": 0.868398
+        },
+        {
+          "id": 75,
+          "title": "The One Hundred Years of Lenni and Margot",
+          "author": "Marianne Cronin",
+          "rating": null,
+          "cosine": 0.86656
+        },
+        {
+          "id": 56,
+          "title": "The Bean Trees",
+          "author": "Barbara Kingsolver",
+          "rating": null,
+          "cosine": 0.866536
+        },
+        {
+          "id": 101,
+          "title": "Deacon King Kong",
+          "author": "James McBride",
+          "rating": null,
+          "cosine": 0.864401
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.848914
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.844964
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.842065
+        },
+        {
+          "title": "In Five Years",
+          "rating": 4.0,
+          "cosine": 0.829461
+        },
+        {
+          "title": "People We Meet on Vacation",
+          "rating": 3.5,
+          "cosine": 0.828614
+        }
+      ]
+    },
+    {
+      "title": "The Last Samurai",
+      "author": "Helen DeWitt",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "A single mother raises a precocious boy with languages, mathematics, and repeated viewings of a Japanese film. Seeking a father, he tests possible role models. Their story questions education, talent, ambition, responsibility, and what makes an adult worth emulating.",
+      "sources": [
+        "https://www.ndbooks.com/book/the-last-samurai/"
+      ],
+      "code": "L14",
+      "coord": [
+        5.767300128936768,
+        1.0645099878311157
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.882377028465271,
+        0.8277879953384399,
+        0.8149420022964478,
+        0.7783439755439758,
+        0.8259410262107849,
+        0.824338972568512,
+        0.7846540212631226,
+        0.7894300222396851
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.168908787462547,
+        "support": 3.1208644294841617,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 82,
+          "title": "Perfect Little World",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.863332
+        },
+        {
+          "id": 83,
+          "title": "Run for the Hills",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.850346
+        },
+        {
+          "id": 53,
+          "title": "The Life Cycle of the Common Octopus",
+          "author": "Emma Knight",
+          "rating": null,
+          "cosine": 0.850001
+        },
+        {
+          "id": 56,
+          "title": "The Bean Trees",
+          "author": "Barbara Kingsolver",
+          "rating": null,
+          "cosine": 0.848652
+        },
+        {
+          "id": 62,
+          "title": "Demon Copperhead",
+          "author": "Barbara Kingsolver",
+          "rating": null,
+          "cosine": 0.847216
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.836585
+        },
+        {
+          "title": "Geek Love",
+          "rating": 5.0,
+          "cosine": 0.819209
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.813656
+        },
+        {
+          "title": "Half His Age",
+          "rating": 2.5,
+          "cosine": 0.808622
+        },
+        {
+          "title": "Sandry's Book",
+          "rating": 4.0,
+          "cosine": 0.803966
+        }
+      ]
+    },
+    {
+      "title": "A Month in the Country",
+      "author": "J. L. Carr",
+      "target": 1,
+      "genre": "Literary fiction; historical fiction",
+      "summary": "A veteran of the First World War arrives in a Yorkshire village to restore a medieval church mural. Work, friendship, and a tentative attachment offer respite from trauma and a failed marriage. Looking back, he measures a brief summer's lasting meaning.",
+      "sources": [
+        "https://www.nyrb.com/products/a-month-in-the-country"
+      ],
+      "code": "L15",
+      "coord": [
+        6.861579895019531,
+        1.438439965248108
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.8873230218887329,
+        0.8225089907646179,
+        0.8517910242080688,
+        0.8154190182685852,
+        0.8348219990730286,
+        0.8579019904136658,
+        0.8242790102958679,
+        0.8173480033874512
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.633411571416252,
+        "support": 0.7454440850672678,
+        "nearby_ratings": 0,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 466,
+          "title": "The Remains of the Day",
+          "author": "Kazuo Ishiguro",
+          "rating": null,
+          "cosine": 0.882363
+        },
+        {
+          "id": 467,
+          "title": "The English Patient",
+          "author": "Michael Ondaatje",
+          "rating": null,
+          "cosine": 0.878822
+        },
+        {
+          "id": 477,
+          "title": "The Sea",
+          "author": "John Banville",
+          "rating": null,
+          "cosine": 0.868032
+        },
+        {
+          "id": 473,
+          "title": "The Narrow Road to the Deep North",
+          "author": "Richard Flanagan",
+          "rating": null,
+          "cosine": 0.860448
+        },
+        {
+          "id": 471,
+          "title": "The Sense of an Ending",
+          "author": "Julian Barnes",
+          "rating": null,
+          "cosine": 0.850837
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "People We Meet on Vacation",
+          "rating": 3.5,
+          "cosine": 0.821686
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.81767
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.793319
+        },
+        {
+          "title": "In Five Years",
+          "rating": 4.0,
+          "cosine": 0.791702
+        },
+        {
+          "title": "The Wedding People",
+          "rating": 4.5,
+          "cosine": 0.789149
+        }
+      ]
+    },
+    {
+      "title": "Stoner",
+      "author": "John Williams",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "A Missouri farm boy discovers literature and becomes a university teacher. His quiet life passes through an unhappy marriage, professional conflict, and an affair. The narrative considers vocation, disappointment, love, and the value of a life with little outward recognition.",
+      "sources": [
+        "https://www.nyrb.com/products/stoner"
+      ],
+      "code": "L16",
+      "coord": [
+        6.067080020904541,
+        1.124400019645691
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.9057679772377014,
+        0.8435159921646118,
+        0.8376489877700806,
+        0.8092700242996216,
+        0.8433510065078735,
+        0.8447970151901245,
+        0.8176550269126892,
+        0.8300589919090271
+      ],
+      "prediction": 4.25,
+      "heat": {
+        "average": 4.274366101407741,
+        "support": 2.386579330948159,
+        "nearby_ratings": 1,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 62,
+          "title": "Demon Copperhead",
+          "author": "Barbara Kingsolver",
+          "rating": null,
+          "cosine": 0.87861
+        },
+        {
+          "id": 90,
+          "title": "Britt-Marie Was Here",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.858062
+        },
+        {
+          "id": 475,
+          "title": "The Inheritance of Loss",
+          "author": "Kiran Desai",
+          "rating": null,
+          "cosine": 0.853714
+        },
+        {
+          "id": 53,
+          "title": "The Life Cycle of the Common Octopus",
+          "author": "Emma Knight",
+          "rating": null,
+          "cosine": 0.852634
+        },
+        {
+          "id": 13,
+          "title": "Norwegian Wood",
+          "author": "Haruki Murakami",
+          "rating": 4.0,
+          "cosine": 0.849134
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.849134
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.82091
+        },
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.808912
+        },
+        {
+          "title": "Daja's Book",
+          "rating": 4.25,
+          "cosine": 0.80664
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.806142
+        }
+      ]
+    },
+    {
+      "title": "Mrs Dalloway",
+      "author": "Virginia Woolf",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "A London woman prepares for a party while memories of youth and former relationships interrupt a single day's events. Elsewhere a war veteran struggles with trauma. Their parallel experiences examine social performance, time, private suffering, and the fragile continuity of consciousness.",
+      "sources": [
+        "https://www.hachettebookgroup.com/titles/virginia-woolf/mrs-dalloway/9781454966012/"
+      ],
+      "code": "L17",
+      "coord": [
+        6.4362101554870605,
+        1.3560099601745605
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.9062280058860779,
+        0.8531240224838257,
+        0.8303170204162598,
+        0.8125079870223999,
+        0.8485329747200012,
+        0.8405280113220215,
+        0.8161619901657104,
+        0.8196930289268494
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.506400005021925,
+        "support": 1.614840937069898,
+        "nearby_ratings": 0,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 467,
+          "title": "The English Patient",
+          "author": "Michael Ondaatje",
+          "rating": null,
+          "cosine": 0.873616
+        },
+        {
+          "id": 66,
+          "title": "Rules of Civility",
+          "author": "Amor Towles",
+          "rating": null,
+          "cosine": 0.863376
+        },
+        {
+          "id": 90,
+          "title": "Britt-Marie Was Here",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.861651
+        },
+        {
+          "id": 87,
+          "title": "Eleanor Oliphant Is Completely Fine",
+          "author": "Gail Honeyman",
+          "rating": null,
+          "cosine": 0.861529
+        },
+        {
+          "id": 473,
+          "title": "The Narrow Road to the Deep North",
+          "author": "Richard Flanagan",
+          "rating": null,
+          "cosine": 0.859075
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "The Wedding People",
+          "rating": 4.5,
+          "cosine": 0.849049
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.836089
+        },
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.835839
+        },
+        {
+          "title": "In Five Years",
+          "rating": 4.0,
+          "cosine": 0.823644
+        },
+        {
+          "title": "People We Meet on Vacation",
+          "rating": 3.5,
+          "cosine": 0.821335
+        }
+      ]
+    },
+    {
+      "title": "The Hours",
+      "author": "Michael Cunningham",
+      "target": 1,
+      "genre": "Literary fiction",
+      "summary": "Three women's lives connect through Virginia Woolf's Mrs Dalloway: Woolf writing, a mid-century mother reading, and a contemporary woman preparing a gathering for an ill friend. Domestic expectations, creativity, desire, and death move across the linked narratives.",
+      "sources": [
+        "https://us.macmillan.com/books/9780312243029/thehours/"
+      ],
+      "code": "L18",
+      "coord": [
+        5.713689804077148,
+        1.2034200429916382
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.9040459990501404,
+        0.8302980065345764,
+        0.819616973400116,
+        0.8050690293312073,
+        0.8321239948272705,
+        0.8477609753608704,
+        0.8218460083007812,
+        0.8081420063972473
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.246150158993349,
+        "support": 3.5194211358514367,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 470,
+          "title": "The Blind Assassin",
+          "author": "Margaret Atwood",
+          "rating": null,
+          "cosine": 0.888817
+        },
+        {
+          "id": 82,
+          "title": "Perfect Little World",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.877611
+        },
+        {
+          "id": 79,
+          "title": "Nothing to See Here",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.867456
+        },
+        {
+          "id": 89,
+          "title": "My Grandmother Asked Me to Tell You She's Sorry",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.860135
+        },
+        {
+          "id": 56,
+          "title": "The Bean Trees",
+          "author": "Barbara Kingsolver",
+          "rating": null,
+          "cosine": 0.858954
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.840423
+        },
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.83541
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.832105
+        },
+        {
+          "title": "Yesteryear",
+          "rating": 4.75,
+          "cosine": 0.823653
+        },
+        {
+          "title": "In Five Years",
+          "rating": 4.0,
+          "cosine": 0.822532
+        }
+      ]
+    },
+    {
+      "title": "The Unbearable Lightness of Being",
+      "author": "Milan Kundera",
+      "target": 1,
+      "genre": "Literary fiction; philosophical fiction",
+      "summary": "Two couples negotiate desire, fidelity, and personal freedom around the Soviet invasion of Czechoslovakia. A surgeon's divided loyalties and an artist's departures intersect with political pressure. Philosophical digressions question chance, commitment, and whether a life has enduring weight.",
+      "sources": [
+        "https://kundera.knihovny.cz/en/work/the-unbearable-lightness-of-being"
+      ],
+      "code": "L19",
+      "coord": [
+        6.620800018310547,
+        2.071120023727417
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.9087439775466919,
+        0.8183730244636536,
+        0.8269559741020203,
+        0.8105040192604065,
+        0.8766189813613892,
+        0.8456460237503052,
+        0.8280150294303894,
+        0.8390250205993652
+      ],
+      "prediction": 4.0,
+      "heat": {
+        "average": 4.769409303715149,
+        "support": 1.5791528029548845,
+        "nearby_ratings": 1,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 473,
+          "title": "The Narrow Road to the Deep North",
+          "author": "Richard Flanagan",
+          "rating": null,
+          "cosine": 0.867451
+        },
+        {
+          "id": 61,
+          "title": "Cloud Cuckoo Land",
+          "author": "Anthony Doerr",
+          "rating": null,
+          "cosine": 0.864127
+        },
+        {
+          "id": 470,
+          "title": "The Blind Assassin",
+          "author": "Margaret Atwood",
+          "rating": null,
+          "cosine": 0.857674
+        },
+        {
+          "id": 73,
+          "title": "The Marriage Portrait",
+          "author": "Maggie O'Farrell",
+          "rating": null,
+          "cosine": 0.855951
+        },
+        {
+          "id": 60,
+          "title": "All the Light We Cannot See",
+          "author": "Anthony Doerr",
+          "rating": null,
+          "cosine": 0.853048
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Blindness",
+          "rating": 4.5,
+          "cosine": 0.849576
+        },
+        {
+          "title": "Death with Interruptions",
+          "rating": 4.0,
+          "cosine": 0.842216
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.837595
+        },
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.829927
+        },
+        {
+          "title": "People We Meet on Vacation",
+          "rating": 3.5,
+          "cosine": 0.820904
+        }
+      ]
+    },
+    {
+      "title": "Austerlitz",
+      "author": "W. G. Sebald",
+      "target": 1,
+      "genre": "Literary fiction; historical fiction",
+      "summary": "An architectural historian gradually uncovers the childhood history hidden behind his adoption in Britain. Conversations, photographs, and journeys lead back to his Jewish family and wartime displacement. Personal memory and European buildings become traces of loss and historical violence.",
+      "sources": [
+        "https://www.fischerverlage.de/buch/w-g-sebald-austerlitz-9783596715213"
+      ],
+      "code": "L20",
+      "coord": [
+        6.988210201263428,
+        1.7388399839401245
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.9100279808044434,
+        0.8539270162582397,
+        0.8506940007209778,
+        0.8335520029067993,
+        0.8595420122146606,
+        0.8301190137863159,
+        0.847927987575531,
+        0.8766189813613892
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.765708777108081,
+        "support": 0.6818522413184643,
+        "nearby_ratings": 0,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 475,
+          "title": "The Inheritance of Loss",
+          "author": "Kiran Desai",
+          "rating": null,
+          "cosine": 0.888308
+        },
+        {
+          "id": 465,
+          "title": "Midnight’s Children",
+          "author": "Salman Rushdie",
+          "rating": null,
+          "cosine": 0.886487
+        },
+        {
+          "id": 477,
+          "title": "The Sea",
+          "author": "John Banville",
+          "rating": null,
+          "cosine": 0.875272
+        },
+        {
+          "id": 467,
+          "title": "The English Patient",
+          "author": "Michael Ondaatje",
+          "rating": null,
+          "cosine": 0.869574
+        },
+        {
+          "id": 452,
+          "title": "The Book Thief",
+          "author": "Markus Zusak",
+          "rating": null,
+          "cosine": 0.868103
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Hyperion",
+          "rating": 3.0,
+          "cosine": 0.819506
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.806192
+        },
+        {
+          "title": "Carrie Soto Is Back",
+          "rating": 4.75,
+          "cosine": 0.796538
+        },
+        {
+          "title": "Death with Interruptions",
+          "rating": 4.0,
+          "cosine": 0.79534
+        },
+        {
+          "title": "Blindness",
+          "rating": 4.5,
+          "cosine": 0.79206
+        }
+      ]
+    },
+    {
+      "title": "The Years",
+      "author": "Annie Ernaux",
+      "target": 2,
+      "genre": "Memoir; autobiography",
+      "summary": "Personal photographs, remembered expressions, advertisements, and public events trace a woman's life in France from the 1940s into the 2000s. Individual recollections merge with generational experience as social class, women's roles, consumer culture, and the passage of time change.",
+      "sources": [
+        "https://static.sevenstories.com/books/4032-the-years"
+      ],
+      "code": "M1",
+      "coord": [
+        9.78125,
+        1.2501399517059326
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8280360102653503,
+        0.8932179808616638,
+        0.7577869892120361,
+        0.7489399909973145,
+        0.7728869915008545,
+        0.7764289975166321,
+        0.7602239847183228,
+        0.8272889852523804
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.625944135142613,
+        "support": 3.946951290619678,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.855736
+        },
+        {
+          "id": 490,
+          "title": "The Yellow House",
+          "author": "Sarah M. Broom",
+          "rating": null,
+          "cosine": 0.83444
+        },
+        {
+          "id": 499,
+          "title": "The Glass Castle",
+          "author": "Jeannette Walls",
+          "rating": null,
+          "cosine": 0.833406
+        },
+        {
+          "id": 500,
+          "title": "Just Kids",
+          "author": "Patti Smith",
+          "rating": null,
+          "cosine": 0.826086
+        },
+        {
+          "id": 1,
+          "title": "Famesick",
+          "author": "Lena Dunham",
+          "rating": 5.0,
+          "cosine": 0.825639
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.855736
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.825639
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.823995
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.790188
+        },
+        {
+          "title": "Carrie Soto Is Back",
+          "rating": 4.75,
+          "cosine": 0.756468
+        }
+      ]
+    },
+    {
+      "title": "The Copenhagen Trilogy",
+      "author": "Tove Ditlevsen",
+      "target": 2,
+      "genre": "Memoir; autobiography",
+      "summary": "A Danish writer recounts childhood in a working-class neighborhood, youthful attempts to publish poetry, and adult relationships. Her pursuit of artistic independence becomes entangled with marriage, motherhood, and drug dependence. The three volumes follow longing, ambition, and vulnerability.",
+      "sources": [
+        "https://us.macmillan.com/series/thecopenhagentrilogy"
+      ],
+      "code": "M2",
+      "coord": [
+        9.436300277709961,
+        0.8815799951553345
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8869180083274841,
+        0.9163950085639954,
+        0.806423008441925,
+        0.7746880054473877,
+        0.8075680136680603,
+        0.8210700154304504,
+        0.7883849740028381,
+        0.8338729739189148
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.624300504794083,
+        "support": 2.745873120060236,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.877392
+        },
+        {
+          "id": 1,
+          "title": "Famesick",
+          "author": "Lena Dunham",
+          "rating": 5.0,
+          "cosine": 0.865323
+        },
+        {
+          "id": 500,
+          "title": "Just Kids",
+          "author": "Patti Smith",
+          "rating": null,
+          "cosine": 0.862897
+        },
+        {
+          "id": 498,
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "rating": null,
+          "cosine": 0.86013
+        },
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.857625
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.877392
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.865323
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.857041
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.840851
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.838199
+        }
+      ]
+    },
+    {
+      "title": "Family Lexicon",
+      "author": "Natalia Ginzburg",
+      "target": 2,
+      "genre": "Memoir; family history",
+      "summary": "A writer reconstructs her Italian family's life through its repeated sayings, arguments, habits, and friendships. Domestic comedy unfolds against fascism, persecution, and war. The words relatives share preserve relationships and a collective identity despite imprisonment, death, and separation.",
+      "sources": [
+        "https://www.nyrb.com/products/a_family_lexicon?variant=1094928849"
+      ],
+      "code": "M3",
+      "coord": [
+        6.247729778289795,
+        1.5707600116729736
+      ],
+      "map_island": 1,
+      "semantic_island": 2,
+      "cosines": [
+        0.869038999080658,
+        0.8867779970169067,
+        0.7942429780960083,
+        0.7873709797859192,
+        0.7842689752578735,
+        0.8110799789428711,
+        0.8099309802055359,
+        0.8253949880599976
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.593336770358542,
+        "support": 2.349231670054352,
+        "nearby_ratings": 1,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 83,
+          "title": "Run for the Hills",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.849927
+        },
+        {
+          "id": 105,
+          "title": "The World According to Garp",
+          "author": "John Irving",
+          "rating": null,
+          "cosine": 0.842781
+        },
+        {
+          "id": 106,
+          "title": "The Hotel New Hampshire",
+          "author": "John Irving",
+          "rating": null,
+          "cosine": 0.84231
+        },
+        {
+          "id": 120,
+          "title": "The Brief Wondrous Life of Oscar Wao",
+          "author": "Junot Díaz",
+          "rating": null,
+          "cosine": 0.842308
+        },
+        {
+          "id": 498,
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "rating": null,
+          "cosine": 0.840823
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.829214
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.820516
+        },
+        {
+          "title": "Geek Love",
+          "rating": 5.0,
+          "cosine": 0.815078
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.804673
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.797349
+        }
+      ]
+    },
+    {
+      "title": "A Ghost in the Throat",
+      "author": "Doireann Ní Ghríofa",
+      "target": 2,
+      "genre": "Memoir; literary biography",
+      "summary": "A young Irish mother becomes absorbed by an eighteenth-century woman's lament for her murdered husband. Researching the poet's obscured life intertwines with childcare, bodily labor, and her own writing. The hybrid narrative examines female lives and what archives omit.",
+      "sources": [
+        "https://tramppress.com/product/a-ghost-in-the-throat-new-paperback-2021/"
+      ],
+      "code": "M4",
+      "coord": [
+        9.532449722290039,
+        1.005210041999817
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8811360001564026,
+        0.9155700206756592,
+        0.7956879734992981,
+        0.7899709939956665,
+        0.7926390171051025,
+        0.8192449808120728,
+        0.8210499882698059,
+        0.8479920029640198
+      ],
+      "prediction": 4.75,
+      "heat": {
+        "average": 4.6250398134752375,
+        "support": 3.302296041045754,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.871775
+        },
+        {
+          "id": 458,
+          "title": "The Year of Magical Thinking",
+          "author": "Joan Didion",
+          "rating": null,
+          "cosine": 0.861352
+        },
+        {
+          "id": 76,
+          "title": "The Heart's Invisible Furies",
+          "author": "John Boyne",
+          "rating": null,
+          "cosine": 0.860246
+        },
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.857281
+        },
+        {
+          "id": 498,
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "rating": null,
+          "cosine": 0.855567
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.871775
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.832408
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.829371
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.806046
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.799721
+        }
+      ]
+    },
+    {
+      "title": "M Train",
+      "author": "Patti Smith",
+      "target": 2,
+      "genre": "Memoir",
+      "summary": "A musician and writer follows memories through cafes, journeys, photographs, and the books she loves. Daily rituals lead into dreams and recollections of her late husband. The associative narrative links artistic devotion, places, ordinary objects, solitude, and mourning.",
+      "sources": [
+        "https://www.bloomsbury.com/uk/m-train-9781408867716/"
+      ],
+      "code": "M5",
+      "coord": [
+        9.748769760131836,
+        1.0157400369644165
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8627920150756836,
+        0.9281700253486633,
+        0.787788987159729,
+        0.7830280065536499,
+        0.7883229851722717,
+        0.8027999997138977,
+        0.7947220206260681,
+        0.822583019733429
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.623246873640012,
+        "support": 3.5282100773487235,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 454,
+          "title": "Crying in H Mart",
+          "author": "Michelle Zauner",
+          "rating": null,
+          "cosine": 0.878109
+        },
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.870663
+        },
+        {
+          "id": 500,
+          "title": "Just Kids",
+          "author": "Patti Smith",
+          "rating": null,
+          "cosine": 0.866529
+        },
+        {
+          "id": 498,
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "rating": null,
+          "cosine": 0.862939
+        },
+        {
+          "id": 1,
+          "title": "Famesick",
+          "author": "Lena Dunham",
+          "rating": 5.0,
+          "cosine": 0.861533
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.870663
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.861533
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.849247
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.848571
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.810755
+        }
+      ]
+    },
+    {
+      "title": "Blue Nights",
+      "author": "Joan Didion",
+      "target": 2,
+      "genre": "Memoir",
+      "summary": "After her daughter's death, a writer revisits motherhood, adoption, illness, and family memories. Repeated questions and fragments expose uncertainty rather than resolve it. Grief becomes inseparable from aging, physical frailty, and the fear of losing the people who witnessed her life.",
+      "sources": [
+        "https://www.penguinrandomhouse.com/books/40773/blue-nights-by-joan-didion/"
+      ],
+      "code": "M6",
+      "coord": [
+        9.632670402526855,
+        1.0118900537490845
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8472430109977722,
+        0.900056004524231,
+        0.768688976764679,
+        0.7960860133171082,
+        0.773855984210968,
+        0.7933980226516724,
+        0.7930579781532288,
+        0.7979620099067688
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.624238797021344,
+        "support": 3.442791293790327,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 458,
+          "title": "The Year of Magical Thinking",
+          "author": "Joan Didion",
+          "rating": null,
+          "cosine": 0.89838
+        },
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.866289
+        },
+        {
+          "id": 476,
+          "title": "The Gathering",
+          "author": "Anne Enright",
+          "rating": null,
+          "cosine": 0.852971
+        },
+        {
+          "id": 22,
+          "title": "I'm Glad My Mom Died",
+          "author": "Jennette McCurdy",
+          "rating": 4.5,
+          "cosine": 0.850065
+        },
+        {
+          "id": 497,
+          "title": "Men We Reaped",
+          "author": "Jesmyn Ward",
+          "rating": null,
+          "cosine": 0.847427
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.866289
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.850065
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.810964
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.797317
+        },
+        {
+          "title": "The Silent Patient",
+          "rating": 2.5,
+          "cosine": 0.787602
+        }
+      ]
+    },
+    {
+      "title": "The Cost of Living",
+      "author": "Deborah Levy",
+      "target": 2,
+      "genre": "Memoir; autobiography",
+      "summary": "After the end of a long marriage, a writer rebuilds everyday life with her daughters while seeking space to work. Her mother's illness and death sharpen questions of freedom and responsibility. Domestic arrangements become a way to investigate women's creative independence.",
+      "sources": [
+        "https://academic.macmillan.com/academictrade/9781635573534/thecostofliving/"
+      ],
+      "code": "M7",
+      "coord": [
+        9.560150146484375,
+        0.9176499843597412
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.842536985874176,
+        0.8966919779777527,
+        0.7524920105934143,
+        0.7326350212097168,
+        0.7606949806213379,
+        0.8001629710197449,
+        0.7651069760322571,
+        0.7933449745178223
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.62365867605506,
+        "support": 3.0525012096407576,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.885363
+        },
+        {
+          "id": 499,
+          "title": "The Glass Castle",
+          "author": "Jeannette Walls",
+          "rating": null,
+          "cosine": 0.849773
+        },
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.84861
+        },
+        {
+          "id": 22,
+          "title": "I'm Glad My Mom Died",
+          "author": "Jennette McCurdy",
+          "rating": 4.5,
+          "cosine": 0.848018
+        },
+        {
+          "id": 458,
+          "title": "The Year of Magical Thinking",
+          "author": "Joan Didion",
+          "rating": null,
+          "cosine": 0.845732
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.885363
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.848018
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.841897
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.816807
+        },
+        {
+          "title": "In Five Years",
+          "rating": 4.0,
+          "cosine": 0.782022
+        }
+      ]
+    },
+    {
+      "title": "Things I Don't Want to Know",
+      "author": "Deborah Levy",
+      "target": 2,
+      "genre": "Memoir; autobiography",
+      "summary": "A writer looks back on childhood in apartheid South Africa, migration to Britain, and experiences of becoming a woman and an author. Responding to an essay about writing, she connects private memory with power, silence, gender, and the reasons to tell stories.",
+      "sources": [
+        "https://www.bloomsbury.com/us/things-i-dont-want-to-know-9781620405673/"
+      ],
+      "code": "M8",
+      "coord": [
+        10.103320121765137,
+        1.3904000520706177
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8600749969482422,
+        0.923799991607666,
+        0.7656040191650391,
+        0.7543370127677917,
+        0.7859169840812683,
+        0.7791910171508789,
+        0.7719759941101074,
+        0.8326349854469299
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.624914614799948,
+        "support": 3.592559629343338,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.898394
+        },
+        {
+          "id": 1,
+          "title": "Famesick",
+          "author": "Lena Dunham",
+          "rating": 5.0,
+          "cosine": 0.87607
+        },
+        {
+          "id": 455,
+          "title": "Born a Crime",
+          "author": "Trevor Noah",
+          "rating": null,
+          "cosine": 0.864198
+        },
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.858749
+        },
+        {
+          "id": 22,
+          "title": "I'm Glad My Mom Died",
+          "author": "Jennette McCurdy",
+          "rating": 4.5,
+          "cosine": 0.858708
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.898394
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.87607
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.858708
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.837137
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.794602
+        }
+      ]
+    },
+    {
+      "title": "The Chronology of Water",
+      "author": "Lidia Yuknavitch",
+      "target": 2,
+      "genre": "Memoir",
+      "summary": "A swimmer and writer recalls a violent family, competitive sport, addiction, sexuality, and the death of a child. Fragmented memories resist a tidy recovery narrative. Water and the body connect experiences of pain, desire, artistic practice, and rebuilding a life.",
+      "sources": [
+        "https://hawthornebooks.com/books/the-chronology-of-water/"
+      ],
+      "code": "M9",
+      "coord": [
+        10.034319877624512,
+        1.0665700435638428
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.818444013595581,
+        0.8810529708862305,
+        0.7509869933128357,
+        0.7639250159263611,
+        0.7746509909629822,
+        0.7649570107460022,
+        0.751013994216919,
+        0.7990469932556152
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.62131229425813,
+        "support": 3.5221882434120717,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 22,
+          "title": "I'm Glad My Mom Died",
+          "author": "Jennette McCurdy",
+          "rating": 4.5,
+          "cosine": 0.846628
+        },
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.836051
+        },
+        {
+          "id": 455,
+          "title": "Born a Crime",
+          "author": "Trevor Noah",
+          "rating": null,
+          "cosine": 0.825392
+        },
+        {
+          "id": 1,
+          "title": "Famesick",
+          "author": "Lena Dunham",
+          "rating": 5.0,
+          "cosine": 0.822185
+        },
+        {
+          "id": 498,
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "rating": null,
+          "cosine": 0.812917
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.846628
+        },
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.836051
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.822185
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.797548
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.783277
+        }
+      ]
+    },
+    {
+      "title": "In the Dream House",
+      "author": "Carmen Maria Machado",
+      "target": 2,
+      "genre": "Memoir",
+      "summary": "A writer revisits an abusive relationship with a woman, using brief chapters shaped by different literary genres and cultural forms. Personal recollection meets an examination of missing accounts of queer domestic abuse, emotional control, memory, and the difficulty of naming harm.",
+      "sources": [
+        "https://books-events.graywolfpress.org/books/dream-house"
+      ],
+      "code": "M10",
+      "coord": [
+        10.106769561767578,
+        0.9605600237846375
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.884772002696991,
+        0.9246249794960022,
+        0.7851240038871765,
+        0.8137819766998291,
+        0.8055179715156555,
+        0.8222429752349854,
+        0.8117120265960693,
+        0.8410030007362366
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.619152190118546,
+        "support": 3.1207600790664864,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.886832
+        },
+        {
+          "id": 22,
+          "title": "I'm Glad My Mom Died",
+          "author": "Jennette McCurdy",
+          "rating": 4.5,
+          "cosine": 0.866695
+        },
+        {
+          "id": 494,
+          "title": "The Fact of a Body",
+          "author": "Alexandria Marzano-Lesnevich",
+          "rating": null,
+          "cosine": 0.866446
+        },
+        {
+          "id": 498,
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "rating": null,
+          "cosine": 0.860338
+        },
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.859654
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.886832
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.866695
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.853433
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.823975
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.82075
+        }
+      ]
+    },
+    {
+      "title": "Fun Home",
+      "author": "Alison Bechdel",
+      "target": 2,
+      "genre": "Graphic memoir",
+      "summary": "A cartoonist recalls growing up in a funeral-home family with an emotionally distant father. Discoveries about his sexuality complicate her own coming out and her interpretation of his death. Drawings, documents, and literary references reconstruct desire, secrecy, and family memory.",
+      "sources": [
+        "https://www.penguin.co.uk/books/392869/fun-home-by-bechdel-alison/9781529116168"
+      ],
+      "code": "M11",
+      "coord": [
+        6.326089859008789,
+        0.9789999723434448
+      ],
+      "map_island": 1,
+      "semantic_island": 2,
+      "cosines": [
+        0.8597069978713989,
+        0.8732560276985168,
+        0.7870230078697205,
+        0.774058997631073,
+        0.7818379998207092,
+        0.8027089834213257,
+        0.7958419919013977,
+        0.8067319989204407
+      ],
+      "prediction": 4.75,
+      "heat": {
+        "average": 4.238985412443395,
+        "support": 1.4239389302817478,
+        "nearby_ratings": 0,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 92,
+          "title": "The Guncle",
+          "author": "Steven Rowley",
+          "rating": null,
+          "cosine": 0.852892
+        },
+        {
+          "id": 498,
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "rating": null,
+          "cosine": 0.828058
+        },
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.825189
+        },
+        {
+          "id": 75,
+          "title": "The One Hundred Years of Lenni and Margot",
+          "author": "Marianne Cronin",
+          "rating": null,
+          "cosine": 0.823127
+        },
+        {
+          "id": 471,
+          "title": "The Sense of an Ending",
+          "author": "Julian Barnes",
+          "rating": null,
+          "cosine": 0.8149
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.80524
+        },
+        {
+          "title": "Geek Love",
+          "rating": 5.0,
+          "cosine": 0.799535
+        },
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.794729
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.791018
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.777399
+        }
+      ]
+    },
+    {
+      "title": "The Best We Could Do",
+      "author": "Thi Bui",
+      "target": 2,
+      "genre": "Graphic memoir; family history",
+      "summary": "An artist investigates her parents' lives in Vietnam and the family's escape as refugees. Becoming a mother prompts her to reconsider the fears and sacrifices she inherited. Illustrated family history moves between war, migration, displacement, parenting, and the limits of understanding one's parents.",
+      "sources": [
+        "https://www.abramsbooks.com/product/best-we-could-do_9781419718786/"
+      ],
+      "code": "M12",
+      "coord": [
+        9.620059967041016,
+        1.4069600105285645
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8511809706687927,
+        0.8966919779777527,
+        0.7698280215263367,
+        0.781387984752655,
+        0.7760319709777832,
+        0.7739419937133789,
+        0.7661910057067871,
+        0.8276360034942627
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.629094685971011,
+        "support": 3.7520000133318416,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.858135
+        },
+        {
+          "id": 499,
+          "title": "The Glass Castle",
+          "author": "Jeannette Walls",
+          "rating": null,
+          "cosine": 0.848252
+        },
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.842243
+        },
+        {
+          "id": 454,
+          "title": "Crying in H Mart",
+          "author": "Michelle Zauner",
+          "rating": null,
+          "cosine": 0.841249
+        },
+        {
+          "id": 491,
+          "title": "The Undocumented Americans",
+          "author": "Karla Cornejo Villavicencio",
+          "rating": null,
+          "cosine": 0.833122
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.858135
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.815594
+        },
+        {
+          "title": "Geek Love",
+          "rating": 5.0,
+          "cosine": 0.798112
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.789339
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.781131
+        }
+      ]
+    },
+    {
+      "title": "Memorial Drive",
+      "author": "Natasha Trethewey",
+      "target": 2,
+      "genre": "Memoir",
+      "summary": "A poet returns to her childhood and the murder of her mother by an abusive former husband. Recollections of a biracial family in the American South meet documents and recorded testimony. The narrative examines violence, racial identity, grief, and the act of witnessing.",
+      "sources": [
+        "https://natashatrethewey.com/books/memorial-drive/"
+      ],
+      "code": "M13",
+      "coord": [
+        9.820030212402344,
+        1.3566900491714478
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8712660074234009,
+        0.9289590120315552,
+        0.7765070199966431,
+        0.8117600083351135,
+        0.7853659987449646,
+        0.7790079712867737,
+        0.8121960163116455,
+        0.8521680235862732
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.626900789359497,
+        "support": 3.912399387821267,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 497,
+          "title": "Men We Reaped",
+          "author": "Jesmyn Ward",
+          "rating": null,
+          "cosine": 0.894349
+        },
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.882058
+        },
+        {
+          "id": 494,
+          "title": "The Fact of a Body",
+          "author": "Alexandria Marzano-Lesnevich",
+          "rating": null,
+          "cosine": 0.876178
+        },
+        {
+          "id": 492,
+          "title": "Heavy",
+          "author": "Kiese Laymon",
+          "rating": null,
+          "cosine": 0.87025
+        },
+        {
+          "id": 490,
+          "title": "The Yellow House",
+          "author": "Sarah M. Broom",
+          "rating": null,
+          "cosine": 0.865295
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.882058
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.843203
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.829173
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.819719
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.806081
+        }
+      ]
+    },
+    {
+      "title": "Aftershocks",
+      "author": "Nadia Owusu",
+      "target": 2,
+      "genre": "Memoir",
+      "summary": "Raised across countries, a woman examines her Ghanaian and Armenian American family histories, her mother's departure, and her father's death. Earthquakes become a metaphor for emotional upheaval. Fractured recollections explore race, belonging, mental distress, and the search for home.",
+      "sources": [
+        "https://www.simonandschuster.com/books/Aftershocks/Nadia-Owusu/9781982111236"
+      ],
+      "code": "M14",
+      "coord": [
+        9.813980102539062,
+        1.3673700094223022
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8552359938621521,
+        0.9148420095443726,
+        0.7826809883117676,
+        0.8103489875793457,
+        0.7923330068588257,
+        0.7744259834289551,
+        0.7815240025520325,
+        0.8424519896507263
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.627077097727494,
+        "support": 3.9017819731710475,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.895694
+        },
+        {
+          "id": 497,
+          "title": "Men We Reaped",
+          "author": "Jesmyn Ward",
+          "rating": null,
+          "cosine": 0.863469
+        },
+        {
+          "id": 490,
+          "title": "The Yellow House",
+          "author": "Sarah M. Broom",
+          "rating": null,
+          "cosine": 0.858987
+        },
+        {
+          "id": 499,
+          "title": "The Glass Castle",
+          "author": "Jeannette Walls",
+          "rating": null,
+          "cosine": 0.853733
+        },
+        {
+          "id": 492,
+          "title": "Heavy",
+          "author": "Kiese Laymon",
+          "rating": null,
+          "cosine": 0.847844
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.895694
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.830446
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.829458
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.814856
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.79144
+        }
+      ]
+    },
+    {
+      "title": "Hunger",
+      "author": "Roxane Gay",
+      "target": 2,
+      "genre": "Memoir",
+      "summary": "A writer recounts sexual violence in childhood and her later relationship with food and her body. Ordinary encounters reveal the social judgments attached to size. She examines vulnerability, desire, shame, protection, and the difficulty of living publicly in a scrutinized body.",
+      "sources": [
+        "https://roxanegay.com/books/hunger/"
+      ],
+      "code": "M15",
+      "coord": [
+        9.858799934387207,
+        1.3319000005722046
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8516770005226135,
+        0.9202179908752441,
+        0.765047013759613,
+        0.782725989818573,
+        0.7895050048828125,
+        0.7962149977684021,
+        0.7825340032577515,
+        0.836031973361969
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.626280571713555,
+        "support": 3.9232538902536334,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.888546
+        },
+        {
+          "id": 22,
+          "title": "I'm Glad My Mom Died",
+          "author": "Jennette McCurdy",
+          "rating": 4.5,
+          "cosine": 0.877822
+        },
+        {
+          "id": 1,
+          "title": "Famesick",
+          "author": "Lena Dunham",
+          "rating": 5.0,
+          "cosine": 0.871763
+        },
+        {
+          "id": 494,
+          "title": "The Fact of a Body",
+          "author": "Alexandria Marzano-Lesnevich",
+          "rating": null,
+          "cosine": 0.861761
+        },
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.855791
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.888546
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.877822
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.871763
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.831021
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.788904
+        }
+      ]
+    },
+    {
+      "title": "The Woman Warrior",
+      "author": "Maxine Hong Kingston",
+      "target": 2,
+      "genre": "Memoir; autobiography",
+      "summary": "A Chinese American woman revisits her upbringing through family stories, silences, and legends her mother tells. Accounts of female relatives and imagined warriors complicate the boundary between recollection and myth. She explores migration, daughterhood, gender, cultural inheritance, and finding a voice.",
+      "sources": [
+        "https://www.panmacmillan.com/authors/maxine-hong-kingston/the-woman-warrior/9781035063680"
+      ],
+      "code": "M16",
+      "coord": [
+        10.048190116882324,
+        1.4440699815750122
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8383870124816895,
+        0.9085069894790649,
+        0.7738360166549683,
+        0.7553380131721497,
+        0.7640380263328552,
+        0.7667949795722961,
+        0.751878023147583,
+        0.8233270049095154
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.626038810484697,
+        "support": 3.5934028430267375,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.893087
+        },
+        {
+          "id": 454,
+          "title": "Crying in H Mart",
+          "author": "Michelle Zauner",
+          "rating": null,
+          "cosine": 0.852319
+        },
+        {
+          "id": 491,
+          "title": "The Undocumented Americans",
+          "author": "Karla Cornejo Villavicencio",
+          "rating": null,
+          "cosine": 0.849989
+        },
+        {
+          "id": 499,
+          "title": "The Glass Castle",
+          "author": "Jeannette Walls",
+          "rating": null,
+          "cosine": 0.846736
+        },
+        {
+          "id": 493,
+          "title": "Stay True",
+          "author": "Hua Hsu",
+          "rating": null,
+          "cosine": 0.844182
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.893087
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.832998
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.831918
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.820581
+        },
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.76313
+        }
+      ]
+    },
+    {
+      "title": "The Tender Bar",
+      "author": "J. R. Moehringer",
+      "target": 2,
+      "genre": "Memoir",
+      "summary": "A boy grows up with a devoted mother and an absent father on Long Island. His uncle and the regulars at a neighborhood bar become imperfect mentors. Reading, education, work, and their stories shape his search for belonging and adult identity.",
+      "sources": [
+        "https://www.hachettebookgroup.com/titles/j-r-moehringer/the-tender-bar/9781401383411/"
+      ],
+      "code": "M17",
+      "coord": [
+        10.173919677734375,
+        0.9351599812507629
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8582190275192261,
+        0.9227420091629028,
+        0.7898370027542114,
+        0.7824710011482239,
+        0.7833110094070435,
+        0.8007569909095764,
+        0.7893099784851074,
+        0.8254200220108032
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.618140124665037,
+        "support": 2.929716465000362,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 498,
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "rating": null,
+          "cosine": 0.877751
+        },
+        {
+          "id": 489,
+          "title": "Angela’s Ashes",
+          "author": "Frank McCourt",
+          "rating": null,
+          "cosine": 0.875732
+        },
+        {
+          "id": 22,
+          "title": "I'm Glad My Mom Died",
+          "author": "Jennette McCurdy",
+          "rating": 4.5,
+          "cosine": 0.874937
+        },
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.859255
+        },
+        {
+          "id": 455,
+          "title": "Born a Crime",
+          "author": "Trevor Noah",
+          "rating": null,
+          "cosine": 0.85496
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.874937
+        },
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.859255
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.853923
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.852069
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.822567
+        }
+      ]
+    },
+    {
+      "title": "Priestdaddy",
+      "author": "Patricia Lockwood",
+      "target": 2,
+      "genre": "Memoir",
+      "summary": "A writer and her husband move back into her parents' rectory during financial difficulties. Her eccentric father is a married Catholic priest. Family stories and irreverent observations revisit religious upbringing, sexuality, vocation, and the uneasy distance between an adult daughter and her childhood world.",
+      "sources": [
+        "https://www.publishersweekly.com/9781594633737"
+      ],
+      "code": "M18",
+      "coord": [
+        10.165889739990234,
+        0.9363399744033813
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8637610077857971,
+        0.9110170006752014,
+        0.7959660291671753,
+        0.7985069751739502,
+        0.7766780257225037,
+        0.8304169774055481,
+        0.7974569797515869,
+        0.8088520169258118
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.618235199600982,
+        "support": 2.94740717183079,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.870793
+        },
+        {
+          "id": 499,
+          "title": "The Glass Castle",
+          "author": "Jeannette Walls",
+          "rating": null,
+          "cosine": 0.862005
+        },
+        {
+          "id": 22,
+          "title": "I'm Glad My Mom Died",
+          "author": "Jennette McCurdy",
+          "rating": 4.5,
+          "cosine": 0.860001
+        },
+        {
+          "id": 498,
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "rating": null,
+          "cosine": 0.851463
+        },
+        {
+          "id": 489,
+          "title": "Angela’s Ashes",
+          "author": "Frank McCourt",
+          "rating": null,
+          "cosine": 0.842188
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.870793
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.860001
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.840967
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.831435
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.789696
+        }
+      ]
+    },
+    {
+      "title": "Autobiography of a Face",
+      "author": "Lucy Grealy",
+      "target": 2,
+      "genre": "Memoir",
+      "summary": "A poet recalls childhood cancer, the loss of part of her jaw, and years of reconstructive operations. Her memories distinguish physical pain from the cruelty of other people's reactions. Friendship, imagination, beauty standards, and the desire to be loved shape her self-examination.",
+      "sources": [
+        "https://www.hachette.co.uk/titles/lucy-grealy/autobiography-of-a-face/9781399613873/"
+      ],
+      "code": "M19",
+      "coord": [
+        9.68612003326416,
+        1.3633400201797485
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8413310050964355,
+        0.9037070274353027,
+        0.7666990160942078,
+        0.7697150111198425,
+        0.7662150263786316,
+        0.7906669974327087,
+        0.7563999891281128,
+        0.8066340088844299
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.628075870252822,
+        "support": 3.8675961792637876,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.855493
+        },
+        {
+          "id": 22,
+          "title": "I'm Glad My Mom Died",
+          "author": "Jennette McCurdy",
+          "rating": 4.5,
+          "cosine": 0.8506
+        },
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.846109
+        },
+        {
+          "id": 458,
+          "title": "The Year of Magical Thinking",
+          "author": "Joan Didion",
+          "rating": null,
+          "cosine": 0.841408
+        },
+        {
+          "id": 454,
+          "title": "Crying in H Mart",
+          "author": "Michelle Zauner",
+          "rating": null,
+          "cosine": 0.838115
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.855493
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.8506
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.833207
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.816199
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.796619
+        }
+      ]
+    },
+    {
+      "title": "The Lonely City",
+      "author": "Olivia Laing",
+      "target": 2,
+      "genre": "Memoir; art criticism",
+      "summary": "Living alone in New York, a writer investigates urban loneliness through her own experiences and the lives of artists. Their work opens questions about isolation, sexuality, illness, and connection. Personal narrative and criticism consider how art communicates what people struggle to share.",
+      "sources": [
+        "https://canongate.co.uk/books/2101-the-lonely-city-adventures-in-the-art-of-being-alone/"
+      ],
+      "code": "M20",
+      "coord": [
+        9.366909980773926,
+        0.9279299974441528
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8486319780349731,
+        0.8848239779472351,
+        0.7334100008010864,
+        0.7633770108222961,
+        0.774914026260376,
+        0.7795680165290833,
+        0.7533069849014282,
+        0.8000479936599731
+      ],
+      "prediction": 4.75,
+      "heat": {
+        "average": 4.625511267155524,
+        "support": 2.7767448203867486,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.865418
+        },
+        {
+          "id": 500,
+          "title": "Just Kids",
+          "author": "Patti Smith",
+          "rating": null,
+          "cosine": 0.857226
+        },
+        {
+          "id": 0,
+          "title": "The Sleepers",
+          "author": "Sophie Calle",
+          "rating": 5.0,
+          "cosine": 0.847171
+        },
+        {
+          "id": 1,
+          "title": "Famesick",
+          "author": "Lena Dunham",
+          "rating": 5.0,
+          "cosine": 0.840132
+        },
+        {
+          "id": 87,
+          "title": "Eleanor Oliphant Is Completely Fine",
+          "author": "Gail Honeyman",
+          "rating": null,
+          "cosine": 0.833264
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "The Sleepers",
+          "rating": 5.0,
+          "cosine": 0.847171
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.840132
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.831589
+        },
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.830826
+        },
+        {
+          "title": "Norwegian Wood",
+          "rating": 4.0,
+          "cosine": 0.815701
+        }
+      ]
+    }
+  ]
+}
