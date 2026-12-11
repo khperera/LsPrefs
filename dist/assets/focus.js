@@ -3,7 +3,39 @@
  const [base,data]=await Promise.all(['data/leandra.json','data/islands-1-2-40.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw Error('Could not load the book data.');return r.json()})));
  const el=id=>document.getElementById(id),books=base.books,groups=data.groups,coords=base.island_maps.plus250.tight,fitids=base.density_islands.fit_book_ids;
  const original=fitids.map(id=>books[id]),rated=books.filter(b=>b.kind==='Book'&&b.rating!==null),groupOf=id=>groups.find(g=>g.member_ids.includes(id));
- let selected=data.books.find(b=>b.code==='L8'),zoom=false;
+ const chosen=data.books.filter(b=>['L8','M4'].includes(b.code)).sort((a,b)=>a.code==='L8'?-1:1);
+ let selected=chosen[0],zoom=false,tourRun=0,touring=false,tourView=null;
+ const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+ function stopTour(){tourRun++;touring=false;d3.select('#focus-chart svg').interrupt('chosen-tour');el('chosen-stop').hidden=true;el('chosen-play').textContent='Replay chosen books ↗'}
+ function clearTour(){stopTour();tourView=null;el('chosen-status').hidden=true}
+ const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+ async function playChosen(){
+  clearTour();zoom=false;el('focus-literary').checked=true;el('focus-memoir').checked=true;draw();
+  const run=++tourRun;touring=true;el('chosen-status').hidden=false;el('chosen-stop').hidden=false;
+  el('chosen-play').textContent='Replay chosen books ↗';
+  el('chosen-status').scrollIntoView({behavior:reducedMotion.matches?'instant':'smooth',block:'start'});
+  const svg=d3.select('#focus-chart svg');
+  const frame=items=>{const pts=items.map(b=>tourView.point(b)),xx=d3.extent(pts,p=>p[0]),yy=d3.extent(pts,p=>p[1]);let w=Math.max(tourView.width*.42,(xx[1]-xx[0])+140),h=Math.max(tourView.height*.42,(yy[1]-yy[0])+140);const ratio=tourView.width/tourView.height;if(w/h<ratio)w=h*ratio;else h=w/ratio;return [(xx[0]+xx[1]-w)/2,(yy[0]+yy[1]-h)/2,w,h].join(' ')};
+  const steps=[
+   {items:chosen,title:'These are your chosen books.',sub:'1 · Breasts and Eggs     2 · A Ghost in the Throat',step:'YOUR TWO PICKS',full:true},
+   {items:[chosen[0]],title:chosen[0].title,sub:'Mieko Kawakami · Island 1: Literary Lives and Memory',step:'1 OF 2'},
+   {items:[chosen[1]],title:chosen[1].title,sub:'Doireann Ní Ghríofa · Island 2: Memoir',step:'2 OF 2'},
+   {items:chosen,title:'Your next two stories, together.',sub:'1 · Breasts and Eggs     2 · A Ghost in the Throat',step:'YOUR CHOSEN BOOKS'}
+  ];
+  try{for(const step of steps){
+   if(run!==tourRun)return;
+   el('chosen-step').textContent=step.step;el('chosen-caption').textContent=step.title;el('chosen-context').textContent=step.sub;
+   if(step.items.length===1){selected=step.items[0];detail();table()}
+   svg.selectAll('.focus-new-mark').attr('opacity',b=>chosen.includes(b)?1:.15);
+   svg.selectAll('.chosen-ring').attr('stroke-width',b=>step.items.includes(b)?3:1.5);
+   if(reducedMotion.matches)svg.attr('viewBox',frame(chosen));
+   else await svg.transition('chosen-tour').duration(step.full?400:1600).ease(d3.easeCubicInOut).attr('viewBox',step.full?`0 0 ${tourView.width} ${tourView.height}`:frame(step.items)).end();
+   if(reducedMotion.matches)break;
+   await pause(step.full?1700:2100);
+  }}catch(e){if(run===tourRun)throw e}
+  if(run===tourRun){touring=false;el('chosen-stop').hidden=true;if(reducedMotion.matches){el('chosen-step').textContent='YOUR CHOSEN BOOKS';el('chosen-caption').textContent='Your next two stories, together.';el('chosen-context').textContent='1 · Breasts and Eggs     2 · A Ghost in the Throat'}}
+ }
+
  const shown=()=>data.books.filter(b=>el(b.target===1?'focus-literary':'focus-memoir').checked);
  const lo=[d3.min(fitids,i=>coords[i][0]),d3.min(fitids,i=>coords[i][1])],hi=[d3.max(fitids,i=>coords[i][0]),d3.max(fitids,i=>coords[i][1])],pad=lo.map((v,i)=>(hi[i]-v)*.08);
  const uv=p=>p.map((v,i)=>(i?9/446:9/769)+(v-lo[i]+pad[i])/(hi[i]-lo[i]+2*pad[i])*(1-18/(i?446:769)));
@@ -13,12 +45,14 @@
  for(const b of ratedPoints){const near=ratedPoints.filter(n=>n.id!==b.id).map(n=>({...n,d:(n.uv[0]-b.uv[0])**2+(n.uv[1]-b.uv[1])**2})).sort((a,b)=>a.d-b.d).slice(0,7);if(near.length<7||near[6].d>(2*radius)**2)continue;const median=d3.median(near,n=>n.rating),mad=d3.median(near,n=>Math.abs(n.rating-median)),gap=Math.abs(b.rating-median);if(near.filter(n=>Math.abs(n.rating-median)<=.5).length>=6&&gap>=1.5&&gap/Math.max(.5,1.4826*mad)>=3)omitted.add(b.id)}
  const heatPoints=ratedPoints.filter(b=>!omitted.has(b.id));
  const heatAt=p=>{const q=uv(p);let nearest=null,dist=Infinity;for(const b of heatPoints){const d=(q[0]-b.uv[0])**2+(q[1]-b.uv[1])**2;if(d<dist){dist=d;nearest=b}}const group=groupOf(nearest.id)?.number??'noise'+nearest.id;let sum=0,total=0;for(const b of heatPoints){if((groupOf(b.id)?.number??'noise'+b.id)!==group)continue;const d=(q[0]-b.uv[0])**2+(q[1]-b.uv[1])**2;if(d>9*radius**2)continue;const w=Math.exp(-d/(2*radius**2));sum+=w*b.rating;total+=w}return {mean:total?sum/total:3,weight:total}};
- function choose(b,scroll=false){selected=b;detail();table();draw();if(scroll){el('focus-detail').setAttribute('tabindex','-1');el('focus-detail').focus({preventScroll:true});el('focus-detail').scrollIntoView({behavior:'smooth',block:'nearest'})}}
+ function choose(b,scroll=false){clearTour();selected=b;detail();table();draw();if(scroll){el('focus-detail').setAttribute('tabindex','-1');el('focus-detail').focus({preventScroll:true});el('focus-detail').scrollIntoView({behavior:'smooth',block:'nearest'})}}
  function draw(){
+  if(tourView)clearTour();
   const holder=el('focus-chart'),width=holder.clientWidth||760,height=width<500?460:500;holder.replaceChildren();const visible=shown();
   let xd=[lo[0]-pad[0],hi[0]+pad[0]],yd=[lo[1]-pad[1],hi[1]+pad[1]];
   if(zoom&&visible.length){const xx=d3.extent(visible,b=>b.coord[0]),yy=d3.extent(visible,b=>b.coord[1]),px=Math.max(.6,(xx[1]-xx[0])*.2),py=Math.max(.6,(yy[1]-yy[0])*.2);xd=[xx[0]-px,xx[1]+px];yd=[yy[0]-py,yy[1]+py]}
   const x=d3.scaleLinear().domain(xd).range([20,width-20]),y=d3.scaleLinear().domain(yd).range([height-20,20]);
+  tourView={width,height,point:b=>[x(b.coord[0]),y(b.coord[1])]};
   const svg=d3.select(holder).append('svg').attr('class','focus-plot').attr('viewBox',`0 0 ${width} ${height}`).attr('role','img').attr('aria-label','Forty new books projected onto the original fixed atlas. Literary picks are pink circles; memoir picks are gold circles.');
   svg.append('title').text('New books on the original Nomic story map');
   svg.append('defs').append('clipPath').attr('id','focus-clip').append('rect').attr('width',width).attr('height',height);
@@ -36,7 +70,11 @@
   for(const g of groups){const members=g.member_ids.map(i=>coords[i]),cx=d3.mean(members,p=>p[0]),cy=d3.mean(members,p=>p[1]);if(x(cx)<14||x(cx)>width-14||y(cy)<14||y(cy)>height-14)continue;const marker=layers.append('g').attr('transform',`translate(${x(cx)},${y(cy)})`).attr('class','focus-island-marker');marker.append('circle').attr('r',12).attr('fill','white').attr('stroke',g.color).attr('stroke-width',1.5);marker.append('text').attr('y',4).attr('text-anchor','middle').attr('fill',g.color).attr('font-size',12).attr('font-weight',700).text(g.number);marker.append('title').text(g.number+'. '+g.name)}
   const marks=layers.append('g').selectAll('g').data([...visible.filter(b=>b!==selected),...visible.filter(b=>b===selected)]).join('g').attr('class','focus-new-mark').attr('transform',b=>`translate(${x(b.coord[0])},${y(b.coord[1])})`).attr('role','button').attr('tabindex',0).attr('aria-label',b=>b.code+': '+b.title).attr('aria-pressed',b=>String(b===selected)).on('click',(e,b)=>choose(b)).on('keydown',(e,b)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(b)}});
   marks.append('circle').attr('r',b=>b===selected?8:5.5).attr('fill',b=>groups[b.target-1].color).attr('stroke',b=>b===selected?'#172344':'white').attr('stroke-width',b=>b===selected?2.5:1.7);marks.append('title').text(b=>b.code+' · '+b.title+' · map island '+b.map_island);
-  if(visible.includes(selected)){const px=x(selected.coord[0]),py=y(selected.coord[1]);layers.append('rect').attr('x',Math.min(width-42,Math.max(2,px+10))).attr('y',Math.max(2,py-29)).attr('width',36).attr('height',23).attr('rx',5).attr('fill','white').attr('stroke',groups[selected.target-1].color);layers.append('text').attr('x',Math.min(width-24,Math.max(20,px+28))).attr('y',Math.max(18,py-13)).attr('text-anchor','middle').attr('font-size',12).attr('font-weight',700).attr('fill','#172344').text(selected.code)}
+  const chosenMarks=layers.append('g').attr('class','chosen-map-marks').selectAll('g').data(chosen.filter(b=>visible.includes(b))).join('g').attr('transform',b=>`translate(${x(b.coord[0])},${y(b.coord[1])})`).attr('pointer-events','none');
+  chosenMarks.append('circle').attr('class','chosen-ring').attr('r',14).attr('fill','none').attr('stroke',b=>groups[b.target-1].color).attr('stroke-width',3);
+  chosenMarks.append('circle').attr('cx',17).attr('cy',-17).attr('r',10).attr('fill','white').attr('stroke',b=>groups[b.target-1].color).attr('stroke-width',2);
+  chosenMarks.append('text').attr('x',17).attr('y',-13).attr('text-anchor','middle').attr('font-size',12).attr('font-weight',700).attr('fill','#172344').text(b=>chosen.indexOf(b)+1);
+  if(visible.includes(selected)&&!chosen.includes(selected)){const px=x(selected.coord[0]),py=y(selected.coord[1]);layers.append('rect').attr('x',Math.min(width-42,Math.max(2,px+10))).attr('y',Math.max(2,py-29)).attr('width',36).attr('height',23).attr('rx',5).attr('fill','white').attr('stroke',groups[selected.target-1].color);layers.append('text').attr('x',Math.min(width-24,Math.max(20,px+28))).attr('y',Math.max(18,py-13)).attr('text-anchor','middle').attr('font-size',12).attr('font-weight',700).attr('fill','#172344').text(selected.code)}
  }
  const name=n=>n?`${n} · ${groups[n-1].name}`:'Outside the existing islands';
  function detail(){const b=selected,holder=el('focus-detail');holder.replaceChildren();const add=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;holder.append(e);return e};
@@ -50,7 +88,9 @@
  function table(){const tbody=el('focus-table-body'),filter=el('focus-filter').value;tbody.replaceChildren();for(const b of data.books){if(filter==='cross'&&b.target===b.map_island&&b.target===b.semantic_island||['1','2'].includes(filter)&&b.target!==Number(filter))continue;const tr=document.createElement('tr');if(b===selected)tr.className='is-selected';const title=document.createElement('td'),button=document.createElement('button'),author=document.createElement('small');button.textContent=b.code+' · '+b.title;button.onclick=()=>{el(b.target===1?'focus-literary':'focus-memoir').checked=true;choose(b,true)};author.textContent=b.author;title.append(button,author);tr.append(title);for(const value of [String(b.target),String(b.map_island??'Unassigned'),String(b.semantic_island),b.heat.visible?b.heat.average.toFixed(2):'—',b.prediction.toFixed(2)]){const td=document.createElement('td');td.textContent=value;tr.append(td)}tbody.append(tr)}}
  for(const g of groups){const e=document.createElement('div');e.className='island-legend-item';e.style.setProperty('--island-color',g.color);const badge=document.createElement('span');badge.className='island-number';badge.textContent=g.number;e.append(badge,document.createTextNode(g.name));el('focus-legend').append(e)}
  for(const id of ['focus-literary','focus-memoir'])el(id).onchange=draw;
+ el('chosen-play').onclick=()=>playChosen().catch(e=>{clearTour();el('focus-error').hidden=false;el('focus-error').textContent='The animation could not play. Please try again.';console.error(e)});el('chosen-stop').onclick=stopTour;
  el('focus-zoom').onclick=()=>{zoom=true;draw()};el('focus-reset').onclick=()=>{zoom=false;draw()};el('focus-filter').onchange=table;
- detail();table();new ResizeObserver(draw).observe(el('focus-chart'));draw();
+ detail();table();new ResizeObserver(()=>{const width=el('focus-chart').clientWidth||760;if(!tourView||Math.abs(tourView.width-width)>1)draw()}).observe(el('focus-chart'));draw();
+ if(location.hash==='#chosen')el('chosen-play').click();
  }catch(e){document.getElementById('focus-error').hidden=false;document.getElementById('focus-error').textContent='The book experiment could not load. '+e.message;console.error(e)}
 })();
