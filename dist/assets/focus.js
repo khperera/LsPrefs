@@ -4,12 +4,14 @@
  const el=id=>document.getElementById(id),books=base.books,groups=data.groups,coords=base.island_maps.plus250.tight,fitids=base.density_islands.fit_book_ids;
  const original=fitids.map(id=>books[id]),rated=books.filter(b=>b.kind==='Book'&&b.rating!==null),groupOf=id=>groups.find(g=>g.member_ids.includes(id));
  const chosen=data.books.filter(b=>['L8','M4'].includes(b.code)).sort((a,b)=>a.code==='L8'?-1:1);
- let selected=chosen[0],zoom=false,tourRun=0,touring=false,tourView=null;
+ let selected=chosen[0],zoom=false,tourRun=0,touring=false,tourView=null,revealed=false;
+ const giftMode=()=>document.body.classList.contains('gift-mode');
  const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
  function stopTour(){tourRun++;touring=false;d3.select('#focus-chart svg').interrupt('chosen-tour');el('chosen-stop').hidden=true;el('chosen-play').textContent='Replay chosen books ↗'}
  function clearTour(){stopTour();tourView=null;el('chosen-status').hidden=true}
  const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
  async function playChosen(){
+  el('chosen-stop').textContent='Stop animation';
   clearTour();zoom=false;el('focus-literary').checked=true;el('focus-memoir').checked=true;draw();
   const run=++tourRun;touring=true;el('chosen-status').hidden=false;el('chosen-stop').hidden=false;
   el('chosen-play').textContent='Replay chosen books ↗';
@@ -53,7 +55,7 @@
   if(zoom&&visible.length){const xx=d3.extent(visible,b=>b.coord[0]),yy=d3.extent(visible,b=>b.coord[1]),px=Math.max(.6,(xx[1]-xx[0])*.2),py=Math.max(.6,(yy[1]-yy[0])*.2);xd=[xx[0]-px,xx[1]+px];yd=[yy[0]-py,yy[1]+py]}
   const x=d3.scaleLinear().domain(xd).range([20,width-20]),y=d3.scaleLinear().domain(yd).range([height-20,20]);
   tourView={width,height,point:b=>[x(b.coord[0]),y(b.coord[1])]};
-  const svg=d3.select(holder).append('svg').attr('class','focus-plot').attr('viewBox',`0 0 ${width} ${height}`).attr('role','img').attr('aria-label','Forty new books projected onto the original fixed atlas. Literary picks are pink circles; memoir picks are gold circles.');
+  const svg=d3.select(holder).append('svg').attr('class','focus-plot').attr('viewBox',`0 0 ${width} ${height}`).attr('role','img').attr('aria-label',giftMode()&&!revealed?'Your story map, with eight numbered islands and a heatmap of your book ratings.':'New books projected onto the original atlas, with numbered rings for your two chosen books.');
   svg.append('title').text('New books on the original Nomic story map');
   svg.append('defs').append('clipPath').attr('id','focus-clip').append('rect').attr('width',width).attr('height',height);
   const layers=svg.append('g').attr('clip-path','url(#focus-clip)'),cells=[],nx=80,ny=55;
@@ -68,8 +70,8 @@
   }
   layers.append('g').selectAll('path').data(original.filter(b=>b.status==='Read'||b.status==='Wishlist')).join('path').attr('d',b=>d3.symbol().type(b.status==='Read'?d3.symbolStar:d3.symbolDiamond).size(b.status==='Read'?100:80)()).attr('transform',b=>`translate(${x(coords[b.id][0])},${y(coords[b.id][1])})`).attr('fill',b=>b.status==='Wishlist'?'none':groupOf(b.id)?.color||'#8f9db0').attr('stroke','#172344').attr('stroke-width',1).attr('opacity',.45);
   for(const g of groups){const members=g.member_ids.map(i=>coords[i]),cx=d3.mean(members,p=>p[0]),cy=d3.mean(members,p=>p[1]);if(x(cx)<14||x(cx)>width-14||y(cy)<14||y(cy)>height-14)continue;const marker=layers.append('g').attr('transform',`translate(${x(cx)},${y(cy)})`).attr('class','focus-island-marker');marker.append('circle').attr('r',12).attr('fill','white').attr('stroke',g.color).attr('stroke-width',1.5);marker.append('text').attr('y',4).attr('text-anchor','middle').attr('fill',g.color).attr('font-size',12).attr('font-weight',700).text(g.number);marker.append('title').text(g.number+'. '+g.name)}
-  const marks=layers.append('g').selectAll('g').data([...visible.filter(b=>b!==selected),...visible.filter(b=>b===selected)]).join('g').attr('class','focus-new-mark').attr('transform',b=>`translate(${x(b.coord[0])},${y(b.coord[1])})`).attr('role','button').attr('tabindex',0).attr('aria-label',b=>b.code+': '+b.title).attr('aria-pressed',b=>String(b===selected)).on('click',(e,b)=>choose(b)).on('keydown',(e,b)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(b)}});
-  marks.append('circle').attr('r',b=>b===selected?8:5.5).attr('fill',b=>groups[b.target-1].color).attr('stroke',b=>b===selected?'#172344':'white').attr('stroke-width',b=>b===selected?2.5:1.7);marks.append('title').text(b=>b.code+' · '+b.title+' · map island '+b.map_island);
+  const marks=layers.append('g').selectAll('g').data([...visible.filter(b=>b!==selected),...visible.filter(b=>b===selected)]).join('g').attr('class',b=>'focus-new-mark'+(chosen.includes(b)?' is-chosen':'')).attr('transform',b=>`translate(${x(b.coord[0])},${y(b.coord[1])})`).attr('role','button').attr('tabindex',0).attr('aria-label',b=>giftMode()&&!revealed?'New book':b.code+': '+b.title).attr('aria-pressed',b=>String(b===selected)).on('click',(e,b)=>choose(b)).on('keydown',(e,b)=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(b)}});
+  marks.append('circle').attr('r',b=>b===selected?8:5.5).attr('fill',b=>groups[b.target-1].color).attr('stroke',b=>b===selected?'#172344':'white').attr('stroke-width',b=>b===selected?2.5:1.7);marks.append('title').text(b=>giftMode()&&!revealed?'New book':b.code+' · '+b.title+' · map island '+b.map_island);
   const chosenMarks=layers.append('g').attr('class','chosen-map-marks').selectAll('g').data(chosen.filter(b=>visible.includes(b))).join('g').attr('transform',b=>`translate(${x(b.coord[0])},${y(b.coord[1])})`).attr('pointer-events','none');
   chosenMarks.append('circle').attr('class','chosen-ring').attr('r',14).attr('fill','none').attr('stroke',b=>groups[b.target-1].color).attr('stroke-width',3);
   chosenMarks.append('circle').attr('cx',17).attr('cy',-17).attr('r',10).attr('fill','white').attr('stroke',b=>groups[b.target-1].color).attr('stroke-width',2);
@@ -88,9 +90,35 @@
  function table(){const tbody=el('focus-table-body'),filter=el('focus-filter').value;tbody.replaceChildren();for(const b of data.books){if(filter==='cross'&&b.target===b.map_island&&b.target===b.semantic_island||['1','2'].includes(filter)&&b.target!==Number(filter))continue;const tr=document.createElement('tr');if(b===selected)tr.className='is-selected';const title=document.createElement('td'),button=document.createElement('button'),author=document.createElement('small');button.textContent=b.code+' · '+b.title;button.onclick=()=>{el(b.target===1?'focus-literary':'focus-memoir').checked=true;choose(b,true)};author.textContent=b.author;title.append(button,author);tr.append(title);for(const value of [String(b.target),String(b.map_island??'Unassigned'),String(b.semantic_island),b.heat.visible?b.heat.average.toFixed(2):'—',b.prediction.toFixed(2)]){const td=document.createElement('td');td.textContent=value;tr.append(td)}tbody.append(tr)}}
  for(const g of groups){const e=document.createElement('div');e.className='island-legend-item';e.style.setProperty('--island-color',g.color);const badge=document.createElement('span');badge.className='island-number';badge.textContent=g.number;e.append(badge,document.createTextNode(g.name));el('focus-legend').append(e)}
  for(const id of ['focus-literary','focus-memoir'])el(id).onchange=draw;
- el('chosen-play').onclick=()=>playChosen().catch(e=>{clearTour();el('focus-error').hidden=false;el('focus-error').textContent='The animation could not play. Please try again.';console.error(e)});el('chosen-stop').onclick=stopTour;
+
+ async function playTaste(){
+  revealed=false;document.body.classList.remove('gift-opened');el('chosen-stop').textContent='Skip tour';
+  clearTour();el('gift-reveal').hidden=true;document.body.classList.add('gift-started');zoom=false;draw();
+  const run=++tourRun;touring=true;el('chosen-status').hidden=false;el('chosen-stop').hidden=false;
+  el('chosen-status').scrollIntoView({behavior:reducedMotion.matches?'instant':'smooth',block:'start'});
+  const svg=d3.select('#focus-chart svg'),view=tourView;
+  const themes={1:'Families, outsiders, and the lives we remember.',2:'Real lives. Private memories. Finding a way through.',3:'Magic, impossible worlds, and the people caught between them.',4:'Uncanny forces, creeping dread, and the unknown.',5:'Other futures. Big ideas. Very human questions.',6:'Love, connection, and complicated relationships.',7:'Secrets to uncover and mysteries to untangle.',8:'The past, the wider world, and the search for understanding.'};
+  try{for(const g of groups){
+   if(run!==tourRun)return;
+   el('chosen-step').textContent='YOUR STORY WORLDS · '+g.number+' OF '+groups.length;
+   el('chosen-caption').textContent=g.name;el('chosen-context').textContent=themes[g.number]||'';
+   const pts=g.member_ids.map(i=>view.point({coord:coords[i]})),cx=d3.mean(pts,p=>p[0]),cy=d3.mean(pts,p=>p[1]),w=view.width*.58,h=view.height*.58;
+   if(!reducedMotion.matches)await svg.transition('chosen-tour').duration(1300).ease(d3.easeCubicInOut).attr('viewBox',`${cx-w/2} ${cy-h/2} ${w} ${h}`).end();
+   if(!reducedMotion.matches)await pause(1700);
+  }
+  if(run!==tourRun)return;
+  if(!reducedMotion.matches)await svg.transition('chosen-tour').duration(1200).attr('viewBox',`0 0 ${view.width} ${view.height}`).end();
+  touring=false;el('chosen-stop').hidden=true;el('chosen-step').textContent='YOUR TASTE, MAPPED';el('chosen-caption').textContent='These are your story worlds.';el('chosen-context').textContent='Now for your next chapter…';
+  el('gift-reveal').hidden=false;el('gift-reveal').scrollIntoView({behavior:reducedMotion.matches?'instant':'smooth',block:'center'});el('gift-open').focus({preventScroll:true});
+  }catch(e){if(run===tourRun)throw e}
+ }
+ el('gift-start').onclick=()=>playTaste().catch(console.error);
+ el('gift-open').onclick=()=>{revealed=true;document.body.classList.add('gift-opened');el('gift-reveal').hidden=true;playChosen().catch(console.error)};
+ function explore(){clearTour();el('gift-reveal').hidden=true;document.body.classList.remove('gift-mode');draw()}
+ el('gift-explore').onclick=explore;document.querySelector('a[href="#experiment-method"]').onclick=explore;
+ el('chosen-play').onclick=()=>playChosen().catch(e=>{clearTour();el('focus-error').hidden=false;el('focus-error').textContent='The animation could not play. Please try again.';console.error(e)});el('chosen-stop').onclick=()=>{stopTour();if(giftMode()&&!revealed){el('gift-reveal').hidden=false;el('chosen-caption').textContent='Your next chapter…';el('chosen-context').textContent='';el('gift-open').focus()}};
  el('focus-zoom').onclick=()=>{zoom=true;draw()};el('focus-reset').onclick=()=>{zoom=false;draw()};el('focus-filter').onchange=table;
  detail();table();new ResizeObserver(()=>{const width=el('focus-chart').clientWidth||760;if(!tourView||Math.abs(tourView.width-width)>1)draw()}).observe(el('focus-chart'));draw();
- if(location.hash==='#chosen')el('chosen-play').click();
+ if(location.hash==='#results'||location.hash==='#experiment-method'){document.body.classList.remove('gift-mode');draw()}
  }catch(e){document.getElementById('focus-error').hidden=false;document.getElementById('focus-error').textContent='The book experiment could not load. '+e.message;console.error(e)}
 })();
