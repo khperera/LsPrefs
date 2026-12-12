@@ -1,9 +1,9 @@
 (async()=>{
  try{
- const [base,data]=await Promise.all(['data/leandra.json','data/islands-1-2-40.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw Error('Could not load the book data.');return r.json()})));
+ const [base,data,gifts]=await Promise.all(['data/leandra.json','data/islands-1-2-40.json','data/gift-picks.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw Error('Could not load the book data.');return r.json()})));
  const el=id=>document.getElementById(id),books=base.books,groups=data.groups,coords=base.island_maps.plus250.tight,fitids=base.density_islands.fit_book_ids;
  const original=fitids.map(id=>books[id]),rated=books.filter(b=>b.kind==='Book'&&b.rating!==null),groupOf=id=>groups.find(g=>g.member_ids.includes(id));
- const chosen=data.books.filter(b=>['L8','M4'].includes(b.code)).sort((a,b)=>a.code==='L8'?-1:1);
+ const chosen=[gifts.books[0],data.books.find(b=>b.code==='M4')];chosen[1].cover=gifts.books[1].cover;
  let selected=chosen[0],zoom=false,tourRun=0,touring=false,tourView=null,revealed=false;
  const giftMode=()=>document.body.classList.contains('gift-mode');
  const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -19,14 +19,14 @@
   const svg=d3.select('#focus-chart svg');
   const frame=items=>{const pts=items.map(b=>tourView.point(b)),xx=d3.extent(pts,p=>p[0]),yy=d3.extent(pts,p=>p[1]);let w=Math.max(tourView.width*.42,(xx[1]-xx[0])+140),h=Math.max(tourView.height*.42,(yy[1]-yy[0])+140);const ratio=tourView.width/tourView.height;if(w/h<ratio)w=h*ratio;else h=w/ratio;return [(xx[0]+xx[1]-w)/2,(yy[0]+yy[1]-h)/2,w,h].join(' ')};
   const steps=[
-   {items:chosen,title:'These are your chosen books.',sub:'1 · Breasts and Eggs     2 · A Ghost in the Throat',step:'YOUR TWO PICKS',full:true},
-   {items:[chosen[0]],title:chosen[0].title,sub:'Mieko Kawakami · Island 1: Literary Lives and Memory',step:'1 OF 2'},
+   {items:chosen,title:'These are your chosen books.',sub:'1 · Yellowface     2 · A Ghost in the Throat',step:'YOUR TWO PICKS',full:true},
+   {items:[chosen[0]],title:chosen[0].title,sub:'R. F. Kuang · Island 1: Literary Lives and Memory',step:'1 OF 2'},
    {items:[chosen[1]],title:chosen[1].title,sub:'Doireann Ní Ghríofa · Island 2: Memoir',step:'2 OF 2'},
-   {items:chosen,title:'Your next two stories, together.',sub:'1 · Breasts and Eggs     2 · A Ghost in the Throat',step:'YOUR CHOSEN BOOKS'}
+   {items:chosen,title:'Your next two stories, together.',sub:'1 · Yellowface     2 · A Ghost in the Throat',step:'YOUR CHOSEN BOOKS'}
   ];
   try{for(const step of steps){
    if(run!==tourRun)return;
-   el('chosen-step').textContent=step.step;el('chosen-caption').textContent=step.title;el('chosen-context').textContent=step.sub;
+   el('chosen-step').textContent=step.step;el('chosen-caption').textContent=step.title;el('chosen-context').textContent=step.sub;el('chosen-covers').replaceChildren();for(const b of step.items){const img=document.createElement('img');img.src=b.cover;img.alt=b.title+' book cover';el('chosen-covers').append(img)}
    if(step.items.length===1){selected=step.items[0];detail();table()}
    svg.selectAll('.focus-new-mark').attr('opacity',b=>chosen.includes(b)?1:.15);
    svg.selectAll('.chosen-ring').attr('stroke-width',b=>step.items.includes(b)?3:1.5);
@@ -35,10 +35,10 @@
    if(reducedMotion.matches)break;
    await pause(step.full?1700:2100);
   }}catch(e){if(run===tourRun)throw e}
-  if(run===tourRun){touring=false;el('chosen-stop').hidden=true;if(reducedMotion.matches){el('chosen-step').textContent='YOUR CHOSEN BOOKS';el('chosen-caption').textContent='Your next two stories, together.';el('chosen-context').textContent='1 · Breasts and Eggs     2 · A Ghost in the Throat'}}
+  if(run===tourRun){touring=false;el('chosen-stop').hidden=true;if(reducedMotion.matches){el('chosen-step').textContent='YOUR CHOSEN BOOKS';el('chosen-caption').textContent='Your next two stories, together.';el('chosen-context').textContent='1 · Yellowface     2 · A Ghost in the Throat'}}
  }
 
- const shown=()=>data.books.filter(b=>el(b.target===1?'focus-literary':'focus-memoir').checked);
+ const shown=()=>[...data.books,...((!giftMode()||revealed)&&el('focus-literary').checked?[chosen[0]]:[])].filter(b=>el(b.target===1?'focus-literary':'focus-memoir').checked);
  const lo=[d3.min(fitids,i=>coords[i][0]),d3.min(fitids,i=>coords[i][1])],hi=[d3.max(fitids,i=>coords[i][0]),d3.max(fitids,i=>coords[i][1])],pad=lo.map((v,i)=>(hi[i]-v)*.08);
  const uv=p=>p.map((v,i)=>(i?9/446:9/769)+(v-lo[i]+pad[i])/(hi[i]-lo[i]+2*pad[i])*(1-18/(i?446:769)));
  const radius=.06,ratedPoints=rated.map(b=>({...b,uv:uv(coords[b.id])}));
@@ -80,7 +80,7 @@
  }
  const name=n=>n?`${n} · ${groups[n-1].name}`:'Outside the existing islands';
  function detail(){const b=selected,holder=el('focus-detail');holder.replaceChildren();const add=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;holder.append(e);return e};
-  add('div',b.code+' · Picked for island '+b.target,'focus-code');add('h3',b.title);add('p',b.author,'focus-author');add('p',b.summary);
+  if(b.cover){const img=document.createElement('img');img.src=b.cover;img.alt=b.title+' book cover';img.className='detail-cover';holder.append(img)}add('div',b.code+' · Picked for island '+b.target,'focus-code');add('h3',b.title);add('p',b.author,'focus-author');add('p',b.summary);
   const dl=add('dl','');for(const [k,v]of [['Map island',name(b.map_island)],['Embedding island',name(b.semantic_island)],['Local heat',b.heat.visible?b.heat.average.toFixed(2)+' / 5':'Too little support'],['Estimated rating',b.prediction.toFixed(2)+' / 5']]){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;dl.append(dt,dd)}
   if(b.map_island!==b.semantic_island)add('p','The 2D map and full embedding disagree here. Use the neighbors below to judge the fit.','muted');
   add('h4','Closest existing books');const list=add('ul','');for(const n of b.neighbors){const li=document.createElement('li');li.textContent=n.title+(n.rating!==null?' · L rated '+n.rating+'/5':'')+' · cosine '+n.cosine.toFixed(3);list.append(li)}
@@ -92,7 +92,7 @@
  for(const id of ['focus-literary','focus-memoir'])el(id).onchange=draw;
 
  async function playTaste(){
-  revealed=false;document.body.classList.remove('gift-opened');el('chosen-stop').textContent='Skip tour';
+  revealed=false;el('chosen-covers').replaceChildren();document.body.classList.remove('gift-opened');el('chosen-stop').textContent='Skip tour';
   clearTour();el('gift-reveal').hidden=true;document.body.classList.add('gift-started');zoom=false;draw();
   const run=++tourRun;touring=true;el('chosen-status').hidden=false;el('chosen-stop').hidden=false;
   el('chosen-status').scrollIntoView({behavior:reducedMotion.matches?'instant':'smooth',block:'start'});

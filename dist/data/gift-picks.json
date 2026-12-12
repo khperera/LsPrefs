@@ -1,0 +1,202 @@
+{
+  "books": [
+    {
+      "title": "Yellowface",
+      "author": "R. F. Kuang",
+      "genre": "Literary satire",
+      "summary": "Writer June Hayward sees her more successful friend Athena Liu die. June takes Athena’s unpublished manuscript and publishes it as her own. The book becomes a hit, but June fears exposure as scrutiny grows around race, authorship, and publishing.",
+      "sources": [
+        "https://bookmarks.reviews/reviews/all/yellowface/"
+      ],
+      "code": "Y",
+      "target": 1,
+      "coord": [
+        5.68221,
+        2.51319
+      ],
+      "map_island": 1,
+      "semantic_island": 1,
+      "cosines": [
+        0.8561486005783081,
+        0.796693742275238,
+        0.7959527969360352,
+        0.7626519799232483,
+        0.7954424619674683,
+        0.8148896098136902,
+        0.7937402129173279,
+        0.7885787487030029
+      ],
+      "prediction": 4.5,
+      "heat": {
+        "average": 4.685781457603345,
+        "support": 4.989927013982626,
+        "nearby_ratings": 5,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 99,
+          "title": "Erasure",
+          "author": "Percival Everett",
+          "rating": null,
+          "cosine": 0.8257842063903809
+        },
+        {
+          "id": 79,
+          "title": "Nothing to See Here",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.8128942251205444
+        },
+        {
+          "id": 11,
+          "title": "Yesteryear",
+          "author": "Caro Claire Burke",
+          "rating": 4.75,
+          "cosine": 0.802873969078064
+        },
+        {
+          "id": 80,
+          "title": "The Family Fang",
+          "author": "Kevin Wilson",
+          "rating": null,
+          "cosine": 0.8021172285079956
+        },
+        {
+          "id": 90,
+          "title": "Britt-Marie Was Here",
+          "author": "Fredrik Backman",
+          "rating": null,
+          "cosine": 0.802010178565979
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Yesteryear",
+          "rating": 4.75,
+          "cosine": 0.8028740286827087
+        },
+        {
+          "title": "Tomorrow, and Tomorrow, and Tomorrow",
+          "rating": 5.0,
+          "cosine": 0.7875721454620361
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.7871063351631165
+        },
+        {
+          "title": "Death with Interruptions",
+          "rating": 4.0,
+          "cosine": 0.783281147480011
+        },
+        {
+          "title": "Parable of the Sower",
+          "rating": 4.5,
+          "cosine": 0.7831635475158691
+        }
+      ],
+      "cover": "assets/covers/yellowface.jpg"
+    },
+    {
+      "title": "A Ghost in the Throat",
+      "author": "Doireann Ní Ghríofa",
+      "target": 2,
+      "genre": "Memoir; literary biography",
+      "summary": "A young Irish mother becomes absorbed by an eighteenth-century woman's lament for her murdered husband. Researching the poet's obscured life intertwines with childcare, bodily labor, and her own writing. The hybrid narrative examines female lives and what archives omit.",
+      "sources": [
+        "https://tramppress.com/product/a-ghost-in-the-throat-new-paperback-2021/"
+      ],
+      "code": "M4",
+      "coord": [
+        9.532449722290039,
+        1.005210041999817
+      ],
+      "map_island": 2,
+      "semantic_island": 2,
+      "cosines": [
+        0.8811360001564026,
+        0.9155700206756592,
+        0.7956879734992981,
+        0.7899709939956665,
+        0.7926390171051025,
+        0.8192449808120728,
+        0.8210499882698059,
+        0.8479920029640198
+      ],
+      "prediction": 4.75,
+      "heat": {
+        "average": 4.6250398134752375,
+        "support": 3.302296041045754,
+        "nearby_ratings": 4,
+        "visible": true
+      },
+      "neighbors": [
+        {
+          "id": 35,
+          "title": "Educated",
+          "author": "Tara Westover",
+          "rating": 4.5,
+          "cosine": 0.871775
+        },
+        {
+          "id": 458,
+          "title": "The Year of Magical Thinking",
+          "author": "Joan Didion",
+          "rating": null,
+          "cosine": 0.861352
+        },
+        {
+          "id": 76,
+          "title": "The Heart's Invisible Furies",
+          "author": "John Boyne",
+          "rating": null,
+          "cosine": 0.860246
+        },
+        {
+          "id": 495,
+          "title": "The Argonauts",
+          "author": "Maggie Nelson",
+          "rating": null,
+          "cosine": 0.857281
+        },
+        {
+          "id": 498,
+          "title": "A Heartbreaking Work of Staggering Genius",
+          "author": "Dave Eggers",
+          "rating": null,
+          "cosine": 0.855567
+        }
+      ],
+      "rated_neighbors": [
+        {
+          "title": "Educated",
+          "rating": 4.5,
+          "cosine": 0.871775
+        },
+        {
+          "title": "I'm Glad My Mom Died",
+          "rating": 4.5,
+          "cosine": 0.832408
+        },
+        {
+          "title": "Famesick",
+          "rating": 5.0,
+          "cosine": 0.829371
+        },
+        {
+          "title": "Mailman",
+          "rating": 4.5,
+          "cosine": 0.806046
+        },
+        {
+          "title": "Lakewood",
+          "rating": 5.0,
+          "cosine": 0.799721
+        }
+      ],
+      "cover": "assets/covers/a-ghost-in-the-throat.jpg"
+    }
+  ]
+}
